@@ -136,7 +136,11 @@ public class SMEmployee : MonoBehaviour
         {
             // 补货
             int slot = target.FindMostEmptySlot();
-            if (slot >= 0) target.TryRestock(slot, 8);
+            if (slot >= 0)
+            {
+                target.TryRestock(slot, 8);
+                if (SMAudio.Instance != null) SMAudio.Instance.Stock();
+            }
             SetAnimSpeed(0.2f);
             _thinkTimer = 0.8f;
         }
@@ -152,19 +156,59 @@ public class SMEmployee : MonoBehaviour
 
     private void TickGuard()
     {
+        // 先找视野内的小偷
+        var thief = FindVisibleThief();
+        if (thief != null && !thief.IsCaught)
+        {
+            float d = (thief.transform.position - transform.position).sqrMagnitude;
+            if (d < 1.4f * 1.4f)
+            {
+                thief.CatchByGuard();
+                SetAnimSpeed(0.1f);
+                _thinkTimer = 1.2f;
+                return;
+            }
+
+            // 追
+            _agent.SetDestination(thief.transform.position);
+            _agent.speed = moveSpeed * 1.6f;
+            SetAnimSpeed(1.6f);
+            return;
+        }
+
+        _agent.speed = moveSpeed;
+
         if (!Arrived())
         {
             SetAnimSpeed(1f);
             return;
         }
 
-        // 在店里随机巡逻
+        // 没目标就巡逻
         if (SMGameBootstrap.Instance != null &&
             SMGameBootstrap.Instance.TryGetRoamPoint(transform.position, 14f, out var p))
         {
             _agent.SetDestination(p);
             SetAnimSpeed(1f);
         }
+    }
+
+    /// <summary>找出视野范围内正在偷东西的顾客</summary>
+    private SMCustomer FindVisibleThief()
+    {
+        SMCustomer best = null;
+        float bestDist = float.MaxValue;
+
+        var all = FindObjectsOfType<SMCustomer>();
+        foreach (var c in all)
+        {
+            if (c == null || !c.IsThief || c.IsCaught) continue;
+            if (!c.InViewOf(transform.position, transform.forward, 9f, 240f)) continue;
+
+            float d = (c.transform.position - transform.position).sqrMagnitude;
+            if (d < bestDist) { bestDist = d; best = c; }
+        }
+        return best;
     }
 
     // ---------------- 工具 ----------------

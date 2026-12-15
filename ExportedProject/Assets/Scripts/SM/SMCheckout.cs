@@ -94,6 +94,17 @@ public class SMCheckout : MonoBehaviour
         var p = _onBelt[ScannedCount];
         ScannedCount++;
         RunningTotal += CurrentPrice(p);
+
+        // 反馈
+        if (SMAudio.Instance != null) SMAudio.Instance.Scan();
+        if (SMVisualFx.Instance != null)
+        {
+            Vector3 at = transform.position + Vector3.up * 1.15f +
+                         transform.forward * (0.2f + ScannedCount * 0.12f);
+            SMVisualFx.Instance.ShowScanFlash(at);
+            SMVisualFx.Instance.ShowText(at, $"${CurrentPrice(p):0.00}",
+                new Color(0.75f, 0.95f, 1f), 0.7f, 0.6f);
+        }
         return true;
     }
 

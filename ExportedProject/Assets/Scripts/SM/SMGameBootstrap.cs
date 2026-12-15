@@ -268,6 +268,24 @@ public class SMGameBootstrap : MonoBehaviour
         _customers.Remove(cust);
     }
 
+    // ---- 偷窃统计 ----
+    public float TheftLoss { get; private set; }
+    public int TheftsStopped { get; private set; }
+    public int TheftsSucceeded { get; private set; }
+
+    /// <summary>小偷成功逃逸：商品损失已发生，不产生收入</summary>
+    public void OnTheftSucceeded(SMCustomer cust, int items)
+    {
+        TheftLoss += items * baseItemPrice;
+        TheftsSucceeded++;
+    }
+
+    /// <summary>保安拦下小偷：追回商品</summary>
+    public void OnTheftStopped(SMCustomer cust, int items)
+    {
+        TheftsStopped++;
+    }
+
     /// <summary>顾客离店方向（门的位置）</summary>
     public Vector3 GetExitPoint()
     {

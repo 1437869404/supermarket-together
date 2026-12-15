@@ -15,7 +15,11 @@ using UnityEngine.AI;
 /// </summary>
 public class SMCustomer : MonoBehaviour
 {
-    private enum State { Entering, Browsing, ToCheckout, Queueing, Paying, Leaving }
+    private enum State { Entering, Browsing, ToCheckout, Queueing, Paying, Leaving, Stealing, Caught }
+
+    [Header("偷窃")]
+    [Tooltip("成为小偷的概率")]
+    public float thiefChance = 0.09f;
 
     private SMGameBootstrap _game;
     private NavMeshAgent _agent;
@@ -28,10 +32,12 @@ public class SMCustomer : MonoBehaviour
     private float _timer;
     private Animator _animator;
 
+    public bool IsThief { get; private set; }
+    public bool IsCaught { get; private set; }
+    public int CartCount => _cart.Count;
+
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int MoveSpeedHash = Animator.StringToHash("MoveSpeed");
-
-    public int CartCount => _cart.Count;
 
     public void Setup(SMGameBootstrap game, NavMeshAgent agent, List<Vector3> checkoutSpots)
     {
@@ -42,6 +48,15 @@ public class SMCustomer : MonoBehaviour
 
         _browseLeft = Random.Range(2, 5);
         _cart.Clear();
+
+        IsThief = Random.value < thiefChance;
+        IsCaught = false;
+        if (IsThief)
+        {
+            // 小偷更快的挑完就走
+            _browseLeft = Random.Range(1, 3);
+            Debug.Log("[SM] 出现小偷");
+        }
 
         SetAnimSpeed(1f);
         PickBrowseTarget();
@@ -69,6 +84,12 @@ public class SMCustomer : MonoBehaviour
             case State.Leaving:
                 TickLeaving();
                 break;
+            case State.Stealing:
+                TickStealing();
+                break;
+            case State.Caught:
+                TickCaught();
+                break;
         }
     }
 
@@ -86,6 +107,11 @@ public class SMCustomer : MonoBehaviour
         if (_browseLeft > 0)
         {
             PickBrowseTarget();
+        }
+        else if (IsThief)
+        {
+            // 小偷直接往门口溜，不结账
+            StartStealing();
         }
         else
         {
@@ -256,6 +282,95 @@ public class SMCustomer : MonoBehaviour
         CompletePayment();
     }
 
+    // ---------------- 偷窃 ----------------
+
+    private void StartStealing()
+    {
+        _state = State.Stealing;
+        SetAnimSpeed(1.4f);   // 走得快一点
+
+        Vector3 exit = SMGameBootstrap.Instance != null
+            ? SMGameBootstrap.Instance.GetExitPoint()
+            : transform.position + Vector3.forward * 14f;
+
+        if (NavMesh.SamplePosition(exit, out var hit, 16f, NavMesh.AllAreas))
+            exit = hit.position;
+        _agent.SetDestination(exit);
+        _agent.speed = 2.8f;
+        _timer = 16f;
+    }
+
+    private void TickStealing()
+    {
+        _timer -= Time.deltaTime;
+
+        if (_timer <= 0f || Arrived())
+        {
+            // 成功跑掉：商品损失
+            if (_game != null) _game.OnTheftSucceeded(this, _cart.Count);
+            if (SMAudio.Instance != null) SMAudio.Instance.Deny();
+            if (SMVisualFx.Instance != null)
+                SMVisualFx.Instance.ShowLoss(transform.position + Vector3.up * 1.8f,
+                    _cart.Count * 6.5f);
+            if (_game != null) _game.OnCustomerGone(this);
+            Destroy(gameObject);
+        }
+    }
+
+    /// <summary>保安抓到小偷</summary>
+    public void CatchByGuard()
+    {
+        if (_state == State.Caught || !IsThief) return;
+
+        _state = State.Caught;
+        IsCaught = true;
+        _timer = 2.2f;
+        _agent.ResetPath();
+        _agent.speed = 0f;
+        SetAnimSpeed(0f);
+
+        if (_game != null) _game.OnTheftStopped(this, _cart.Count);
+        _cart.Clear();
+
+        if (SMAudio.Instance != null) SMAudio.Instance.Catch();
+        if (SMVisualFx.Instance != null)
+            SMVisualFx.Instance.ShowText(transform.position + Vector3.up * 2f,
+                "被抓住了！", new Color(1f, 0.65f, 0.35f), 1.8f, 0.9f);
+
+        Debug.Log("[SM] 小偷被保安抓住");
+    }
+
+    private void TickCaught()
+    {
+        _timer -= Time.deltaTime;
+        if (_timer > 0f) return;
+
+        // 灰溜溜离店
+        _state = State.Leaving;
+        _agent.speed = 2.4f;
+        SetAnimSpeed(1f);
+        Vector3 exit = SMGameBootstrap.Instance != null
+            ? SMGameBootstrap.Instance.GetExitPoint()
+            : transform.position + Vector3.forward * 14f;
+        if (NavMesh.SamplePosition(exit, out var hit, 16f, NavMesh.AllAreas))
+            exit = hit.position;
+        _agent.SetDestination(exit);
+        _timer = 14f;
+    }
+
+    /// <summary>保安用来判断小偷是否在视野内</summary>
+    public bool InViewOf(Vector3 guardPos, Vector3 guardForward, float maxDist, float fovDeg)
+    {
+        Vector3 to = transform.position - guardPos;
+        to.y = 0f;
+        float dist = to.magnitude;
+        if (dist > maxDist) return false;
+        if (dist < 0.01f) return true;
+
+        float ang = Vector3.Angle(guardForward, to);
+        return ang <= fovDeg * 0.5f;
+    }
+
     private void CompletePayment()
     {
         float total = 0f;
@@ -264,6 +379,15 @@ public class SMCustomer : MonoBehaviour
 
         if (_game != null)
             _game.OnCustomerPaid(this, _cart.Count, total);
+
+        // 付款反馈
+        if (total > 0f)
+        {
+            if (SMAudio.Instance != null) SMAudio.Instance.Pay();
+            if (SMVisualFx.Instance != null)
+                SMVisualFx.Instance.ShowPayment(
+                    transform.position + Vector3.up * 1.9f, total);
+        }
 
         // 去门口
         _state = State.Leaving;
