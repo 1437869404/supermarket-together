@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 138_Soda_Ropico
+  m_EditorClassIdentifier:
+  ID: 138
+  ProductName: Soda
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 691108678152192
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Ropico
+  ProductIcon: {fileID: 21300000, guid: 2f68168f6ddee724ca9964c5708b85db, type: 2}
+  AtlasIndex: 4
+  AtlasPosition: {x: 4, y: 1}
+  ProductDisplayType: 1
+  Category: 1
+  ProductPrefab: {fileID: 114703437598541787, guid: fb19c4b5a9731dd42ab95d7601fbc884, type: 2}
+  ProductAmountOnPurchase: 24
+  BasePrice: 0.8
+  MinDynamicPrice: 0.45
+  MaxDynamicPrice: 1.5
+  OptimumProfitRate: 300
+  MaxProfitRate: 700
+  GridLayoutInBox:
+    boxSize: 2
+    productCount: 24
+    firstObjectPosition: {x: -0.21, y: 0.01, z: 0.238}
+    productAngles: {x: 0, y: 180, z: 0}
+    spacing: {x: -0.14, y: 0, z: -0.096}
+    productPlacement: {x: 4, y: 6}
+    scaleMultiplier: 0.99
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 12
+    firstObjectPosition: {x: 0.178, y: 0, z: -0.12}
+    productAngles: {x: 0, y: -30, z: 0}
+    spacing: {x: 0.12, y: 0, z: 0.12}
+    productPlacement: {x: 4, y: 3}
+    scaleMultiplier: 0.82
+  ItemGridSize: {x: 1, y: 1}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

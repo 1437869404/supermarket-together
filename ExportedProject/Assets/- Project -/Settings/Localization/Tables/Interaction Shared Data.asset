@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Interaction
+  m_TableCollectionNameGuidString: af4cde4f807c492baed7c27c2cf652fa
+  m_Entries:
+  - m_Id: 39359717376
+    m_Key: _finishDay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86944484568514560
+    m_Key: _boosted
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035873
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035873
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706962755496

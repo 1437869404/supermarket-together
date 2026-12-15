@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: InGame_tr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: f7cf3e506450bf440a727a480ed8ef6a, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035986
+    - rid: 1284829025104035986
+    - rid: 1284829025104035986
+    - rid: 1284829025104035986
+    - rid: 1284829025104035986
+  m_TableData:
+  - m_Id: 50617229312
+    m_Localized: FIYAT GIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458270023680
+    m_Localized: Ort. Maliyet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 592127041536
+    m_Localized: Fiyat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727280099328
+    m_Localized: Kar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466271598911488
+    m_Localized: Magaza Seviyesi {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 489272721645568
+    m_Localized: 'Gerekli Magaza Seviyesi: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 505924620230656
+    m_Localized: 'PIYASA FIYATI: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13797206494912512
+    m_Localized: 'Depo gerekli: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47962151869644800
+    m_Localized: Onaylandı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80062310636814336
+    m_Localized: Yükleme Alanı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85888850128961536
+    m_Localized: 'Gereken lisans miktarı :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87721657298501632
+    m_Localized: 'Gerekli otomatik kasa: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94943028402601984
+    m_Localized: Iflas kredisi zaten bir kez alınmıs.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035986
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 466271598911488
+        - id: 489272721645568
+        - id: 505924620230656
+        - id: 13797206494912512
+        - id: 87721657298501632

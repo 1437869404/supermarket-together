@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_fr-FR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr-FR
+  m_SharedData: {fileID: 11400000, guid: af153894455717a4bb134cf155960211, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 119642890240
+    m_Localized: Nouvelle Partie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Localized: Continuer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Localized: Paramètres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Localized: Quitter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Localized: Résolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Localized: Plein Écran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Localized: Qualité Graphique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Localized: Sensibilité de la Souris
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Localized: Retour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Localized: Sauvegarder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Localized: Quitter vers le Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Localized: Quitter vers le Bureau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Localized: Sauvegarde...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Localized: Ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Localized: Commencer une Nouvelle Journée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Localized: Commencer une Nouvelle Partie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Localized: Champ visuel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Localized: Inverser l'axe Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Localized: Inverser l'axe X
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Localized: Rotation de la manette Sensibilité
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Localized: Gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Localized: Graphique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Localized: Synchronisation verticale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Localized: Volume principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Localized: Volume de la musique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Localized: Volume des effets sonores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Localized: Paramètres graphiques avancés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Localized: Qualité des textures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Localized: Anticrénelage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Localized: Qualité de l'ombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Localized: Filtre de mise à l'échelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Localized: Exécuter en arrière-plan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Localized: Post-traitement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Localized: Limite de FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Localized: Langue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Localized: Aucun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Localized: Chargement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Localized: Suspension
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Localized: La voix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Localized: FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Localized: RECHARGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Localized: "Vous êtes sur le point de créer un nouveau jeu?\nCe sera enlever le vieux Save."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Localized: ﻿C'est exact.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

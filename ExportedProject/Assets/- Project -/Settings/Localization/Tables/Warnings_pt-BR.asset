@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: Um cliente está esperando para comprar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: Você está vendendo um produto sem determinar seu preço
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: 'Novos produtos disponíveis '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: Preços de mercado alterados para os seguintes produtos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: Confira o computador para mais detalhes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: Pago automaticamente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: Bem-vindo ao Supermarket Simulator!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "Você começará com uma pequena loja e crescerá até se tornar um supermercado incrível. Comece <color=#6ED7FF>comprando produtos</color> para vender e <color=#6ED7FF>coloque-os</color> nas prateleiras. Não se esqueça de <color=#6ED7FF>definir os preços</color> com lucro para <color=#6ED7FF>evitar a falência</color>.\r\n\r\nDivirta-se!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: Despesas Diárias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: Você receberá <color=#6ED7FF>contas diárias</color> a partir de <color=#6ED7FF>hoje</color>. Certifique-se de <color=#6ED7FF>pagar as contas</color> usando o seu computador antes da <color=#6ED7FF>data de vencimento</color> ou elas serão pagas <color=#6ED7FF>automaticamente</color>.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>Quantos mais eletrodomésticos, mais caras serão as despesas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: Não foi possível salvar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: O arquivo salvo está aberto em outro lugar ou não há espaço de armazenamento suficiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: Não foi possível salvar porque você não tem as permissões necessárias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: Um cliente está esperando por ajuda(toque longo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>O carrinho está cheio'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: Uso de tablets
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

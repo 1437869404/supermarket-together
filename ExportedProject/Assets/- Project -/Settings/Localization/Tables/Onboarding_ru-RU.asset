@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035968
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: Получение денег обратно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: Вы можете вернуть свои деньги, нажав на кнопку в списке.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: Заказывайте товары с помощью компьютера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: ОБУЧЕНИЕ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: Заберите только что прибывшие коробки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: Разместите товары на полках
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: Установите цену продукта
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: Откройте магазин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: Ждите первого клиента
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: Взаимодействуйте с прилавком
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: Сканируйте товары, нажимая на кнопку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: Примите оплату от клиента
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: Соберите нужную сумму сдачи, выбирая деньги в кассе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: Нажмите Enter, чтобы одобрить оформление заказа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: Включите свет, используя настенный переключатель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: Дождитесь второго клиента
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: Комплексные продукты для сканирования
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: Возьмите у клиента кредитную карту
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: Взаимодействие с устройством считывания карт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: Введите точную итоговую сумму
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: Нажмите кнопку одобрения, чтобы утвердить кассу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: Выбросьте пустую коробку в мусорный бак на улице
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035968
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

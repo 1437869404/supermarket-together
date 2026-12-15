@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93e9d7fc9cae64a3e049b81c7de50eb3, type: 3}
+  m_Name: 141_Freezer_Triple_Pine Glade
+  m_EditorClassIdentifier:
+  ID: 141
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:a3f3f6b6c25a4236a31c8aae9c0d8f82
+    m_TableEntryReference:
+      m_KeyId: 46044517603917824
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  BoxSize: 6
+  FurnitureIcon: {fileID: 21300000, guid: 6a899636d3884444bafbb7e1f6a974ca, type: 2}
+  AtlasIndex: 1
+  AtlasPosition: {x: 4, y: 3}
+  FurniturePrefab: {fileID: 1709254077376921, guid: 736216d445ab83240a21c0ae36645c31, type: 2}
+  FurnitureColor: {r: 0.8196079, g: 0.7960784, b: 0.5372549, a: 1}
+  DisplaySubType: 10
+  IsMainFurniture: 0
+  Cost: 575
+  DisplayType: 0
+  references:
+    version: 2
+    RefIds: []

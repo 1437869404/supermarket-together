@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Daily Statistics_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: b8c93968c3bb1a0448cd2a1cd1989618, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036007
+  m_TableData:
+  - m_Id: 297196167168
+    m_Localized: 매일 통계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 437894094848
+    m_Localized: 고객
+    m_Metadata:
+      m_Items: []
+  - m_Id: 512309436416
+    m_Localized: '만족한 고객:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 605825638400
+    m_Localized: '찾을 수 없는 제품:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 709563359232
+    m_Localized: '비싼 제품:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 805235433472
+    m_Localized: '거스름돈 부족:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 893064159232
+    m_Localized: '총 고객 수:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984638398464
+    m_Localized: 상점 레벨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1079190593536
+    m_Localized: '상점 포인트:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1157452111872
+    m_Localized: 수입
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1303220953088
+    m_Localized: '수입:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1382317137920
+    m_Localized: '공급 비용:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509245165568
+    m_Localized: '업그레이드 비용:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654108037120
+    m_Localized: '임대료:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1732134674432
+    m_Localized: '요금:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819845959680
+    m_Localized: '총이익:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1927358554112
+    m_Localized: '잔고:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044786483200
+    m_Localized: 파산
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77510657952858112
+    m_Localized: '사용자 지정 비용:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523276847792128
+    m_Localized: '대출 수입:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523281855791104
+    m_Localized: '대출 상환:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523285739716608
+    m_Localized: '직원 급여:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95640955282407424
+    m_Localized: 원한다면 ${0} 대출을 구매하고 게임을 계속할 수 있습니다. {2}일 이내에 ${1} 형식으로 대출금을 지불해야 합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95681615544860672
+    m_Localized: 이 대출금을 전액 지불하지 않고 다시 마이너스 잔액에 빠지면 게임이 종료됩니다.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036007
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 95640955282407424

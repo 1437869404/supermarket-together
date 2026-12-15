@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6aa3206ef31703b1abe588bffa26f878, type: 3}
+  m_Name: Fridge_DisplayFridge_single
+  m_EditorClassIdentifier:
+  subType: 14
+  mainDisplaySO: {fileID: 11400000, guid: 891c01716900f0e4dba7b36a58ec55f1, type: 2}
+  variants:
+  - {fileID: 11400000, guid: 82040c006403a67459d14c8a476e42fe, type: 2}
+  - {fileID: 11400000, guid: 853511d0570843440a10380f21949c9b, type: 2}
+  - {fileID: 11400000, guid: 18d2483976b187f4f8fe513e331efd12, type: 2}
+  - {fileID: 11400000, guid: dad88a96d7ceba44f9b02e17376af987, type: 2}
+  - {fileID: 11400000, guid: 1d109fb2fede61348bc01a0b265d3eda, type: 2}
+  - {fileID: 11400000, guid: 1b763b9a02e0bf548b3d7328035534a8, type: 2}
+  - {fileID: 11400000, guid: 4866d81e86d837046bba9114f7a63b43, type: 2}
+  - {fileID: 11400000, guid: 4f42403b0db05604c91dd2cde98377e2, type: 2}
+  - {fileID: 11400000, guid: e911bc045d6dfe44eb269cc9b2b1922a, type: 2}
+  - {fileID: 11400000, guid: dabd74da026a3d14fa5a14c5c578c9cc, type: 2}
+  - {fileID: 11400000, guid: ffc258177def02542bb7e9ad05f5d318, type: 2}
+  - {fileID: 11400000, guid: 992f4a8e16df49f4b9634bec0e9e5c1c, type: 2}
+  - {fileID: 11400000, guid: dd460759e81c338448f89e9689d8e2f3, type: 2}

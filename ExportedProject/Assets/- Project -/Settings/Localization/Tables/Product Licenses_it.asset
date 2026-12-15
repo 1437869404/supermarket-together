@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Product Licenses_it
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 8e9b434cfe11b044da194a72866b5ef9, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036024
+  m_TableData:
+  - m_Id: 5553627136
+    m_Localized: Pacchetto Iniziale I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134926934016
+    m_Localized: Pacchetto Iniziale II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183580860416
+    m_Localized: Pacchetto Medio I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 543737356288
+    m_Localized: Pacchetto Predefinito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5509054618701824
+    m_Localized: Licenza del Prodotto {0}
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036024
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 5509054618701824

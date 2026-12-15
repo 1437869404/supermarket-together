@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Computer_it
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 0c83f9ae0a8a9f74ab16ec9e7f0c4db3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+    - rid: 1284829025104036015
+  m_TableData:
+  - m_Id: 61639860224
+    m_Localized: MERCATO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197216542720
+    m_Localized: GESTIONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 470118932480
+    m_Localized: Prodotti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 577983848448
+    m_Localized: Arredamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781776691200
+    m_Localized: "Cerca...\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1026195562496
+    m_Localized: Nessun prodotto trovato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3024026443776
+    m_Localized: Visualizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199109275648
+    m_Localized: Prezzo Unitario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3406232395776
+    m_Localized: Importo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3507449339904
+    m_Localized: Totale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3613896581120
+    m_Localized: Aggiungi Al Carrello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5234273656832
+    m_Localized: CARRELLO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5360497041408
+    m_Localized: Ordine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455066013696
+    m_Localized: Spedizione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5744082919424
+    m_Localized: Importo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5821308444672
+    m_Localized: Resto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5917668384768
+    m_Localized: Acquista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6003437707264
+    m_Localized: Chiuso dopo le 9PM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6173869056000
+    m_Localized: Nome prodotto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6309261189120
+    m_Localized: Quantità
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6792403066880
+    m_Localized: Licenze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6891124400128
+    m_Localized: Fatture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7016081104896
+    m_Localized: Sviluppo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7109135933440
+    m_Localized: Assunzione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7217348976640
+    m_Localized: Magazzino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7470303256576
+    m_Localized: Personalizzazione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7670732267520
+    m_Localized: Acquista questa licenza per riuscire a vendere questi prodotti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8182085033984
+    m_Localized: FATTURE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8316604751872
+    m_Localized: AFFITTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8516555612160
+    m_Localized: Fattura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8599388921856
+    m_Localized: Data Fattura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8701742522368
+    m_Localized: Data di Scadenza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9127011393536
+    m_Localized: Paga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9432323170304
+    m_Localized: Acquista questa sezione per espandere il tuo supermercato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9629308657664
+    m_Localized: -Espandi di <color=#81FFBC>4x4m</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 447444047732736
+    m_Localized: Cassa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448184405303296
+    m_Localized: Registratore di Cassa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448310360252416
+    m_Localized: Ricevuto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448580662173696
+    m_Localized: Resto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449539563954176
+    m_Localized: Dando...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449985024204800
+    m_Localized: Soldi Non Sufficienti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451108313341952
+    m_Localized: TUTTE LE FATTURE SONO STATE PAGATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451224453619712
+    m_Localized: TUTTI GLI AFFITTI SONO STATI PAGATI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451683314671616
+    m_Localized: ACQUISTA TUTTE LE LICENZE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452323482902528
+    m_Localized: 'Acquistato: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452700798296064
+    m_Localized: PROSSIMAMENTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459383335395328
+    m_Localized: 'Fattura: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459502831116288
+    m_Localized: 'Affitto: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4697101196173312
+    m_Localized: 'Personale: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808337851490304
+    m_Localized: 'Prestito: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808600498806784
+    m_Localized: TUTTE LE RATE SONO STATE PAGATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1813017847504896
+    m_Localized: Rimborso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028605617086464
+    m_Localized: PIÙ IMPIEGATI PROSSIMAMENTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028907401453568
+    m_Localized: 'Cassiere: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029127048765440
+    m_Localized: Cassa Automatizzata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029385090736128
+    m_Localized: Assumere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029472638443520
+    m_Localized: Licenziare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030805105909760
+    m_Localized: 'Salario Giornaliero: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030965483511808
+    m_Localized: 'Costo di Assunzione: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5031201052401664
+    m_Localized: Pagamento Completo {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040377703014400
+    m_Localized: MAGAZZINO BLOCCATO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040604530974720
+    m_Localized: MAGAZZINO ACQUISTATO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040758667452416
+    m_Localized: Il magazzino é vicino al tuo negozio.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040951295057920
+    m_Localized: ESPANSIONE DEL MAGAZZINO E ALTRI CONTENUTI PROSSIMAMENTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041278396243968
+    m_Localized: BANCA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041422139236352
+    m_Localized: Prestiti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041541882421248
+    m_Localized: Pagamenti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041997174120448
+    m_Localized: BLOCCATO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042342713466880
+    m_Localized: Interesse Quotidiano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042467322044416
+    m_Localized: Rimborso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042571818934272
+    m_Localized: Pagamento Giornaliero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042716098797568
+    m_Localized: Durata Del Prestito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043185596604416
+    m_Localized: Richiedere Prestito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043319294238720
+    m_Localized: Già Preso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043468737290240
+    m_Localized: Pagamento Rimanente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043591932387328
+    m_Localized: Numero di Pagamenti Rimasti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043708387237888
+    m_Localized: Importo del Pagamento Anticipato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043858761424896
+    m_Localized: Pagare In Anticipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5044323091849216
+    m_Localized: Tassa per Ritardato Pagamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045498658791424
+    m_Localized: DETTAGLI PRESTITO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045639847452672
+    m_Localized: Prestiti Presi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045829278998528
+    m_Localized: Pagamenti Rimasti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5046186134577152
+    m_Localized: Debiti Totali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055601453670400
+    m_Localized: Affitto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10475959933575168
+    m_Localized: ACQUISTA TUTTE LE SEZIONI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12217935603277824
+    m_Localized: Rifornitore {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218486961315840
+    m_Localized: 'Acquista lo scaffale: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218350193451008
+    m_Localized: Rifornisce gli scaffali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47798091014246400
+    m_Localized: Modifica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47832706785640448
+    m_Localized: 'Costo: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47835360907657216
+    m_Localized: Colore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49922962837880832
+    m_Localized: Migliora il tuo negozio per sbloccare la personalizzazione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54691899015397376
+    m_Localized: Lavoro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54692267510169600
+    m_Localized: Utilizzare rack non etichettati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56870159600992256
+    m_Localized: LETTORE MUSICALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487581820878848
+    m_Localized: Successiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487605162180608
+    m_Localized: Precedente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56488001284833280
+    m_Localized: Scegli uno stile d'ingresso per il negozio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60406828031688704
+    m_Localized: Non hai nessun altoparlante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689706044899328
+    m_Localized: Prezzo di mercato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77866926916124672
+    m_Localized: PREZZI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688932950786048
+    m_Localized: Costo precedente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689543515619328
+    m_Localized: Costo attuale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688306191745024
+    m_Localized: Prodotto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689277194092544
+    m_Localized: Ultima modifica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816655953805312
+    m_Localized: Oggi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816683250335744
+    m_Localized: '{0}  giorno fa'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83328790274146304
+    m_Localized: Qualche tempo fa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83348993952153600
+    m_Localized: Tavoletta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85827526934036480
+    m_Localized: Un tablet per ordinare i prodotti scansionando le etichette sugli scaffali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85836009368616960
+    m_Localized: Acquista 3 licenze per sbloccare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85837825032486912
+    m_Localized: Acquistato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549492375535616
+    m_Localized: Cassieri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549572776148992
+    m_Localized: Rifornitori
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549671774306304
+    m_Localized: Aiutanti del cliente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87659823103131648
+    m_Localized: Assistente clienti {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87660993544634368
+    m_Localized: Aiuta i clienti bloccati alla cassa automatica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17329633833046016
+    m_Localized: "Multifunctional\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17975949848268800
+    m_Localized: "PURCHASE\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18073569388187648
+    m_Localized: Unlock to get a large amount of background music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18078964353650688
+    m_Localized: Unlock to get the "paint" and "floor" features
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036015
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 459383335395328
+        - id: 459502831116288
+        - id: 452323482902528
+        - id: 4697101196173312
+        - id: 5030805105909760
+        - id: 5028907401453568
+        - id: 1808337851490304
+        - id: 5031201052401664
+        - id: 5030965483511808
+        - id: 12217935603277824
+        - id: 12218486961315840
+        - id: 47832706785640448
+        - id: 81816683250335744
+        - id: 87659823103131648

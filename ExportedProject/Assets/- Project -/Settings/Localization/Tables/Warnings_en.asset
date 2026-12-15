@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: A customer is waiting for checkout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: You're selling a product without setting its price
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: New products are available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: Market prices changed for following products
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: See computer for more details
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: Paid automatically
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: "Welcome to Supermarket Simulator!\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "You'll start with a small store and grow to an awesome supermarket. Start by <color=#6ED7FF>purchasing goods</color> to sell and <color=#6ED7FF>place</color> them onto the shelves. Don't forget to <color=#6ED7FF>set the prices</color> with a profit to <color=#6ED7FF>avoid bankruptcy</color>.\n\nHave fun!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: Daily Expenses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: You'll receive <color=#6ED7FF>daily bills</color> starting <color=#6ED7FF>today</color>. Make sure to <color=#6ED7FF>pay the bills</color> using your computer before their <color=#6ED7FF>due date</color> or they'll be paid <color=#6ED7FF>automatically</color>.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>The more electrical devices, the more expensive the bills.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: Couldn't save successfuly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: The save file is open elsewhere or there is not enough storage space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: Could not save as you do not have the required permissions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: A customer is waiting for help(Long press)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0> Cart is full'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: Tablet usage
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Objective_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: aca0aad0ad1532f45b76da01fcfea6d3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036011
+  m_TableData:
+  - m_Id: 40043388928
+    m_Localized: 목표
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355123699712
+    m_Localized: 체크아웃 수행
+    m_Metadata:
+      m_Items: []
+  - m_Id: 637547159552
+    m_Localized: '냉장고 또는 선반 구매 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 874617610240
+    m_Localized: 컴퓨터를 사용하여 제품 라이선스 구매
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061452881920
+    m_Localized: 상점을 확장하기 위해 컴퓨터를 사용하여 새로운 섹션 구매
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85472786731663360
+    m_Localized: 매장 이름 지정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473230375780352
+    m_Localized: 시장에서 페인트를 구매하고 벽을 페인트하세요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473443073130496
+    m_Localized: 시장에서 태블릿 구입
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900344400969728
+    m_Localized: 을 눌러 도구 휠을 열고 태블릿을 선택하세요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900553738682368
+    m_Localized: '<sprite=0> 소유한 제품의 양을 보여줍니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473909525872640
+    m_Localized: 태블릿에서 주문 구매
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036011
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 85900344400969728

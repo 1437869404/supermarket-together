@@ -1,0 +1,286 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Hints_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: 70785c549fd4c03448f496cab3732b28, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+    - rid: 1284829025104036009
+  m_TableData:
+  - m_Id: 1047485849600
+    m_Localized: '{0} 놓기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1212863062016
+    m_Localized: '{0} 던지기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1264020987904
+    m_Localized: '{0} 열기 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1365858689024
+    m_Localized: '{0} 닫기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1459160981504
+    m_Localized: '{0} 회전시키기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1535316959232
+    m_Localized: '취소 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1582939086848
+    m_Localized: '{0} 놓기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1630850621440
+    m_Localized: '{0} 가져오기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1681211629568
+    m_Localized: '{0} 버리기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1810085814272
+    m_Localized: '{0} 뒤로 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1851206770688
+    m_Localized: '{0} 스캔'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1950599192576
+    m_Localized: '{0} 제거하기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2045524680704
+    m_Localized: '{0} 승인'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2115074629632
+    m_Localized: '{0} 포장 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2219504410624
+    m_Localized: '{0} 가져 오기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2554654466048
+    m_Localized: '{0} 들다 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2439940251648
+    m_Localized: '{0} 상호 작용'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2711269777408
+    m_Localized: '{0} 켜기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2754538217472
+    m_Localized: '{0} 끄기 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2852018036736
+    m_Localized: '{0} 가격 설정'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2931235856384
+    m_Localized: '{0} 가게 닫기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3051880816640
+    m_Localized: '{0} 가게 열기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8225529634816
+    m_Localized: '{0} 추가'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11364527969865728
+    m_Localized: '{0} 레이블 지우기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11995207655358464
+    m_Localized: '{0} 판매(보류)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16342997802024960
+    m_Localized: '{0} 결제를 엽니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16343619012001792
+    m_Localized: '{0} 결제를 닫습니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783192266997760
+    m_Localized: '{0} 페인트'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783356494970880
+    m_Localized: '{0} 그랩 버킷'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59458416068231168
+    m_Localized: '{0} 탐색'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61291307492409344
+    m_Localized: '{0} 입구 이동'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61294322546868224
+    m_Localized: '{0} 입구 변경'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61301368767873024
+    m_Localized: '{0} 값 변경'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63060735703875584
+    m_Localized: '{0} 선택'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63062191643262976
+    m_Localized: '{0} 왼쪽 컴퓨터'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895538279022592
+    m_Localized: '{0} 삭제'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895650476654592
+    m_Localized: '{0} 점'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82322713169330176
+    m_Localized: '{0} 장바구니에 추가'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82672121509543936
+    m_Localized: '{0} 구매'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82683395626729472
+    m_Localized: '{0} 바구니에서 제거'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82726378769383424
+    m_Localized: '{0} 도움말(보류)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86661869822427136
+    m_Localized: '{0} 도구 휠'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82281621555953664
+    m_Localized: '{0} 속도를 높이다'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036009
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 2554654466048
+        - id: 2931235856384
+        - id: 2852018036736
+        - id: 2754538217472
+        - id: 3051880816640
+        - id: 8225529634816
+        - id: 2711269777408
+        - id: 2219504410624
+        - id: 2439940251648
+        - id: 1810085814272
+        - id: 1851206770688
+        - id: 1950599192576
+        - id: 2045524680704
+        - id: 2115074629632
+        - id: 1681211629568
+        - id: 1582939086848
+        - id: 1630850621440
+        - id: 1535316959232
+        - id: 1459160981504
+        - id: 1365858689024
+        - id: 1264020987904
+        - id: 1212863062016
+        - id: 1047485849600
+        - id: 11364527969865728
+        - id: 11995207655358464
+        - id: 16343619012001792
+        - id: 16342997802024960
+        - id: 45783192266997760
+        - id: 45783356494970880
+        - id: 82322713169330176
+        - id: 63895650476654592
+        - id: 63895538279022592
+        - id: 61291307492409344
+        - id: 63062191643262976
+        - id: 61301368767873024
+        - id: 61294322546868224
+        - id: 59458416068231168
+        - id: 63060735703875584
+        - id: 82672121509543936
+        - id: 82683395626729472
+        - id: 82726378769383424
+        - id: 86661869822427136
+        - id: 79552766319706112
+        - id: 82281621555953664

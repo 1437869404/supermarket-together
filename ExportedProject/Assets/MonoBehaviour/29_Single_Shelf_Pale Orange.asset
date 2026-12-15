@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93e9d7fc9cae64a3e049b81c7de50eb3, type: 3}
+  m_Name: 29_Single_Shelf_Pale Orange
+  m_EditorClassIdentifier:
+  ID: 29
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:a3f3f6b6c25a4236a31c8aae9c0d8f82
+    m_TableEntryReference:
+      m_KeyId: 44983341205864448
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  BoxSize: 6
+  FurnitureIcon: {fileID: 21300000, guid: dbc5ee08a469177478c97348ecb344fb, type: 2}
+  AtlasIndex: 1
+  AtlasPosition: {x: 0, y: 1}
+  FurniturePrefab: {fileID: 1709254077376921, guid: c3f6dcc7ef07ebd468bcfb1b61b334ca, type: 2}
+  FurnitureColor: {r: 0.9137255, g: 0.654902, b: 0.4431373, a: 1}
+  DisplaySubType: 2
+  IsMainFurniture: 0
+  Cost: 125
+  DisplayType: 3
+  references:
+    version: 2
+    RefIds: []

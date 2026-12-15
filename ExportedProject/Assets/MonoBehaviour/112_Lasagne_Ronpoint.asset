@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 112_Lasagne_Ronpoint
+  m_EditorClassIdentifier:
+  ID: 112
+  ProductName: Lasagne
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 712091380166656
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Ronpoint
+  ProductIcon: {fileID: 21300000, guid: 01d298ab63fec304a84322408d2b1dfb, type: 2}
+  AtlasIndex: 4
+  AtlasPosition: {x: 4, y: 7}
+  ProductDisplayType: 1
+  Category: 0
+  ProductPrefab: {fileID: 114703437598541787, guid: 8c7a1f4f615eb154a90d2921380e2307, type: 2}
+  ProductAmountOnPurchase: 24
+  BasePrice: 11.99
+  MinDynamicPrice: 9.98
+  MaxDynamicPrice: 12.9
+  OptimumProfitRate: 30
+  MaxProfitRate: 100
+  GridLayoutInBox:
+    boxSize: 2
+    productCount: 24
+    firstObjectPosition: {x: -0.14, y: 0.05, z: 0.1}
+    productAngles: {x: -90, y: 180, z: 0}
+    spacing: {x: -0.28, y: 0.075, z: -0.15}
+    productPlacement: {x: 2, y: 3}
+    scaleMultiplier: 1
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 12
+    firstObjectPosition: {x: 0.12, y: 0, z: -0.1}
+    productAngles: {x: 0, y: 0, z: 0}
+    spacing: {x: 0.24, y: 0.123, z: 0.12}
+    productPlacement: {x: 2, y: 3}
+    scaleMultiplier: 0.9
+  ItemGridSize: {x: 3, y: 1}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

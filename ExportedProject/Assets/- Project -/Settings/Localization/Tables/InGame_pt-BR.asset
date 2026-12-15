@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: InGame_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: f7cf3e506450bf440a727a480ed8ef6a, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035931
+    - rid: 1284829025104035931
+    - rid: 1284829025104035931
+    - rid: 1284829025104035931
+    - rid: 1284829025104035931
+  m_TableData:
+  - m_Id: 727280099328
+    m_Localized: Lucro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 592127041536
+    m_Localized: Preço
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50617229312
+    m_Localized: INSERIR PREÇO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458270023680
+    m_Localized: Custo Médio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466271598911488
+    m_Localized: Loja Nível {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 489272721645568
+    m_Localized: Nível da Loja Necessário {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 505924620230656
+    m_Localized: 'PREÇO DE MERCADO: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13797206494912512
+    m_Localized: 'Armazenamento necessário: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47962151869644800
+    m_Localized: Aprovado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80062310636814336
+    m_Localized: Área de entrega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85888850128961536
+    m_Localized: 'Contagem de licenças necessária:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87721657298501632
+    m_Localized: 'Check-out automático obrigatório: {0}'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035931
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 466271598911488
+        - id: 489272721645568
+        - id: 505924620230656
+        - id: 13797206494912512
+        - id: 87721657298501632

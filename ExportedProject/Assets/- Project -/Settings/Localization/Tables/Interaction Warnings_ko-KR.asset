@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Warnings_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: ff70e254668cf694b9ba81703267512f, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+    - rid: 1284829025104036010
+  m_TableData:
+  - m_Id: 37115764736
+    m_Localized: '{0} 부족한 거스름돈'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17458958540800
+    m_Localized: '{0} 제품은 {1}에 놓여져야 합니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17721383559168
+    m_Localized: '{0} 제품은 동일해야 합니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17827390398464
+    m_Localized: '{0} 디스플레이가 가득 참'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18038594576384
+    m_Localized: '{0} 상자가 가득 참'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18141375995904
+    m_Localized: '{0} 여기에 던질 수 없음'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18336138502144
+    m_Localized: '{0} 상자 크기가 일치하지 않음'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3309744060473344
+    m_Localized: '{0}결제 금액이 잘못되었습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9096696135262208
+    m_Localized: '{0} 랙이 꽉 찼습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11765365181644800
+    m_Localized: '{0} 제품이 있을 때 레이블을 제거할 수 없습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17224913224859648
+    m_Localized: '{0} 결제가 마감되었습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41319683816325120
+    m_Localized: '{0} 이름이 너무 깁니다(최대 15자).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45806032760471552
+    m_Localized: '{0} 벽이 이미 같은 색입니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45800851595460608
+    m_Localized: '{0} 버킷에 페인트가 없습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216959172542464
+    m_Localized: '{0} 바닥이 이미 같은 색입니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216962049835008
+    m_Localized: '{0} 상자가 비어 있습니다'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84087403650187264
+    m_Localized: 장바구니 가득
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036010
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 37115764736
+        - id: 17458958540800
+        - id: 17721383559168
+        - id: 17827390398464
+        - id: 18038594576384
+        - id: 18141375995904
+        - id: 18336138502144
+        - id: 3309744060473344
+        - id: 9096696135262208
+        - id: 11765365181644800
+        - id: 17224913224859648
+        - id: 41319683816325120
+        - id: 45806032760471552
+        - id: 45800851595460608
+        - id: 47216959172542464
+        - id: 47216962049835008

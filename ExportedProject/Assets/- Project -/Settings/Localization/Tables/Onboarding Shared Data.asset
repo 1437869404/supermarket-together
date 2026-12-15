@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Onboarding
+  m_TableCollectionNameGuidString: 0f37e2cc7b8e4dd99a0fa6ecaa86775a
+  m_Entries:
+  - m_Id: 40731254784
+    m_Key: _takingMoneyBackTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Key: _takingMoneyBackMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Key: _orderGoods
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Key: _tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Key: _pickUpBoxes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Key: _placeProducts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Key: _setPrice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Key: _openStore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Key: _waitForCustomer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Key: _interactCounter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Key: _scanProducts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Key: _takePayment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Key: _collectChange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Key: _approveCheckout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Key: _turnOnLights
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Key: _waitForSecondCustomer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Key: _completeScanning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Key: _takeCreditCard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Key: _interactCardReader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Key: _enterExactTotal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Key: _approveCardReader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Key: _trashBin
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035877
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035877
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706965745089

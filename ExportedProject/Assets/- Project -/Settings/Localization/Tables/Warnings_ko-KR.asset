@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: 고객이 계산대에서 기다리고 있습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: 가격을 설정하지 않고 제품을 판매하고 있습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: 새로운 제품이 준비되었습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: 시장 가격이 다음 제품에 대해 변경되었습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: 자세한 내용은 컴퓨터를 참조하십시오
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: 자동으로 지불되었습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: 슈퍼마켓 시뮬레이터에 오신 것을 환영합니다!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "작은 상점에서 멋진 슈퍼마켓으로 성장하십시오. 판매할 상품을 <color=#6ED7FF>구매</color>하고 그것들을 선반에 <color=#6ED7FF>배치</color>하는 것으로 시작하세요. 파산을 <color=#6ED7FF>피하기 위해</color> 이윤을 남기고 가격을 <color=#6ED7FF>설정</color>하는 것을 잊지 마세요.\r\n\r\n즐거운 시간 보내세요!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: 일일 지출
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: 오늘부터 <color=#6ED7FF>일일 청구서</color>를 받게 될 것입니다. 마감일 전에 컴퓨터를 사용하여 청구서를 <color=#6ED7FF>지불</color>하는 것을 잊지 마세요. 그렇지 않으면 <color=#6ED7FF>자동으로 지불</color>됩니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>전기 기기가 많을수록 청구서가 비쌀 것입니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: 성공적으로 저장할 수 없습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: 저장 파일이 다른 곳에 열려 있거나 저장 공간이 충분하지 않습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: 필요한 권한이 없으므로 저장할 수 없습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: 고객이 도움을 기다리고 있습니다(길게 누르기)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>장바구니가 꽉 찼습니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: 태블릿 사용량
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

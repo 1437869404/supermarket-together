@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Objective_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: aca0aad0ad1532f45b76da01fcfea6d3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035901
+  m_TableData:
+  - m_Id: 40043388928
+    m_Localized: OBJECTIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355123699712
+    m_Localized: Perform checkouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 637547159552
+    m_Localized: Purchase a fridge or shelf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 874617610240
+    m_Localized: Purchase product license using computer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061452881920
+    m_Localized: Purchase a new section using your computer to expand your store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85472786731663360
+    m_Localized: Name your store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473230375780352
+    m_Localized: Purchase a paint from market and paint walls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473443073130496
+    m_Localized: Buy a Tablet from market
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473909525872640
+    m_Localized: Purchase an order from your tablet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900344400969728
+    m_Localized: Open the Tool Wheel and pick the Tablet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900553738682368
+    m_Localized: '<sprite=0> shows amount of owned product'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035901
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 85900344400969728

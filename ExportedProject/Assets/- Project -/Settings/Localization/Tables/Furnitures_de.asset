@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Furnitures_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: b7b75e02e2fd4ca488c14ae368084880, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10628734976
+    m_Localized: Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49933557760
+    m_Localized: Kühlschrank A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107559100416
+    m_Localized: Kühlschrank B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166128361472
+    m_Localized: Gefrierschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 247770488832
+    m_Localized: Scheinwerfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4612005042692096
+    m_Localized: Kassenschalter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9729005817536512
+    m_Localized: Großes Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11636373694504960
+    m_Localized: Kassenschalter gespiegelt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983341205864448
+    m_Localized: Kleines Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983456620527616
+    m_Localized: Halbes Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983566733590528
+    m_Localized: Eckregal Innen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983678184636416
+    m_Localized: Eckregal Aussen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983741099196416
+    m_Localized: Viereckiges Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983789287555072
+    m_Localized: Halbes Viereckiges Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44984811976310784
+    m_Localized: Kleiner Gefrierschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46044517603917824
+    m_Localized: Großer Gefrierschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47518949425168384
+    m_Localized: Kleiner Kühlschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519037006430208
+    m_Localized: Großer Kühlschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519125644656640
+    m_Localized: Mini Kühlschrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519171215769600
+    m_Localized: Kleiner Kühlschrank abgerundet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519400677752832
+    m_Localized: Großer Kühlschrank abgerundet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47852057950076928
+    m_Localized: Kleines Regal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981222939672576
+    m_Localized: Selbstbedienungskasse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981227305943040
+    m_Localized: Selbstbedienungskasse gespiegelt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56795559433224192
+    m_Localized: Lautsprecher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66578146599813120
+    m_Localized: Kategorie-Zeichen
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

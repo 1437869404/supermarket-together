@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: InGame Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: InGame
+  m_TableCollectionNameGuidString: 132dea0e3e21444c97df849ca29963ee
+  m_Entries:
+  - m_Id: 727280099328
+    m_Key: _profit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 592127041536
+    m_Key: _price
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50617229312
+    m_Key: _ENTER_PRICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458270023680
+    m_Key: _avgCost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466271598911488
+    m_Key: _storeLevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 489272721645568
+    m_Key: _requiredStoreLevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 505924620230656
+    m_Key: _marketPrice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13797206494912512
+    m_Key: _requiredStorage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47962151869644800
+    m_Key: _approved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80062310636814336
+    m_Key: _loadingarea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85888850128961536
+    m_Key: _requiredlicensecount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87721657298501632
+    m_Key: _requiredSelfCheckout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94943028402601984
+    m_Key: _bankruptLockedLoan
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035871
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035871
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706962243289

@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: KeyboardControllersSpriteAtlas_Cropped_64
+  m_Rect:
+    serializedVersion: 2
+    x: 303.69153
+    y: 33.3556
+    width: 0.53305626
+    height: 1.6003132
+  m_Offset: {x: -31.033525, y: -32.875515}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 53.305573
+  m_Pivot: {x: -57.718105, y: -20.043175}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    0fafa02f10d887547bae948e69ed5198: 21300120
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000, guid: 5ae43d61098784844b657c748fbff3b9, type: 3}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 3
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 3
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 3
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 72
+      _typelessdata: ca48163ff1221f3f00000000ca48163ff1221f3f00000000ca48163f80551a3f00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 303.69153
+      y: 33.3556
+      width: 0.53305626
+      height: 1.6003132
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 53.305573, y: 272.6316, z: 53.305573, w: 1.3199768}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: 0.03533307, y: 1.1027882}
+    - {x: -0.004666898, y: 1.092781}
+    - {x: -0.004666898, y: 0.20214444}
+    - {x: 1.285333, y: 0.20214444}
+    - {x: 1.285333, y: 1.0627595}
+    - {x: 1.275333, y: 1.1027882}
+  - - {x: 0.43533307, y: 0.5123662}
+    - {x: 0.42533305, y: 0.5223733}
+    - {x: 0.42533305, y: 0.5123662}
+    - {x: 0.45533305, y: 0.5123662}
+    - {x: 0.4753331, y: 0.49235186}
+    - {x: 0.52533305, y: 0.49235186}
+    - {x: 0.56533307, y: 0.53238046}
+    - {x: 0.56533307, y: 0.56240195}
+    - {x: 0.53533304, y: 0.5924234}
+    - {x: 0.52533305, y: 0.5924234}
+    - {x: 0.4653331, y: 0.57240915}
+    - {x: 0.43533307, y: 0.6024305}
+    - {x: 0.42533305, y: 0.6324521}
+    - {x: 0.4153331, y: 0.67248064}
+    - {x: 0.42533305, y: 0.6824878}
+    - {x: 0.42533305, y: 0.7125092}
+    - {x: 0.4653331, y: 0.74253064}
+    - {x: 0.51533306, y: 0.73252356}
+    - {x: 0.57533306, y: 0.74253064}
+    - {x: 0.57533306, y: 0.53238046}
+    - {x: 0.53533304, y: 0.49235186}
+    - {x: 0.4653331, y: 0.49235186}
+    - {x: 0.45533305, y: 0.50235903}
+  - - {x: 0.16533309, y: 0.81258076}
+    - {x: 0.31533307, y: 0.81258076}
+    - {x: 0.34533307, y: 0.7725522}
+    - {x: 0.3253331, y: 0.70250213}
+    - {x: 0.21533307, y: 0.6824878}
+    - {x: 0.18533307, y: 0.6524663}
+    - {x: 0.18533307, y: 0.57240915}
+    - {x: 0.16533309, y: 0.57240915}
+  - - {x: 0.6753331, y: 0.81258076}
+    - {x: 0.81533307, y: 0.81258076}
+    - {x: 0.84533304, y: 0.7825593}
+    - {x: 0.8653331, y: 0.75253785}
+    - {x: 0.8653331, y: 0.64245915}
+    - {x: 0.84533304, y: 0.61243767}
+    - {x: 0.81533307, y: 0.58241624}
+    - {x: 0.7853331, y: 0.58241624}
+    - {x: 0.7753331, y: 0.57240915}
+    - {x: 0.6753331, y: 0.57240915}
+  - - {x: 0.95533305, y: 0.74253064}
+    - {x: 0.9953331, y: 0.7225164}
+    - {x: 1.005333, y: 0.7225164}
+    - {x: 1.035333, y: 0.74253064}
+    - {x: 1.075333, y: 0.74253064}
+    - {x: 1.0953331, y: 0.7125092}
+    - {x: 1.1053331, y: 0.57240915}
+    - {x: 1.0853331, y: 0.7125092}
+    - {x: 1.0553331, y: 0.74253064}
+    - {x: 1.015333, y: 0.74253064}
+    - {x: 0.9753331, y: 0.70250213}
+  - - {x: 0.4753331, y: 0.73252356}
+    - {x: 0.4453331, y: 0.692495}
+    - {x: 0.4453331, y: 0.62244487}
+    - {x: 0.4953331, y: 0.58241624}
+    - {x: 0.5553331, y: 0.5924234}
+    - {x: 0.5553331, y: 0.7125092}
+    - {x: 0.51533306, y: 0.73252356}
+  - - {x: 0.8053331, y: 0.80257356}
+    - {x: 0.7153331, y: 0.80257356}
+    - {x: 0.69533306, y: 0.7925665}
+    - {x: 0.69533306, y: 0.5924234}
+    - {x: 0.81533307, y: 0.5924234}
+    - {x: 0.8353331, y: 0.6324521}
+    - {x: 0.8353331, y: 0.76254505}
+  - - {x: 0.1953331, y: 0.80257356}
+    - {x: 0.1953331, y: 0.70250213}
+    - {x: 0.30533308, y: 0.70250213}
+    - {x: 0.31533307, y: 0.73252356}
+    - {x: 0.31533307, y: 0.7825593}
+    - {x: 0.2753331, y: 0.80257356}
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID:

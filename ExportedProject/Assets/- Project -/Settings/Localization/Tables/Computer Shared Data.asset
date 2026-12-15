@@ -1,0 +1,512 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Computer Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Computer
+  m_TableCollectionNameGuidString: 6bd3feae37e4440c8e0f99796c85fd97
+  m_Entries:
+  - m_Id: 3613896581120
+    m_Key: _addToCart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451108313341952
+    m_Key: _allBillsPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808600498806784
+    m_Key: _allInstallmentsPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451224453619712
+    m_Key: _allRentsPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85837825032486912
+    m_Key: _alreadyPurchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3406232395776
+    m_Key: _amount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83328790274146304
+    m_Key: _awhileago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5744082919424
+    m_Key: _balance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041278396243968
+    m_Key: _bank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8516555612160
+    m_Key: _bill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8599388921856
+    m_Key: _billDate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459383335395328
+    m_Key: _billPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6891124400128
+    m_Key: _bills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8182085033984
+    m_Key: _billsTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5234273656832
+    m_Key: _cart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029127048765440
+    m_Key: _cashierDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028907401453568
+    m_Key: _cashierName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549492375535616
+    m_Key: _cashiersTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448184405303296
+    m_Key: _cashRegister
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448580662173696
+    m_Key: _change
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47798091014246400
+    m_Key: _changeButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 447444047732736
+    m_Key: _checkout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56488001284833280
+    m_Key: _chooseEntranceStyleDesc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6003437707264
+    m_Key: _closedAfter9pm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47835360907657216
+    m_Key: _color
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452700798296064
+    m_Key: _comingSoon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47832706785640448
+    m_Key: _cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689543515619328
+    m_Key: _currentCost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87660993544634368
+    m_Key: _customerHelperDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87659823103131648
+    m_Key: _customerHelperName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549671774306304
+    m_Key: _customerHelpersTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7470303256576
+    m_Key: _customization
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49922962837880832
+    m_Key: _customizationIsLocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042342713466880
+    m_Key: _dailyInterest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042571818934272
+    m_Key: _dailyPayment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030805105909760
+    m_Key: _dailyWage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816683250335744
+    m_Key: _dayBefore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3024026443776
+    m_Key: _display
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8701742522368
+    m_Key: _dueDate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043708387237888
+    m_Key: _earlyPayoffAmount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9629308657664
+    m_Key: _expandingDetail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029472638443520
+    m_Key: _fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 577983848448
+    m_Key: _furnitures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449539563954176
+    m_Key: _giving
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7016081104896
+    m_Key: _growth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029385090736128
+    m_Key: _hire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7109135933440
+    m_Key: _hiring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030965483511808
+    m_Key: _hiringCost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689277194092544
+    m_Key: _lastChangeDate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5044323091849216
+    m_Key: _latePaymentFee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7670732267520
+    m_Key: _licencePurchaseDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6792403066880
+    m_Key: _licenses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043319294238720
+    m_Key: _loanAlreadyTaken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045498658791424
+    m_Key: _loanDetails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808337851490304
+    m_Key: _loanPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041422139236352
+    m_Key: _loans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045639847452672
+    m_Key: _loansTaken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042716098797568
+    m_Key: _loanTermLength
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041997174120448
+    m_Key: _locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197216542720
+    m_Key: _management
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61639860224
+    m_Key: _market
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689706044899328
+    m_Key: _marketPrice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028605617086464
+    m_Key: _moreEmployeesComingSoon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040951295057920
+    m_Key: _moreStorageContent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17329633833046016
+    m_Key: _multifunctional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56870159600992256
+    m_Key: _musicPlayer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487581820878848
+    m_Key: _next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449985024204800
+    m_Key: _noEnoughMoney
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1026195562496
+    m_Key: _noProduct
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043591932387328
+    m_Key: _numberOfPaymentsLeft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5360497041408
+    m_Key: _order
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9127011393536
+    m_Key: _pay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041541882421248
+    m_Key: _payments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045829278998528
+    m_Key: _paymentsRemaining
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043858761424896
+    m_Key: _payOffEarly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487605162180608
+    m_Key: _previous
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688932950786048
+    m_Key: _previousCost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77866926916124672
+    m_Key: _pricing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688306191745024
+    m_Key: _product
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6173869056000
+    m_Key: _productName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 470118932480
+    m_Key: _products
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5917668384768
+    m_Key: _purchase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10475959933575168
+    m_Key: _purchasedAllSections
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452323482902528
+    m_Key: _purchasedLicense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040604530974720
+    m_Key: _purchasedStorage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448310360252416
+    m_Key: _received
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5821308444672
+    m_Key: _remaining
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043468737290240
+    m_Key: _remainingPayment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055601453670400
+    m_Key: _rent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459502831116288
+    m_Key: _rentPaid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8316604751872
+    m_Key: _rentsTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1813017847504896
+    m_Key: _repayment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5031201052401664
+    m_Key: _requiredCheckoutObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218486961315840
+    m_Key: _requiredRackObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218350193451008
+    m_Key: _restockerDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12217935603277824
+    m_Key: _restockerName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549572776148992
+    m_Key: _restockersTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042467322044416
+    m_Key: _returnPayment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85836009368616960
+    m_Key: _scannedlockedtext
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781776691200
+    m_Key: _search
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9432323170304
+    m_Key: _sectionDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455066013696
+    m_Key: _shipping
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60406828031688704
+    m_Key: _speakerNotExist
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4697101196173312
+    m_Key: _staff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7217348976640
+    m_Key: _storage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040377703014400
+    m_Key: _storageIsLocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040758667452416
+    m_Key: _storageIsNextToStore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83348993952153600
+    m_Key: _tablet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85827526934036480
+    m_Key: _tabletdescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043185596604416
+    m_Key: _takeLoan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816655953805312
+    m_Key: _today
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3507449339904
+    m_Key: _total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5046186134577152
+    m_Key: _totalDebt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6309261189120
+    m_Key: _unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199109275648
+    m_Key: _unitPrice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451683314671616
+    m_Key: _unlockedAllLicences
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54692267510169600
+    m_Key: _useUnlabelledRacks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54691899015397376
+    m_Key: _working
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17975949848268800
+    m_Key: _purchaseMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18073569388187648
+    m_Key: _unlockMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18078964353650688
+    m_Key: _unlockDecoration
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035865
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035865
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1729855509976

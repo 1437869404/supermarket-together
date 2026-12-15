@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Customization_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: 2058d71fd5a77fd439a5a4bfed0b43e0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036006
+    - rid: 1284829025104036006
+    - rid: 1284829025104036006
+    - rid: 1284829025104036006
+    - rid: 1284829025104036006
+    - rid: 1284829025104036006
+  m_TableData:
+  - m_Id: 2016736081739776
+    m_Localized: 바닥  {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3077812963147776
+    m_Localized: '높이: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3078139254833152
+    m_Localized: '폭: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2631556426498048
+    m_Localized: 페인트 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2640133568462848
+    m_Localized: 페인트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3006097310515200
+    m_Localized: 스토어 이름
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3006504032174080
+    m_Localized: 스토어 이름 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3007408672243712
+    m_Localized: 입구 위치
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3007588767268864
+    m_Localized: 입구의 위치를 변경합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3007979055644672
+    m_Localized: 입구 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3008158374723584
+    m_Localized: 입구의 모양을 변경합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3069044577697792
+    m_Localized: 입구 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3070139945353216
+    m_Localized: 슈퍼마켓의 입구를 이동하세요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3076127054266368
+    m_Localized: 이름 입력
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3076589996376064
+    m_Localized: 슈퍼마켓의 이름을 입력하세요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3078532550524928
+    m_Localized: 텍스트 색상
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3079117702070272
+    m_Localized: 배경 색상
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9826392390123520
+    m_Localized: 바닥 {0} (기본)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9829197603553280
+    m_Localized: 페인트 {0} (기본)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22539871233163264
+    m_Localized: 아이콘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22540195104735232
+    m_Localized: 카테고리 이름 입력
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22542535199211520
+    m_Localized: 카테고리 이름
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40996087592026112
+    m_Localized: 도구
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69211251350491136
+    m_Localized: 장식
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036006
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 3077812963147776
+        - id: 3078139254833152
+        - id: 9826392390123520
+        - id: 9829197603553280
+        - id: 2016736081739776
+        - id: 2631556426498048

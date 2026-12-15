@@ -1,0 +1,452 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Products Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Products
+  m_TableCollectionNameGuidString: ab8a49d0b7b347fcb8a5a063ac72c9a1
+  m_Entries:
+  - m_Id: 49715453952
+    m_Key: _eggs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106258866176
+    m_Key: _cereal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 484081770496
+    m_Key: _slicedBread
+    m_Metadata:
+      m_Items: []
+  - m_Id: 551068999680
+    m_Key: _flour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 839389650944
+    m_Key: _oil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984504180736
+    m_Key: _pasta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044987809792
+    m_Key: _book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67163042193408
+    m_Key: _milk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67235800784896
+    m_Key: _bottledWater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67350603079680
+    m_Key: _peanutButter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67502998921216
+    m_Key: _cake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67535672549376
+    m_Key: _candy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67639527710720
+    m_Key: _coffeeDarkRoast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687461990871040
+    m_Key: _beerBlondeAle6Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687816900292608
+    m_Key: _beerBlondeAleKeg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688055929483264
+    m_Key: _beerBlondeAle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688082852720640
+    m_Key: _beerLager6Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688235630243840
+    m_Key: _beerLagerKeg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688321462480896
+    m_Key: _beerLager
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688381445222400
+    m_Key: _bleach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688383651426304
+    m_Key: _butter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688384297349120
+    m_Key: _cheeseMozarella
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689360454496256
+    m_Key: _cheeseParmesan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689361234636800
+    m_Key: _chicken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362232881152
+    m_Key: _chips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362568425472
+    m_Key: _chocolateBar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689363470200832
+    m_Key: _chocolatePowder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690005270016000
+    m_Key: _chocolateSpread
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690006234705920
+    m_Key: _cleaner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007144869888
+    m_Key: _clottedCream
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007270699008
+    m_Key: _coffeeLightRoast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690008189251584
+    m_Key: _coffeeMediumRoast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690009103609856
+    m_Key: _crabStick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690010022162432
+    m_Key: _dishwasherTablet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690824618913792
+    m_Key: _handSoap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690825667489792
+    m_Key: _honey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690829413003264
+    m_Key: _houmus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691104173469696
+    m_Key: _orangeJuice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691105154936832
+    m_Key: _shampoo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691106924933120
+    m_Key: _sodaCan6Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691108678152192
+    m_Key: _soda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691110443954176
+    m_Key: _toiletpaper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691112226533376
+    m_Key: _tuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691113996529664
+    m_Key: _vodka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691116605386752
+    m_Key: _whiskey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692047757651968
+    m_Key: _wine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692050811105280
+    m_Key: _appleJuice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692053906501632
+    m_Key: _catFood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710585855717376
+    m_Key: _dishSoapDurian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710586723938304
+    m_Key: _dishSoapLemon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711091919466496
+    m_Key: _dogFood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711166682935296
+    m_Key: _eggs4Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711244080427008
+    m_Key: _eggs12Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711248249565184
+    m_Key: _fabricSoftener
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711251584036864
+    m_Key: _frenchFries
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711254994006016
+    m_Key: _galetteHamCheese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711258408169472
+    m_Key: _greenBeans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711263814627328
+    m_Key: _groundBeef
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268034097152
+    m_Key: _hamPastry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268810043392
+    m_Key: _ham
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711269451771904
+    m_Key: _hotSauce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270089306112
+    m_Key: _icecreamChocolate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270768783360
+    m_Key: _icecreamVanilla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712088083443712
+    m_Key: _icecream
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712089735999488
+    m_Key: _ketchup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712091380166656
+    m_Key: _lasagne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712092709761024
+    m_Key: _mashedPotatoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712093682839552
+    m_Key: _mayonnaise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712094584614912
+    m_Key: _milk6Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712095360561152
+    m_Key: _moussaka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096031649792
+    m_Key: _oliveOil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096648212480
+    m_Key: _pastaPenne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097277358080
+    m_Key: _pastaSpaghetti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097872949248
+    m_Key: _pastaElbows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712098883776512
+    m_Key: _pepper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099030577152
+    m_Key: _pizzaCheddar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099651334144
+    m_Key: _pizzaMixed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100255313920
+    m_Key: _pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100859293696
+    m_Key: _potatoBag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712101492633600
+    m_Key: _potatoPops
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102486683648
+    m_Key: _proscuito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102746730496
+    m_Key: _riceBasmati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712103522676736
+    m_Key: _rice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712104126656512
+    m_Key: _salmon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105124900864
+    m_Key: _salt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105380753408
+    m_Key: _sandwichBread
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712106018287616
+    m_Key: _scallopGratin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712107054280704
+    m_Key: _steak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727242179293184
+    m_Key: _sugarBrown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727248688852992
+    m_Key: _sugarCane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727250806976512
+    m_Key: _sugarDarkBrown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727252950265856
+    m_Key: _sugarLightBrown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727255097749504
+    m_Key: _sugarPowdered
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727257262010368
+    m_Key: _sugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728360766615552
+    m_Key: _sushiLarge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728374322606080
+    m_Key: _sushiSmall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728381310316544
+    m_Key: _teaBlack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728385420734464
+    m_Key: _teaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747859117027328
+    m_Key: _paperTowel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747864422821888
+    m_Key: _toothpaste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747873436381184
+    m_Key: _vealChop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747879484567552
+    m_Key: _veggieMix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752155808182272
+    m_Key: _yoghurt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752166814035968
+    m_Key: _chickenLeg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 815362895720448
+    m_Key: _cheese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 817706551160832
+    m_Key: _whisky
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035879
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035879
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1707068786806

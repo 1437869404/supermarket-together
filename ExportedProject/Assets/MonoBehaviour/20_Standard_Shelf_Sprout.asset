@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93e9d7fc9cae64a3e049b81c7de50eb3, type: 3}
+  m_Name: 20_Standard_Shelf_Sprout
+  m_EditorClassIdentifier:
+  ID: 20
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:a3f3f6b6c25a4236a31c8aae9c0d8f82
+    m_TableEntryReference:
+      m_KeyId: 10628734976
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  BoxSize: 6
+  FurnitureIcon: {fileID: 21300000, guid: 10b84ca0ab585a64fb5a5e334f2c1896, type: 2}
+  AtlasIndex: 1
+  AtlasPosition: {x: 0, y: 7}
+  FurniturePrefab: {fileID: 1709254077376921, guid: 9907c1de1dca98e4f87e745f5b1e1db7, type: 2}
+  FurnitureColor: {r: 0.7607843, g: 0.8313726, b: 0.6313726, a: 1}
+  DisplaySubType: 1
+  IsMainFurniture: 0
+  Cost: 210
+  DisplayType: 3
+  references:
+    version: 2
+    RefIds: []

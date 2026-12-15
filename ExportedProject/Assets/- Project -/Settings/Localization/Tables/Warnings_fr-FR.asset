@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_fr-FR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr-FR
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: Un client attend à la caisse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: Vous êtes en train de vendre sans avoir fixer le prix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: De nouveaux produits sont disponibles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: Les prix du marché ont changé pour les produits suivants
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: Regardez l'ordinateur pour plus de détails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: Payé automatiquement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: Bienvenue sur Supermarket Simulator !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "Vous commencerez avec un petit magasin et l'agrandirez pour devenir un superbe supermarché.  Commencez par <color=#6ED7FF>acheter des produits</color> à vendre et <color=#6ED7FF>placez-les</color> sur les étagères. N'oubliez pas de <color=#6ED7FF>fixer les prix</color> avec un bénéfice pour <color=#6ED7FF>éviter la faillite</color>.\r\n\r\nAmusez-vous bien !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: Frais journaliers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: Vous recevrez des <color=#6ED7FF>factures quotidiennes</color> à partir d'<color=#6ED7FF>aujourd'hui</color>. Assurez-vous de <color=#6ED7FF>payer les factures</color>  à l’aide de votre ordinateur avant leur <color=#6ED7FF>date d'échéance</color> sinon elles seront <color=#6ED7FF>payées automatiquement</color>.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>Plus il y a d''appareils électriques, plus les factures sont élevées.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: La sauvegarde a échouée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: Le fichier de sauvegarde est ouvert ailleurs ou il n'y a pas assez d'espace de stockage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: Impossible d'enregistrer car vous ne disposez pas des autorisations requises
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: Un client attend de l'aide(appui long)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>Le panier est plein'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: Utilisation de la tablette
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c0a383894a804197ce767c8a29881fc, type: 3}
+  m_Name: L3
+  m_EditorClassIdentifier:
+  ID: 3
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:6b75c533711c405c818807e2b593946d
+    m_TableEntryReference:
+      m_KeyId: 85501255680
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  Amount: 5000
+  DailyInterestPercent: 0.025
+  RequiredPlayerLevel: 20
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: af153894455717a4bb134cf155960211, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 119642890240
+    m_Localized: Новая Игра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Localized: Продолжить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Localized: Настройки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Localized: Выход
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Localized: Разрешение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Localized: Полный экран
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Localized: Качество Графики
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Localized: Чувствительность Мыши
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Localized: Сохранить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Localized: Выход в меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Localized: Выйти на рабочий стол
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Localized: Сохранение...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Localized: Хорошо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Localized: Начать следующий день
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Localized: Начать Новую Игру
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Localized: Угол Обзора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Localized: Инвертировать ось Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Localized: Инвертировать ось X
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Localized: Чувствительность поворота геймпада
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Localized: Геймплей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Localized: Графика
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Localized: Аудио
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Localized: Вертикальная синхронизация
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Localized: Основной объем
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Localized: Громкость музыки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Localized: Объем звуковых эффектов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Localized: Расширенные настройки графики
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Localized: Качество текстур
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Localized: Сглаживание
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Localized: Качество теней
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Localized: Фильтр масштабирования
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Localized: Запуск в фоновом режиме
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Localized: Постобработка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Localized: Ограничение FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Localized: Язык
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Localized: Никто
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Localized: Загрузка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Localized: Приостановление
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Localized: Голос
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Localized: FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Localized: RECHARGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Localized: "Вы уверены, что хотите создать новую игру?\nЭто удалит старую сохранность."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Localized: Да.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

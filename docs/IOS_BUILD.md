@@ -1,0 +1,196 @@
+# 没有 Mac 也能出 iOS IPA
+
+本文是唯一需要你手动操作的部分说明。除此之外全部自动化。
+
+---
+
+## 结论先说
+
+**iOS 包必须在 macOS/Xcode 环境里编译**，这是 Apple 的硬限制，无法绕过。
+但 GitHub Actions 免费提供 macOS runner，所以**不需要你买 Mac**。
+
+整条链路：
+
+```
+你的 Windows 电脑                        GitHub（免费 macOS 机器）
+       │                                        │
+       │  推代码 ──────────────────────────────▶│
+       │                                        │  1. 装 Unity 6000.0.59f2 + iOS 支持
+       │                                        │  2. Unity 导出 Xcode 工程
+       │                                        │  3. xcodebuild 编译
+       │  ◀────────────── 下载 IPA artifact ────│  4. 打成 IPA
+```
+
+你只需要做**三件事**：建仓库、推代码、配一个许可证。
+
+---
+
+## 第一步：拿到 Unity 许可证（唯一的手动环节）
+
+Unity 个人版免费，但 CI 构建需要一个许可证文件。
+
+### 方式 A：本地有 Unity Hub（最简单）
+
+1. 装 [Unity Hub](https://unity.com/download)
+2. 登录 Unity 账号 → 左侧「许可证」→ 添加「个人版」免费许可证
+3. 激活后打开这个文件：
+
+   Windows：`C:\ProgramData\Unity\Unity_lic.ulf`
+   macOS：`/Library/Application Support/Unity/Unity_lic.ulf`
+
+4. 用记事本打开，**全文复制**
+
+### 方式 B：本地没有 Unity
+
+用仓库里的 `get-unity-license.yml` workflow：
+
+1. 推到 GitHub 后在 Actions 页面手动运行 `Get Unity License File`
+2. 跑完下载 artifact 里的 `Unity_v*.alf`
+3. 打开 https://license.unity3d.com/manual 上传这个 `.alf`
+4. 登录 Unity 账号，选择 **Unity Personal（免费）**
+5. 下载得到的 `.ulf` 文件，全文复制
+
+两边都要用同一个 Unity 账号，否则会激活失败。
+
+---
+
+## 第二步：建仓库并推送
+
+```bash
+cd D:\harness\SuperReverse\unity_project
+git init
+git add .
+git commit -m "Supermarket Together - Unity project reconstructed"
+
+# 在 GitHub 上建一个仓库，然后：
+git remote add origin https://github.com/<你的用户名>/<仓库名>.git
+git push -u origin main
+```
+
+**务必建公开仓库（Public）**：
+- 公开仓库的 GitHub Actions **完全免费不限时长**
+- 私有仓库 macOS runner 按 10 倍计费，这个工程单次构建约 20~30 分钟，会烧掉大量额度
+
+工程 599 MB，14351 个文件，单文件最大 39.4 MB，都在 GitHub 限制内，可以直接推。
+
+---
+
+## 第三步：配置 Secrets
+
+仓库页面 → **Settings → Secrets and variables → Actions → New repository secret**
+
+必填三个：
+
+| Name | Value |
+|---|---|
+| `UNITY_LICENSE` | 第一步复制的 `.ulf` 文件**全文** |
+| `UNITY_EMAIL` | Unity 账号邮箱 |
+| `UNITY_PASSWORD` | Unity 账号密码 |
+
+可选的签名相关（不填也能出 IPA，只是未签名）：
+
+| Name | 用途 |
+|---|---|
+| `P12_BASE64` | Apple 分发证书的 base64 |
+| `P12_PASSWORD` | 证书密码 |
+| `PROVISION_BASE64` | 描述文件 base64 |
+| `KEYCHAIN_PASSWORD` | 随便设一个临时密码 |
+| `APPLE_TEAM_ID` | Apple 开发者 Team ID |
+
+---
+
+## 第四步：跑构建
+
+仓库 → **Actions** → 左侧选 `Build iOS IPA` → 右侧 `Run workflow` → 绿色按钮。
+
+大约 20~30 分钟（首次要下 Unity，之后有缓存会快很多）。
+
+跑完在本次运行页面底部下载：
+- **`SupermarketTogether-ipa`** ← 这就是 IPA
+- `xcode-project` ← Xcode 工程（想自己调签名时用）
+- `unity-build-log` ← 编译日志（出错时看这个）
+
+---
+
+## 第五步：安装到 iPhone
+
+产出的 IPA 是**未签名**的（除非你配了证书）。装到 iPhone 有四条路：
+
+### 1. Sideloadly（Windows 可用，最省事）
+- 下载 [Sideloadly](https://sideloadly.io/)
+- 插上 iPhone，把 IPA 拖进去
+- 用你的普通 Apple ID 签名（免费）
+- 有效期 7 天，到期重签
+
+### 2. AltStore
+- 在 iPhone 上装 AltStore（需要一个 AltServer 在电脑上）
+- 导入 IPA 安装
+- 免费 Apple ID 同样是 7 天
+
+### 3. Apple 开发者账号 + 真签名
+- 有 $99/年 开发者账号：把证书和描述文件配到 Secrets，workflow 会自动签好
+- 这样产出的 IPA 可以直接装，有效期 1 年
+
+### 4. 越狱设备
+- 直接用 Filza 装未签名 IPA
+
+---
+
+## 常见问题
+
+**Unity 装不上 / 下载超时**
+workflow 里用的是官方直链 `download.unity3d.com`，GitHub 海外机器访问很快。如果偶发失败，重跑一次即可（有缓存）。
+
+**构建报错，日志在哪**
+artifact 里的 `unity-build-log`，或者本次运行的 `Build Xcode project` 步骤输出。
+
+**出现 `No license` 或 `License expired`**
+`.ulf` 过期（个人版一年有效）或换过机器。重新走第一步拿新许可证。
+
+**xcodebuild 报签名错误**
+说明配了证书但 Team ID 不对。先清掉 `P12_BASE64` 等签名 Secrets，用未签名模式跑通，再逐个加回来。
+
+**IPA 装上去闪退**
+多半是脚本逻辑还没重写（当前工程里游戏脚本是空方法体，见下节），或者工程引用了不存在的资源。
+
+---
+
+## 重要：当前工程的真实状态
+
+这个工程是从 APK 还原出来的，**资源和场景是完整的，但游戏逻辑是空壳**。
+
+原因：原版用 IL2CPP 把 C# 编译成了 ARM64 机器码，方法体无法还原成 C#。例如：
+
+```csharp
+public Customer Spawn() { return null; }   // 原始逻辑不在里面
+public void DeSpawn(Customer customer) { }  // 空实现
+```
+
+所以：
+
+| 项目 | 状态 |
+|---|---|
+| 模型、贴图、材质、动画、音频 | ✅ 完整（4076 模型 / 1698 贴图 / 82 动画） |
+| 场景、UI、灯光 | ✅ 完整（Main Scene 39.4 MB） |
+| 类结构、字段、序列化参数 | ✅ 完整（707 个脚本） |
+| **游戏玩法逻辑** | ❌ 空方法体，需重写 |
+| **联机功能** | ❌ 需要新增 |
+
+**这意味着：现在跑这个 workflow 能出 IPA，但装上去游戏跑不起来**（画面会是静止的场景）。
+
+要得到能玩的版本，还需要：
+1. 重写核心玩法逻辑（顾客生成 → 逛货架 → 排队 → 扫码 → 结算 → 经济）
+2. 加联机（Mirror 或 Photon）
+
+这两步做完再跑 workflow，出的就是能玩的 IPA。
+
+---
+
+## 文件位置
+
+| 文件 | 说明 |
+|---|---|
+| `.github/workflows/build-ios.yml` | iOS 构建主流程 |
+| `.github/workflows/get-unity-license.yml` | 许可证辅助获取 |
+| `ExportedProject/Assets/Editor/IosBuilder.cs` | Unity 端构建脚本 |
+| `ExportedProject/` | Unity 工程本体 |

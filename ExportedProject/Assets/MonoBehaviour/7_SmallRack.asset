@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 693333edaa9b8f01631caefce751408a, type: 3}
+  m_Name: 7_SmallRack
+  m_EditorClassIdentifier:
+  ID: 7
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:a3f3f6b6c25a4236a31c8aae9c0d8f82
+    m_TableEntryReference:
+      m_KeyId: 47852057950076928
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  BoxSize: 6
+  FurnitureIcon: {fileID: 21300000, guid: b9860e10182838f4794f9697de27c060, type: 2}
+  AtlasIndex: 1
+  AtlasPosition: {x: 6, y: 6}
+  FurniturePrefab: {fileID: 1709254077376921, guid: ba66e482ba7a52f41888b1c056221ccb, type: 2}
+  FurnitureColor: {r: 0.80784315, g: 0.80784315, b: 0.80784315, a: 0}
+  DisplaySubType: 0
+  IsMainFurniture: 1
+  Cost: 200
+  references:
+    version: 2
+    RefIds: []

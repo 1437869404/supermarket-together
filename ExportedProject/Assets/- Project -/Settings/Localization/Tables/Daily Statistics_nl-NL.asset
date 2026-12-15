@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Daily Statistics_nl-NL
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: nl-NL
+  m_SharedData: {fileID: 11400000, guid: b8c93968c3bb1a0448cd2a1cd1989618, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035919
+  m_TableData:
+  - m_Id: 297196167168
+    m_Localized: DAGELIJKSE STATISTIEKEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 437894094848
+    m_Localized: Klanten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 512309436416
+    m_Localized: 'Tevreden Klanten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 605825638400
+    m_Localized: 'Producten Niet Gevonden:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 709563359232
+    m_Localized: 'Producten duur gevonden:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 805235433472
+    m_Localized: 'Te Weinig Wisselgeld:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 893064159232
+    m_Localized: 'Totaal aantal klanten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984638398464
+    m_Localized: Winkel level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1079190593536
+    m_Localized: 'Winkel Punten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1157452111872
+    m_Localized: Inkomen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1303220953088
+    m_Localized: 'Inkomen:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1382317137920
+    m_Localized: 'Leveringskosten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509245165568
+    m_Localized: 'Upgrade Kosten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654108037120
+    m_Localized: 'Huur:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1732134674432
+    m_Localized: 'Rekeningen:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819845959680
+    m_Localized: 'Totale Winst:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1927358554112
+    m_Localized: 'Balans:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044786483200
+    m_Localized: FAILLIET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77510657952858112
+    m_Localized: 'Aanpassingskosten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523276847792128
+    m_Localized: 'Leninginkomsten:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523281855791104
+    m_Localized: 'Leningbetaling:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523285739716608
+    m_Localized: 'Personeelsbetaling:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95640955282407424
+    m_Localized: Als je wilt, kun je een lening van ${0} kopen en doorgaan met het spel. U moet de lening in de vorm van ${1} binnen {2} dagen betalen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95681615544860672
+    m_Localized: Als je opnieuw in een negatief saldo komt zonder deze lening volledig te betalen, eindigt het spel.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035919
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 95640955282407424

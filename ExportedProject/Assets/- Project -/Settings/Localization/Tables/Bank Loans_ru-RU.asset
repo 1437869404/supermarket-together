@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Bank Loans_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: b916812856a398d4099b21d1a3583e31, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12725886976
+    m_Localized: Начальный кредит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35450626048
+    m_Localized: Средний кредит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85501255680
+    m_Localized: Профессиональный кредит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89818230609559552
+    m_Localized: Банкротный кредит
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 39_Cheese_Comté
+  m_EditorClassIdentifier:
+  ID: 39
+  ProductName: Cheese
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 815362895720448
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Comté
+  ProductIcon: {fileID: 21300000, guid: 63b4fad9296139b4682042a692ac2436, type: 2}
+  AtlasIndex: 3
+  AtlasPosition: {x: 0, y: 0}
+  ProductDisplayType: 1
+  Category: 0
+  ProductPrefab: {fileID: 114703437598541787, guid: 5178b03ed116abe4b8a76729f4a8cff0, type: 2}
+  ProductAmountOnPurchase: 9
+  BasePrice: 1.79
+  MinDynamicPrice: 1.2
+  MaxDynamicPrice: 2.7
+  OptimumProfitRate: 90
+  MaxProfitRate: 180
+  GridLayoutInBox:
+    boxSize: 1
+    productCount: 9
+    firstObjectPosition: {x: -0.2, y: 0.05, z: 0}
+    productAngles: {x: 0, y: 180, z: 0}
+    spacing: {x: -0.2, y: 0.045, z: 0.14}
+    productPlacement: {x: 3, y: 1}
+    scaleMultiplier: 1.2
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 9
+    firstObjectPosition: {x: 0.16, y: 0.06, z: -0.18}
+    productAngles: {x: 60, y: 0, z: 0}
+    spacing: {x: 0.16, y: 0, z: 0.12}
+    productPlacement: {x: 3, y: 3}
+    scaleMultiplier: 1
+  ItemGridSize: {x: 2, y: 2}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

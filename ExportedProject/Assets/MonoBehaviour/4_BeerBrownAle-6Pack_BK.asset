@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 4_BeerBrownAle-6Pack_BK
+  m_EditorClassIdentifier:
+  ID: 4
+  ProductName: Beer Brown Ale - 6 PACK
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 687461990871040
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: BK
+  ProductIcon: {fileID: 21300000, guid: 7d2a811d234ee83408cedde3c8e9d7cd, type: 2}
+  AtlasIndex: 5
+  AtlasPosition: {x: 4, y: 5}
+  ProductDisplayType: 3
+  Category: 1
+  ProductPrefab: {fileID: 114703437598541787, guid: ae4b6cb88339869419ed6d6bd476b550, type: 2}
+  ProductAmountOnPurchase: 18
+  BasePrice: 9.98
+  MinDynamicPrice: 8.5
+  MaxDynamicPrice: 12.03
+  OptimumProfitRate: 50
+  MaxProfitRate: 130
+  GridLayoutInBox:
+    boxSize: 2
+    productCount: 18
+    firstObjectPosition: {x: -0.19, y: 0.09, z: 0.098}
+    productAngles: {x: -90, y: 180, z: 0}
+    spacing: {x: -0.19, y: 0.12, z: -0.19}
+    productPlacement: {x: 3, y: 3}
+    scaleMultiplier: 1.2
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 18
+    firstObjectPosition: {x: 0.26, y: 0, z: -0.15}
+    productAngles: {x: 0, y: 0, z: 0}
+    spacing: {x: 0.27, y: 0.195, z: 0.13}
+    productPlacement: {x: 3, y: 3}
+    scaleMultiplier: 1.25
+  ItemGridSize: {x: 2, y: 1}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

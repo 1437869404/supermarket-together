@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_nl-NL
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: nl-NL
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035924
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: Geld terugnemen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: U kunt op de knop in de legenda klikken om uw geld terug te nemen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: Bestel goederen via uw computer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: TUTORIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: Haal de zojuist aangekomen dozen op
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: Plaats producten in de schappen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: Stel de prijs van het product in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: Open de winkel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: Wacht op de eerste klant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: Klik op de kassa balie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: Scan de producten door op
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: Neem de betaling van de klant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: 'Verzamel de juiste hoeveelheid wisselgeld door geld op te pakken uit de kassa. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: Druk op Enter om het afrekenen goed te keuren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: Doe de verlichting aan met de schakelaar op de muur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: Wacht op de tweede klant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: Complete scanproducten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: Neem de creditcard van de klant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: Interactie met kaartlezer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: Voer het exacte totaalbedrag in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: Druk de bevestigings knop om de betaling te bevestigen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: Gooi de lege doos buiten in de prullenbak
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035924
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

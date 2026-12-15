@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4d3fe81c786e5d049aedda941aaef86, type: 3}
+  m_Name: Product License 5
+  m_EditorClassIdentifier:
+  ID: 25
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:94fadb4cbf684a4c962f5f8878357d3f
+    m_TableEntryReference:
+      m_KeyId: 5509054618701824
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  RequiredPlayerLevel: 9
+  PurchasingCost: 550
+  Products:
+  - {fileID: 11400000, guid: 7670d0db0648046449c3ac31108c7f85, type: 2}
+  - {fileID: 11400000, guid: 17bbc55c8c662114388073b0af0f31e9, type: 2}
+  - {fileID: 11400000, guid: 26574c0b0348077409ae3a80404cb7ce, type: 2}
+  - {fileID: 11400000, guid: f2492d9709816214ebd119227a1fe76e, type: 2}
+  - {fileID: 11400000, guid: dccacaf79d75e5c4e96dae55047b4a91, type: 2}
+  - {fileID: 11400000, guid: 032990bdb782775428931a9c48ab9c19, type: 2}
+  references:
+    version: 2
+    RefIds: []

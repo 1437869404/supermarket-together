@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6aa3206ef31703b1abe588bffa26f878, type: 3}
+  m_Name: Freezer_Double
+  m_EditorClassIdentifier:
+  subType: 8
+  mainDisplaySO: {fileID: 11400000, guid: e37af38d5303b0047be5ddacb7e6c68e, type: 2}
+  variants:
+  - {fileID: 11400000, guid: fcfd2d2db42d0e14c9ab7936a7b298f1, type: 2}
+  - {fileID: 11400000, guid: 6324e00419e3523458643d2ce6204d67, type: 2}
+  - {fileID: 11400000, guid: 91149b464fd03194f8d533b9426a7416, type: 2}
+  - {fileID: 11400000, guid: aec3f6540fa39fc4696bd7639662bb70, type: 2}
+  - {fileID: 11400000, guid: c0fefc13f07d9f541a55c05c8b3b6a25, type: 2}
+  - {fileID: 11400000, guid: 5381ff66d9a383a4494e083ec1b126f0, type: 2}
+  - {fileID: 11400000, guid: 95e223e9265ea494da6e7637bacb6ade, type: 2}
+  - {fileID: 11400000, guid: 4299248beab5fe94caf79de9097addbe, type: 2}
+  - {fileID: 11400000, guid: 2dac571e5a793d248ab4cd4d7f942ef6, type: 2}
+  - {fileID: 11400000, guid: 6dabaf4cf6cfe444c8fbfac48f74cb53, type: 2}
+  - {fileID: 11400000, guid: e12f63ceb12974143bd68d78e627cdd8, type: 2}
+  - {fileID: 11400000, guid: 9d9ac1801a774a946af41bfde31829d0, type: 2}
+  - {fileID: 11400000, guid: d0efc0e53b7680147a5f611e1a941190, type: 2}

@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Furnitures_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: b7b75e02e2fd4ca488c14ae368084880, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10628734976
+    m_Localized: 선반
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49933557760
+    m_Localized: 냉장고 A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107559100416
+    m_Localized: 냉장고 B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166128361472
+    m_Localized: 냉동고
+    m_Metadata:
+      m_Items: []
+  - m_Id: 247770488832
+    m_Localized: 스포트 라이트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9729005817536512
+    m_Localized: 키가 큰 랙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11636373694504960
+    m_Localized: 계산대 미러링됨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4612005042692096
+    m_Localized: 결제 카운터
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47852057950076928
+    m_Localized: 작은 랙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983341205864448
+    m_Localized: 선반 싱글
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983456620527616
+    m_Localized: 선반 하프
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983566733590528
+    m_Localized: 선반 내부 코너
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983678184636416
+    m_Localized: 선반 외부 코너
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983741099196416
+    m_Localized: 선반 쿼드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983789287555072
+    m_Localized: 선반 쿼드 하프
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44984811976310784
+    m_Localized: 냉동실 싱글
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46044517603917824
+    m_Localized: 냉동고 트리플
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47518949425168384
+    m_Localized: 냉장고 싱글
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519037006430208
+    m_Localized: 냉장고 더블
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519125644656640
+    m_Localized: 냉장고 미니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519171215769600
+    m_Localized: 디스플레이 냉장고 싱글
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519400677752832
+    m_Localized: 디스플레이 냉장고 더블
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981222939672576
+    m_Localized: 셀프 계산대
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981227305943040
+    m_Localized: 셀프 계산대 미러링
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56795559433224192
+    m_Localized: 스피커
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66578146599813120
+    m_Localized: 카테고리 기호
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

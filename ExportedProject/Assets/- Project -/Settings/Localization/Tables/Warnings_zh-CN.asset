@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: 顾客正在等待结账
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: 销售产品未设定价格
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: 新产品商品已解锁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: 以下商品的市场价格发生变动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: 使用电脑以了解详情
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: 自动支付
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: 欢迎来到超市模拟器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: 你将从一家小商店开始并发展成为一家很棒的超市。首先<color=#6ED7FF>购买要出售的商品</color>，然后将它们<color=#6ED7FF>放置</color>它们到货架上开始。别忘了以盈利的价格<color=#6ED7FF>设定有利润的价格</color>，以<color=#6ED7FF>避免破产</color>  。玩得开心!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: 每日开销
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: '<color=#6ED7FF>从今天开始</color>，您将收到每日<color=#6ED7FF>账单</color>。请务必在截止日期前使用电脑<color=#6ED7FF>支付账单</color>前使用计算机<color=#6ED7FF>支付账单</color>，否则系统会<color=#6ED7FF>自动付款</color>。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>电器越多，电费越高'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: 未能成功保存
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: 存储文件已在别处打开，或者没有足够的存储空间
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: 没有所需权限，无法保存
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: 一位顾客正在等待帮助(长按)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>购物车已满'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: 平板电脑使用情况
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

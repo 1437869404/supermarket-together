@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: お客様が精算を待っています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: 価格を設定せずに商品を販売しています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: '新しい商品が利用可能です '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: 以下の商品の市場価格が変更されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: 詳細はコンピュータを参照してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: 自動で支払われました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: スーパーマーケットシミュレーターへようこそ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "小さな店舗から素晴らしいスーパーマーケットへと成長していきます。まず、<color=#6ED7FF>商品を購入</color>し、それらを棚に<color=#6ED7FF>配置</color>してください。倒産を<color=#6ED7FF>避ける</color>ために、利益を上げて<color=#6ED7FF>価格を設定</color>するのを忘れないでください。\r\n\r\n楽しんでください！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: 日々の支出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: 本日から<color=#6ED7FF>日々の請求書</color>を受け取ります。期日までにコンピュータを使用して請求書を<color=#6ED7FF>支払う</color>ことを忘れずに、そうしないと<color=#6ED7FF>自動的に支払われます</color>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>電化製品が多いほど、請求書が高くなります。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: 保存出来なかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: 保存ファイルがいずれか使用中もしくはストレージが足りない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: 許可無しで保存できない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: 顧客が助けを待っています(長押し)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>カートがいっぱいです'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: タブレットの使用状況
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

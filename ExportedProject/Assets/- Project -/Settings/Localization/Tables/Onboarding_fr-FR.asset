@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_fr-FR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr-FR
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035957
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: Récupérer de l'argent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: Vous pouvez récupérer votre argent en cliquant sur le bouton dans la légende.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: Commandez des produits à l’aide de votre ordinateur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: TUTORIEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: Récupérez les boîtes qui viennent d’arriver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: Placer les produits sur les étagères
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: Fixer le prix du produit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: Ouvrez le magasin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: Attendez le premier client
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: Interagissez avec la caisse enregistreuse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: Cliquez sur les produits pour les scanner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: Prenez le paiement du client
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: "Rendez la monnaie avec le bon montant en récupérant l'argent dans la caisse\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: Appuyez sur la touche Enter pour approuver le paiement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: Allumez les lumières à l’aide de l’interrupteur fixé au mur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: Attendez le deuxième client
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: Prenez la carte de crédit du client
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: Interagissez avec le lecteur de cartes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: Entrez le montant exact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: Appuyez sur le bouton approuver pour approuver le paiement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: Jetez la boîte vide dans la poubelle à l'extérieur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: Complétez la scansion des produits
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035957
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

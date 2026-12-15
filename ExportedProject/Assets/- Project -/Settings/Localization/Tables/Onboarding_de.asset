@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035946
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: Geld zurücknehmen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: Sie können auf die Schaltfläche in der Legende klicken, um Ihr Geld zurückzunehmen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: Kaufe Ware, indem du deinen Computer nutzt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: ANLEITUNG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: Nehme die Kisten die gerade angekommen sind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: Platziere die Produkte in die Regale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: Setze den Preis für das Produkt fest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: Öffne deinen Supermarkt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: Warte auf den ersten Kunden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: Interagiere mit der Kasse/Schalter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: Scanne das Produkt indem du draufdrückst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: Nimm die Bezahlung des Kunden!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: 'Nimm die richtige Anzahl an Wechselgeld, indem du das Geld aus der Kasse nimmst '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: Drücke Enter um den Vorgang abzuschließen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: Schalte die Lampen über den Lichtschalter an der Wand ein.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: Warten auf den zweiten Kunden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: Vollständige Scanprodukte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: Nehmen Sie die Kreditkarte des Kunden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: Interaktion mit dem Kartenleser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: Exakten Gesamtbetrag eingeben
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: Drücke den genehmigen Button um den Einkauf zu bestätigen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: Werfen Sie die leere Schachtel in den Mülleimer draußen
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035946
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

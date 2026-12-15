@@ -1,0 +1,218 @@
+name: Build iOS IPA
+
+# 在没有 Mac 的情况下，用 GitHub 的 macOS runner 云端构建 IPA。
+#
+# 需要配置的 Secrets（仓库 Settings → Secrets and variables → Actions）：
+#   UNITY_LICENSE   —— 从 license.unity3d.com 换来的 .ulf 文件全文
+#   UNITY_EMAIL     —— Unity 账号邮箱
+#   UNITY_PASSWORD  —— Unity 账号密码
+#
+# 可选：
+#   P12_BASE64          —— Apple 分发证书（base64），没有则产出未签名 IPA
+#   PROVISION_BASE64    —— 描述文件（base64）
+#   P12_PASSWORD        —— 证书密码
+#   KEYCHAIN_PASSWORD   —— 临时钥匙串密码
+
+on:
+  workflow_dispatch:
+    inputs:
+      unity_version:
+        description: "Unity 版本"
+        default: "6000.0.59f2"
+        required: false
+  push:
+    tags:
+      - 'v*'
+
+env:
+  UNITY_VERSION: ${{ github.event.inputs.unity_version || '6000.0.59f2' }}
+  UNITY_REVISION: ef281c76c3c1
+  PROJECT_PATH: ExportedProject
+
+jobs:
+  build-ios:
+    name: Build iOS on macOS
+    runs-on: macos-14
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      # ---------- 缓存 Unity 安装，避免每次重下 5 GB ----------
+      - name: Cache Unity Editor
+        id: unity-cache
+        uses: actions/cache@v4
+        with:
+          path: /Applications/Unity/Hub/Editor
+          key: unity-${{ env.UNITY_VERSION }}-ios-macos
+
+      - name: Install Unity Editor + iOS Support
+        if: steps.unity-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          BASE="https://download.unity3d.com/download_unity/${UNITY_REVISION}"
+          echo "::group::下载 Unity Editor"
+          curl -fL --retry 5 --retry-delay 10 -o /tmp/unity.pkg \
+            "${BASE}/MacEditorInstaller/Unity-${UNITY_VERSION}.pkg"
+          echo "::endgroup::"
+          echo "::group::下载 iOS Build Support"
+          curl -fL --retry 5 --retry-delay 10 -o /tmp/ios.pkg \
+            "${BASE}/MacEditorTargetInstaller/UnitySetup-iOS-Support-for-Editor-${UNITY_VERSION}.pkg"
+          echo "::endgroup::"
+          echo "::group::安装"
+          sudo installer -pkg /tmp/unity.pkg -target /
+          sudo installer -pkg /tmp/ios.pkg -target /
+          echo "::endgroup::"
+          ls -la /Applications/Unity/Hub/Editor/
+
+      - name: Locate Unity
+        run: |
+          UNITY_BIN="/Applications/Unity/Hub/Editor/${UNITY_VERSION}/Unity.app/Contents/MacOS/Unity"
+          if [ ! -x "$UNITY_BIN" ]; then
+            echo "Unity 未找到，尝试扫描："
+            find /Applications -maxdepth 5 -name Unity -type f 2>/dev/null || true
+            exit 1
+          fi
+          echo "UNITY_BIN=$UNITY_BIN" >> "$GITHUB_ENV"
+          "$UNITY_BIN" -version || true
+
+      # ---------- License ----------
+      - name: Prepare Unity License
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/Library/Application Support/Unity"
+          if [ -n "${UNITY_LICENSE:-}" ]; then
+            echo "使用 ULF 许可证"
+            echo "$UNITY_LICENSE" > "$HOME/Library/Application Support/Unity/Unity_lic.ulf"
+          else
+            echo "::warning::未配置 UNITY_LICENSE，将尝试用账号密码激活"
+          fi
+
+      - name: Activate Unity (账号密码方式，仅当没有 ULF 时)
+        if: ${{ secrets.UNITY_LICENSE == '' }}
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          "$UNITY_BIN" -quit -batchmode -nographics \
+            -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
+            -logFile - | tail -40
+
+      # ---------- Unity 导出 Xcode 工程 ----------
+      - name: Build Xcode project with Unity
+        run: |
+          set -euo pipefail
+          "$UNITY_BIN" -quit -batchmode -nographics \
+            -projectPath "$PROJECT_PATH" \
+            -executeMethod IosBuilder.Build \
+            -logFile "$GITHUB_WORKSPACE/unity-build.log" || {
+              echo "::error::Unity 构建失败，日志尾部："
+              tail -200 "$GITHUB_WORKSPACE/unity-build.log"
+              exit 1
+            }
+          echo "=== Unity 日志尾部 ==="
+          tail -60 "$GITHUB_WORKSPACE/unity-build.log"
+          ls -la "$PROJECT_PATH/Build/iOS" | head -30
+
+      - name: Upload Unity log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-build-log
+          path: unity-build.log
+          if-no-files-found: ignore
+
+      # ---------- xcodebuild 出 IPA ----------
+      - name: Import signing certificate (可选)
+        if: ${{ secrets.P12_BASE64 != '' }}
+        env:
+          P12_BASE64: ${{ secrets.P12_BASE64 }}
+          P12_PASSWORD: ${{ secrets.P12_PASSWORD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
+          PROVISION_BASE64: ${{ secrets.PROVISION_BASE64 }}
+        run: |
+          set -euo pipefail
+          KEYCHAIN=/tmp/build.keychain
+          security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN
+          security set-keychain-settings -lut 21600 $KEYCHAIN
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN
+          echo "$P12_BASE64" | base64 -d > /tmp/cert.p12
+          security import /tmp/cert.p12 -k $KEYCHAIN -P "$P12_PASSWORD" -T /usr/bin/codesign
+          security list-keychain -d user -s $KEYCHAIN
+          security set-key-partition-list -S apple-tool:,apple: -k "$KEYCHAIN_PASSWORD" $KEYCHAIN
+          mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
+          if [ -n "${PROVISION_BASE64:-}" ]; then
+            echo "$PROVISION_BASE64" | base64 -d > ~/Library/MobileDevice/Provisioning\ Profiles/profile.mobileprovision
+          fi
+
+      - name: xcodebuild archive
+        run: |
+          set -euo pipefail
+          cd "$PROJECT_PATH/Build/iOS"
+          # 注入 team id（有证书时）
+          TEAM_ID="${{ secrets.APPLE_TEAM_ID }}"
+          if [ -n "${TEAM_ID:-}" ]; then
+            /usr/libexec/PlistBuddy -c "Set :DEVELOPMENT_TEAM ${TEAM_ID}" \
+              Unity-iPhone.xcodeproj/project.pbxproj 2>/dev/null || true
+            SIGN_ARGS="-allowProvisioningUpdates"
+            CODE_SIGN="YES"
+          else
+            SIGN_ARGS=""
+            CODE_SIGN="NO"
+          fi
+
+          xcodebuild -project Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone \
+            -configuration Release \
+            -sdk iphoneos \
+            -archivePath "$PWD/build/Unity-iPhone.xcarchive" \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=$CODE_SIGN \
+            CODE_SIGNING_REQUIRED=$CODE_SIGN \
+            CODE_SIGN_IDENTITY="" \
+            $SIGN_ARGS \
+            archive | xcpretty || \
+          xcodebuild -project Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone -configuration Release -sdk iphoneos \
+            -archivePath "$PWD/build/Unity-iPhone.xcarchive" \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=$CODE_SIGN CODE_SIGNING_REQUIRED=$CODE_SIGN \
+            archive
+
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          cd "$PROJECT_PATH/Build/iOS"
+          APP=$(find build/Unity-iPhone.xcarchive/Products/Applications -maxdepth 1 -name '*.app' | head -1)
+          if [ -z "$APP" ]; then echo "::error::未找到 .app"; exit 1; fi
+          echo "APP=$APP"
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/
+          cd build
+          zip -qry SupermarketTogether-unsigned.ipa Payload
+          ls -lh SupermarketTogether-unsigned.ipa
+          shasum -a 256 SupermarketTogether-unsigned.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: SupermarketTogether-ipa
+          path: ${{ env.PROJECT_PATH }}/Build/iOS/build/*.ipa
+          if-no-files-found: error
+
+      - name: Upload Xcode project (备用)
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcode-project
+          path: ${{ env.PROJECT_PATH }}/Build/iOS
+          if-no-files-found: warn
+
+      - name: Return Unity license
+        if: always()
+        run: |
+          "$UNITY_BIN" -quit -batchmode -nographics -returnlicense -logFile - || true

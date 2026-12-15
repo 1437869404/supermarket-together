@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 42_Chicken_Mwef
+  m_EditorClassIdentifier:
+  ID: 42
+  ProductName: Chicken
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 689361234636800
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Mwef
+  ProductIcon: {fileID: 21300000, guid: 4771fd34e76c73d489db3de049749901, type: 2}
+  AtlasIndex: 3
+  AtlasPosition: {x: 5, y: 2}
+  ProductDisplayType: 0
+  Category: 0
+  ProductPrefab: {fileID: 114703437598541787, guid: 0f264830af6ec9a42bc2d03286400a8e, type: 2}
+  ProductAmountOnPurchase: 4
+  BasePrice: 5.65
+  MinDynamicPrice: 4.88
+  MaxDynamicPrice: 6.89
+  OptimumProfitRate: 65
+  MaxProfitRate: 125
+  GridLayoutInBox:
+    boxSize: 3
+    productCount: 4
+    firstObjectPosition: {x: -0.15, y: 0.05, z: 0}
+    productAngles: {x: 0, y: 270, z: 0}
+    spacing: {x: -0.29, y: 0.21, z: 0}
+    productPlacement: {x: 2, y: 1}
+    scaleMultiplier: 1.2
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 4
+    firstObjectPosition: {x: 0.15, y: 0, z: -0.15}
+    productAngles: {x: 0, y: 90, z: 0}
+    spacing: {x: 0.3, y: 0, z: 0.3}
+    productPlacement: {x: 2, y: 2}
+    scaleMultiplier: 0.95
+  ItemGridSize: {x: 4, y: 3}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

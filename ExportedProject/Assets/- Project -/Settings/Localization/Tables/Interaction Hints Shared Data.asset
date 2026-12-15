@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Hints Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Interaction Hints
+  m_TableCollectionNameGuidString: 6344c3b0e1f64b09b3427f77c040e4f2
+  m_Entries:
+  - m_Id: 8225529634816
+    m_Key: _add
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2045524680704
+    m_Key: _approve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1810085814272
+    m_Key: _back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2115074629632
+    m_Key: _boxUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1535316959232
+    m_Key: _cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2554654466048
+    m_Key: _carryHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61294322546868224
+    m_Key: _changeEntrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61301368767873024
+    m_Key: _changeValue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11364527969865728
+    m_Key: _clearLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1365858689024
+    m_Key: _close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16343619012001792
+    m_Key: _closeCheckout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2931235856384
+    m_Key: _closeStore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895538279022592
+    m_Key: _delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895650476654592
+    m_Key: _dot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1047485849600
+    m_Key: _drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783356494970880
+    m_Key: _grabBucket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2439940251648
+    m_Key: _interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63062191643262976
+    m_Key: _leftComputer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61291307492409344
+    m_Key: _moveEntrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59458416068231168
+    m_Key: _navigate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1264020987904
+    m_Key: _open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16342997802024960
+    m_Key: _openCheckout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3051880816640
+    m_Key: _openStore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783192266997760
+    m_Key: _paint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2219504410624
+    m_Key: _pickUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1582939086848
+    m_Key: _place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1950599192576
+    m_Key: _remove
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1459160981504
+    m_Key: _rotate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1851206770688
+    m_Key: _scan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63060735703875584
+    m_Key: _select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11995207655358464
+    m_Key: _sellHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2852018036736
+    m_Key: _setPrice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1630850621440
+    m_Key: _take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1212863062016
+    m_Key: _throw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1681211629568
+    m_Key: _trash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2754538217472
+    m_Key: _turnOff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2711269777408
+    m_Key: _turnOn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82322713169330176
+    m_Key: _addToCart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82672121509543936
+    m_Key: _purchase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82683395626729472
+    m_Key: _removeFromCart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82726378769383424
+    m_Key: _helpHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86661869822427136
+    m_Key: _toolWheel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82281621555953664
+    m_Key: _boost
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035872
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035872
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1707131131457

@@ -1,0 +1,41 @@
+# ===== Unity 标准忽略 =====
+ExportedProject/[Ll]ibrary/
+ExportedProject/[Tt]emp/
+ExportedProject/[Oo]bj/
+ExportedProject/[Bb]uild/
+ExportedProject/[Bb]uilds/
+ExportedProject/[Ll]ogs/
+ExportedProject/[Uu]ser[Ss]ettings/
+ExportedProject/[Mm]emoryCaptures/
+ExportedProject/[Rr]ecordings/
+
+# 构建产物（由 CI 生成）
+ExportedProject/Build/iOS/
+
+# ===== 地址打包与崩溃信息 =====
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# ===== 系统与编辑器 =====
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+
+# ===== 临时与日志 =====
+*.log
+unity-build.log

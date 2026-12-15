@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Computer_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: 0c83f9ae0a8a9f74ab16ec9e7f0c4db3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+    - rid: 1284829025104036004
+  m_TableData:
+  - m_Id: 61639860224
+    m_Localized: 슈퍼마켓
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197216542720
+    m_Localized: 관리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 470118932480
+    m_Localized: 제품
+    m_Metadata:
+      m_Items: []
+  - m_Id: 577983848448
+    m_Localized: 가구
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781776691200
+    m_Localized: 검색...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1026195562496
+    m_Localized: 상품을 찾을 수 없습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3024026443776
+    m_Localized: 디스플레이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199109275648
+    m_Localized: 단가
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3406232395776
+    m_Localized: 수량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3507449339904
+    m_Localized: 총계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3613896581120
+    m_Localized: 장바구니에 추가
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5234273656832
+    m_Localized: 카트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5360497041408
+    m_Localized: 주문
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455066013696
+    m_Localized: 배송
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5744082919424
+    m_Localized: 잔액
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5821308444672
+    m_Localized: 잔여
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5917668384768
+    m_Localized: 구매
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6003437707264
+    m_Localized: 21시 이후 닫힘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6173869056000
+    m_Localized: 제품명
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6309261189120
+    m_Localized: 단위
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6792403066880
+    m_Localized: 라이선스
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6891124400128
+    m_Localized: 계산서
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7016081104896
+    m_Localized: 성장
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7109135933440
+    m_Localized: 고용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7217348976640
+    m_Localized: 저장
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7470303256576
+    m_Localized: 맞춤화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7670732267520
+    m_Localized: 아래 제품을 판매하려면이 라이선스를 구입하십시오
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8182085033984
+    m_Localized: 명세서
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8316604751872
+    m_Localized: 임대료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8516555612160
+    m_Localized: 계산서
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8599388921856
+    m_Localized: 계산서 날짜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8701742522368
+    m_Localized: 만기일
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9127011393536
+    m_Localized: 지불하다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9432323170304
+    m_Localized: 귀하의 슈퍼마켓을 확장하려면이 섹션을 구입하십시오
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9629308657664
+    m_Localized: '- <color=#81FFBC>4x4m</color>로 확장하기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 447444047732736
+    m_Localized: 체크아웃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448184405303296
+    m_Localized: 현금 등록기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448310360252416
+    m_Localized: 받음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448580662173696
+    m_Localized: 잔돈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449539563954176
+    m_Localized: 주는 중...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449985024204800
+    m_Localized: 돈 부족
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451108313341952
+    m_Localized: 모든 계산서 지불 완료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451224453619712
+    m_Localized: 모든 임대료 지불 완료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451683314671616
+    m_Localized: 모든 라이선스 구매 완료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452323482902528
+    m_Localized: '구매함: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452700798296064
+    m_Localized: 곧 출시 예정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459383335395328
+    m_Localized: '계산서: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459502831116288
+    m_Localized: '임대료: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4697101196173312
+    m_Localized: '직원: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808337851490304
+    m_Localized: '대출: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808600498806784
+    m_Localized: 모든 할부금 결제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1813017847504896
+    m_Localized: 상환
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028605617086464
+    m_Localized: 더 많은 직원이 곧 합류할 예정입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028907401453568
+    m_Localized: 계산원 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029127048765440
+    m_Localized: 결제 자동화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029385090736128
+    m_Localized: 채용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029472638443520
+    m_Localized: 화재
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030805105909760
+    m_Localized: '일급입니다: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030965483511808
+    m_Localized: '고용 비용: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5031201052401664
+    m_Localized: '결제를 완료했습니다: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040377703014400
+    m_Localized: 저장소가 잠겨 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040604530974720
+    m_Localized: 구매한 스토리지
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040758667452416
+    m_Localized: 저장소는 스토어 옆에 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040951295057920
+    m_Localized: 스토리지 확장 및 더 많은 콘텐츠가 곧 제공될 예정입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041278396243968
+    m_Localized: 은행
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041422139236352
+    m_Localized: 대출
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041541882421248
+    m_Localized: 결제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041997174120448
+    m_Localized: 잠김
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042342713466880
+    m_Localized: 일일 관심사
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042467322044416
+    m_Localized: 반품 결제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042571818934272
+    m_Localized: 일일 결제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042716098797568
+    m_Localized: 대출 기간
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043185596604416
+    m_Localized: 대출 받기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043319294238720
+    m_Localized: 이미 촬영
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043468737290240
+    m_Localized: 남은 결제 금액
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043591932387328
+    m_Localized: 남은 결제 횟수
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043708387237888
+    m_Localized: 조기 상환 금액
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043858761424896
+    m_Localized: 조기 상환
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5044323091849216
+    m_Localized: 결제 연체료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045498658791424
+    m_Localized: 대출 세부 정보
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045639847452672
+    m_Localized: 받은 대출
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045829278998528
+    m_Localized: 남은 결제 금액
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5046186134577152
+    m_Localized: 총 부채
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055601453670400
+    m_Localized: 임대
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10475959933575168
+    m_Localized: 모든 섹션을 구매했습니다
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12217935603277824
+    m_Localized: 재입고 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218486961315840
+    m_Localized: '구매 랙: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218350193451008
+    m_Localized: 선반 재입고
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47798091014246400
+    m_Localized: 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47832706785640448
+    m_Localized: '비용: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47835360907657216
+    m_Localized: 색상
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49922962837880832
+    m_Localized: 스토어를 업그레이드하여 사용자 지정 잠금 해제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54691899015397376
+    m_Localized: 작업 중
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54692267510169600
+    m_Localized: 라벨이 없는 랙 사용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56870159600992256
+    m_Localized: 음악 플레이어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487581820878848
+    m_Localized: 다음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487605162180608
+    m_Localized: 이전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56488001284833280
+    m_Localized: 슈퍼마켓 입구 스타일 선택
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60406828031688704
+    m_Localized: 스피커가 없습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689706044899328
+    m_Localized: 시장 가격
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77866926916124672
+    m_Localized: 가격 책정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688932950786048
+    m_Localized: 이전 비용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689543515619328
+    m_Localized: 현재 비용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688306191745024
+    m_Localized: 제품
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689277194092544
+    m_Localized: 마지막 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816655953805312
+    m_Localized: 오늘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816683250335744
+    m_Localized: '{0}  일 전'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83328790274146304
+    m_Localized: 얼마 전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83348993952153600
+    m_Localized: 태블릿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85827526934036480
+    m_Localized: 선반에 붙은 라벨을 스캔하여 제품을 주문할 수 있는 태블릿입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85836009368616960
+    m_Localized: 잠금 해제하려면 라이선스 3개 구매
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85837825032486912
+    m_Localized: 구매함
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549492375535616
+    m_Localized: 계산원
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549572776148992
+    m_Localized: 재입고자
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549671774306304
+    m_Localized: 고객 도우미
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87659823103131648
+    m_Localized: 고객 도우미 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87660993544634368
+    m_Localized: 고객이 셀프 계산대에서 막히는 것을 돕습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17329633833046016
+    m_Localized: "Multifunctional\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17975949848268800
+    m_Localized: "PURCHASE\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18073569388187648
+    m_Localized: 대량의 배경 음악을 얻기 위해 잠금 해제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18078964353650688
+    m_Localized: 페인트 및 바닥 기능의 잠금 해제
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036004
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 459383335395328
+        - id: 459502831116288
+        - id: 452323482902528
+        - id: 4697101196173312
+        - id: 1808337851490304
+        - id: 5030805105909760
+        - id: 5031201052401664
+        - id: 5030965483511808
+        - id: 5028907401453568
+        - id: 12217935603277824
+        - id: 12218486961315840
+        - id: 47832706785640448
+        - id: 81816683250335744
+        - id: 87659823103131648

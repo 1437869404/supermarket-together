@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 145_SugarPowdered_Boully
+  m_EditorClassIdentifier:
+  ID: 145
+  ProductName: Sugar Powdered
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 727255097749504
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Boully
+  ProductIcon: {fileID: 21300000, guid: 84b4026119e41f642908f8315c56e8c2, type: 2}
+  AtlasIndex: 4
+  AtlasPosition: {x: 1, y: 2}
+  ProductDisplayType: 3
+  Category: 0
+  ProductPrefab: {fileID: 114703437598541787, guid: 3ea77bd4067c7e94a922c92fd3444253, type: 2}
+  ProductAmountOnPurchase: 12
+  BasePrice: 4.4
+  MinDynamicPrice: 2.54
+  MaxDynamicPrice: 5.42
+  OptimumProfitRate: 40
+  MaxProfitRate: 140
+  GridLayoutInBox:
+    boxSize: 1
+    productCount: 12
+    firstObjectPosition: {x: -0.24, y: 0.01, z: 0.075}
+    productAngles: {x: 0, y: 90, z: 0}
+    spacing: {x: -0.095, y: 0, z: -0.14}
+    productPlacement: {x: 6, y: 12}
+    scaleMultiplier: 0.85
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 12
+    firstObjectPosition: {x: 0.36, y: 0, z: -0.09}
+    productAngles: {x: 0, y: 0, z: 0}
+    spacing: {x: 0.145, y: 0, z: 0.15}
+    productPlacement: {x: 6, y: 2}
+    scaleMultiplier: 1
+  ItemGridSize: {x: 2, y: 2}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

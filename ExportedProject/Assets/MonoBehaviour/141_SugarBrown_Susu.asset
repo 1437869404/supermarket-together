@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 141_SugarBrown_Susu
+  m_EditorClassIdentifier:
+  ID: 141
+  ProductName: Sugar Brown
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 727242179293184
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Susu
+  ProductIcon: {fileID: 21300000, guid: 23f57d1df27f12e4cb77d34ff1dfb243, type: 2}
+  AtlasIndex: 3
+  AtlasPosition: {x: 6, y: 1}
+  ProductDisplayType: 3
+  Category: 0
+  ProductPrefab: {fileID: 114703437598541787, guid: 331745f7bdaf1684688e879ee9effb9a, type: 2}
+  ProductAmountOnPurchase: 12
+  BasePrice: 4.55
+  MinDynamicPrice: 3.8
+  MaxDynamicPrice: 6
+  OptimumProfitRate: 50
+  MaxProfitRate: 140
+  GridLayoutInBox:
+    boxSize: 2
+    productCount: 12
+    firstObjectPosition: {x: -0.13, y: 0.01, z: 0.23}
+    productAngles: {x: 0, y: 180, z: 0}
+    spacing: {x: -0.25, y: 0, z: -0.09}
+    productPlacement: {x: 2, y: 6}
+    scaleMultiplier: 1.1
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 12
+    firstObjectPosition: {x: 0.305, y: 0, z: -0.1}
+    productAngles: {x: 0, y: 0, z: 0}
+    spacing: {x: 0.2, y: 0, z: 0.1}
+    productPlacement: {x: 4, y: 3}
+    scaleMultiplier: 1
+  ItemGridSize: {x: 2, y: 1}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

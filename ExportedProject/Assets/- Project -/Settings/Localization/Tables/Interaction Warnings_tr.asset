@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Warnings_tr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: ff70e254668cf694b9ba81703267512f, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+    - rid: 1284829025104035988
+  m_TableData:
+  - m_Id: 37115764736
+    m_Localized: '{0}Eksik Para Üstü'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17458958540800
+    m_Localized: '{0}Ürünün {1}''a yerlestirilmesi gerekiyor'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17721383559168
+    m_Localized: '{0}Ürünler aynı olmalı'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17827390398464
+    m_Localized: '{0}Dolap dolu'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18038594576384
+    m_Localized: '{0}Kutu dolu'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18141375995904
+    m_Localized: '{0}Buraya bırakılamaz'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18336138502144
+    m_Localized: '{0}Kutunun boyutu uygun degil'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3309744060473344
+    m_Localized: '{0}Yanlıs tutar girildi'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9096696135262208
+    m_Localized: '{0} Raf dolu'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11765365181644800
+    m_Localized: '{0} Ürün varken etiket kaldırılamaz'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17224913224859648
+    m_Localized: '{0} Kasa kapalı'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41319683816325120
+    m_Localized: '{0} Isim en fazla 15 karakter olabilir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45800851595460608
+    m_Localized: '{0} Kovada boya kalmadı'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45806032760471552
+    m_Localized: '{0} Duvar zaten aynı renkte'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216959172542464
+    m_Localized: '{0} Zemin zaten aynı renkte'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216962049835008
+    m_Localized: '{0} Kutu bos'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84087403650187264
+    m_Localized: '<sprite=0> Sepet dolu'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035988
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 17458958540800
+        - id: 37115764736
+        - id: 17721383559168
+        - id: 17827390398464
+        - id: 18038594576384
+        - id: 18336138502144
+        - id: 18141375995904
+        - id: 3309744060473344
+        - id: 9096696135262208
+        - id: 11765906070700032
+        - id: 11765365181644800
+        - id: 17224913224859648
+        - id: 41319683816325120
+        - id: 45800851595460608
+        - id: 45806032760471552
+        - id: 47216959172542464
+        - id: 47216962049835008

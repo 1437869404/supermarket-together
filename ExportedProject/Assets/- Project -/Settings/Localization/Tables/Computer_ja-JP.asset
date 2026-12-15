@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Computer_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 0c83f9ae0a8a9f74ab16ec9e7f0c4db3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+    - rid: 1284829025104035971
+  m_TableData:
+  - m_Id: 61639860224
+    m_Localized: マーケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197216542720
+    m_Localized: 管理
+    m_Metadata:
+      m_Items: []
+  - m_Id: 470118932480
+    m_Localized: '製品 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 577983848448
+    m_Localized: '家具 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781776691200
+    m_Localized: 検索...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1026195562496
+    m_Localized: 製品が見つかりません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3024026443776
+    m_Localized: 表示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199109275648
+    m_Localized: 単価
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3406232395776
+    m_Localized: '量 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3507449339904
+    m_Localized: '合計 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3613896581120
+    m_Localized: カートに追加
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5234273656832
+    m_Localized: カート
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5360497041408
+    m_Localized: 注文
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455066013696
+    m_Localized: 出荷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5744082919424
+    m_Localized: 残高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5821308444672
+    m_Localized: 残り
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5917668384768
+    m_Localized: 購入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6003437707264
+    m_Localized: 21時以降閉店
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6173869056000
+    m_Localized: 製品名
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6309261189120
+    m_Localized: 単位
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6792403066880
+    m_Localized: ライセンス
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6891124400128
+    m_Localized: 請求書
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7016081104896
+    m_Localized: 成長
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7109135933440
+    m_Localized: 採用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7217348976640
+    m_Localized: ストレージ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7470303256576
+    m_Localized: カスタマイズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7670732267520
+    m_Localized: 以下の製品を販売できるようにこのライセンスを購入してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8182085033984
+    m_Localized: '請求書 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8316604751872
+    m_Localized: 家賃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8516555612160
+    m_Localized: 請求書
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8599388921856
+    m_Localized: 請求書の日付
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8701742522368
+    m_Localized: 支払い期日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9127011393536
+    m_Localized: 支払い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9432323170304
+    m_Localized: このセクションを購入してスーパーマーケットを拡張してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9629308657664
+    m_Localized: '- <color=#81FFBC>4x4m</color>で拡張する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 447444047732736
+    m_Localized: チェックアウト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448184405303296
+    m_Localized: レジ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448310360252416
+    m_Localized: 受け取りました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448580662173696
+    m_Localized: おつり
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449539563954176
+    m_Localized: 渡す...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449985024204800
+    m_Localized: お金が足りません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451108313341952
+    m_Localized: すべての請求書は支払い済みです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451224453619712
+    m_Localized: 'すべての家賃は支払い済みです '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451683314671616
+    m_Localized: すべてのライセンスを購入しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452323482902528
+    m_Localized: '購入済み: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452700798296064
+    m_Localized: まもなく発売
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459383335395328
+    m_Localized: 請求書：{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459502831116288
+    m_Localized: 家賃：{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4697101196173312
+    m_Localized: スタッフ {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808337851490304
+    m_Localized: 'ローン: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808600498806784
+    m_Localized: すべての分割払いが完了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1813017847504896
+    m_Localized: 返済
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028605617086464
+    m_Localized: 近日中に増員予定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028907401453568
+    m_Localized: レジ係 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029127048765440
+    m_Localized: チェックアウトの自動化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029385090736128
+    m_Localized: ハイヤー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029472638443520
+    m_Localized: 火災
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030805105909760
+    m_Localized: 日給 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030965483511808
+    m_Localized: 採用コスト：{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5031201052401664
+    m_Localized: チェックアウトを完了します： {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040377703014400
+    m_Localized: ストレージがロックされている
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040604530974720
+    m_Localized: 購入ストレージ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040758667452416
+    m_Localized: 倉庫はあなたの店の隣にある。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040951295057920
+    m_Localized: ストレージ拡張とさらなるコンテンツが間もなく登場
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041278396243968
+    m_Localized: 銀行
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041422139236352
+    m_Localized: ローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041541882421248
+    m_Localized: 支払い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041997174120448
+    m_Localized: ロックされた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042342713466880
+    m_Localized: 日々の関心
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042467322044416
+    m_Localized: リターン・ペイメント
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042571818934272
+    m_Localized: 日々の支払い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042716098797568
+    m_Localized: 借入期間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043185596604416
+    m_Localized: テイク・ローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043319294238720
+    m_Localized: すでに撮影済み
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043468737290240
+    m_Localized: 残りの支払い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043591932387328
+    m_Localized: 残り支払い回数
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043708387237888
+    m_Localized: 繰り上げ返済額
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043858761424896
+    m_Localized: 繰り上げ返済
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5044323091849216
+    m_Localized: 遅延損害金
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045498658791424
+    m_Localized: ローン詳細
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045639847452672
+    m_Localized: 貸出残高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045829278998528
+    m_Localized: 残りの支払い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5046186134577152
+    m_Localized: 負債合計
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055601453670400
+    m_Localized: 賃料
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10475959933575168
+    m_Localized: すべてのセクションを購入した
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12217935603277824
+    m_Localized: 再入荷 {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218486961315840
+    m_Localized: 'ラックを購入する: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218350193451008
+    m_Localized: 棚の補充
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47798091014246400
+    m_Localized: 変更
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47832706785640448
+    m_Localized: コスト ${0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47835360907657216
+    m_Localized: カラー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49922962837880832
+    m_Localized: 店舗をアップグレードしてカスタマイズを解除する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54691899015397376
+    m_Localized: ワーキング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54692267510169600
+    m_Localized: ラベルのないラックを使う
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56870159600992256
+    m_Localized: ミュージックプレーヤー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487581820878848
+    m_Localized: 次へ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487605162180608
+    m_Localized: 前へ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56488001284833280
+    m_Localized: スーパーの入店スタイル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60406828031688704
+    m_Localized: スピーカーがありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689706044899328
+    m_Localized: 市場価格
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77866926916124672
+    m_Localized: 価格設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688932950786048
+    m_Localized: 前のコスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689543515619328
+    m_Localized: 現在のコスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688306191745024
+    m_Localized: 製品
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689277194092544
+    m_Localized: 最終変更
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816655953805312
+    m_Localized: 今日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816683250335744
+    m_Localized: '{0}  日前'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83328790274146304
+    m_Localized: 少し前に
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83348993952153600
+    m_Localized: 錠剤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85827526934036480
+    m_Localized: 棚のラベルをスキャンして商品を注文するタブレット。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85836009368616960
+    m_Localized: 3 ライセンスを購入してロックを解除する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85837825032486912
+    m_Localized: 購入済み
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549492375535616
+    m_Localized: レジ係
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549572776148992
+    m_Localized: 補充者
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549671774306304
+    m_Localized: カスタマーヘルパー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87659823103131648
+    m_Localized: 顧客ヘルパー {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87660993544634368
+    m_Localized: セルフレジで行き詰まった顧客をサポート
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17329633833046016
+    m_Localized: "Multifunctional\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17975949848268800
+    m_Localized: "PURCHASE\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18073569388187648
+    m_Localized: 大量のBGMを得るためのロック解除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18078964353650688
+    m_Localized: '"ペイント"と"床"機能を取得するためにロックを解除します'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035971
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 459383335395328
+        - id: 459502831116288
+        - id: 452323482902528
+        - id: 4697101196173312
+        - id: 1808337851490304
+        - id: 5030805105909760
+        - id: 5031201052401664
+        - id: 5028907401453568
+        - id: 5030965483511808
+        - id: 12217935603277824
+        - id: 12218486961315840
+        - id: 47832706785640448
+        - id: 81816683250335744
+        - id: 87659823103131648

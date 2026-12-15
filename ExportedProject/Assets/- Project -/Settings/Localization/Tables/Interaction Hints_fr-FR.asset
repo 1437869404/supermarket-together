@@ -1,0 +1,286 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Interaction Hints_fr-FR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr-FR
+  m_SharedData: {fileID: 11400000, guid: 70785c549fd4c03448f496cab3732b28, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+    - rid: 1284829025104035954
+  m_TableData:
+  - m_Id: 1047485849600
+    m_Localized: '{0} Poser'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1212863062016
+    m_Localized: '{0} Lancer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1264020987904
+    m_Localized: '{0} Ouvrir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1459160981504
+    m_Localized: '{0} Tourner'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1365858689024
+    m_Localized: '{0} Fermer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1535316959232
+    m_Localized: Annuler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1582939086848
+    m_Localized: '{0} Poser'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1630850621440
+    m_Localized: '{0} Prendre'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1681211629568
+    m_Localized: '{0} Jeter'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1810085814272
+    m_Localized: '{0} Retour'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1851206770688
+    m_Localized: '{0} Scanner'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1950599192576
+    m_Localized: '{0} Récupérer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2045524680704
+    m_Localized: '{0} Approuver'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2115074629632
+    m_Localized: '{0} Mettre en boîte'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2219504410624
+    m_Localized: '{0} Prendre'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2439940251648
+    m_Localized: '{0} Intéragir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2554654466048
+    m_Localized: '{0} Prendre (Maintenir)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2711269777408
+    m_Localized: '{0} Allumer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2754538217472
+    m_Localized: '{0} Éteindre'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2852018036736
+    m_Localized: '{0} Fixer le prix de'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2931235856384
+    m_Localized: '{0} Fermer le magasin'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3051880816640
+    m_Localized: '{0} Ouvrir le magasin'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8225529634816
+    m_Localized: '{0} Ajouter'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11364527969865728
+    m_Localized: '{0} Retirer l''étiquette'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11995207655358464
+    m_Localized: '{0} Vendre (Maintenir)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16342997802024960
+    m_Localized: '{0} Ouvrir la caisse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16343619012001792
+    m_Localized: '{0} Fermer la caisse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783192266997760
+    m_Localized: '{0} Peindre'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45783356494970880
+    m_Localized: '{0} Prendre le pot de peinture'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59458416068231168
+    m_Localized: '{0} Naviguer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61291307492409344
+    m_Localized: '{0} Déplacer l''entrée'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61294322546868224
+    m_Localized: '{0} Modifier l''entrée'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61301368767873024
+    m_Localized: '{0} Modifier la valeur'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63060735703875584
+    m_Localized: '{0} Sélectionner'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63062191643262976
+    m_Localized: '{0} Ordinateur gauche'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895538279022592
+    m_Localized: '{0} Supprimer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63895650476654592
+    m_Localized: '{0} Point'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82322713169330176
+    m_Localized: "{0}  Ajouter au Panier\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82672121509543936
+    m_Localized: '{0} Acheter'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82683395626729472
+    m_Localized: '{0} Retirer du panier'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82726378769383424
+    m_Localized: '{0} Aide (Maintenir)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86661869822427136
+    m_Localized: '{0} Roue à outils'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82281621555953664
+    m_Localized: '{0} accélérer'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035954
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 8225529634816
+        - id: 3051880816640
+        - id: 2931235856384
+        - id: 2754538217472
+        - id: 2852018036736
+        - id: 2711269777408
+        - id: 2554654466048
+        - id: 2439940251648
+        - id: 2219504410624
+        - id: 2115074629632
+        - id: 2045524680704
+        - id: 1810085814272
+        - id: 1851206770688
+        - id: 1950599192576
+        - id: 1047485849600
+        - id: 1212863062016
+        - id: 1264020987904
+        - id: 1365858689024
+        - id: 1459160981504
+        - id: 1535316959232
+        - id: 1582939086848
+        - id: 1630850621440
+        - id: 1681211629568
+        - id: 11364527969865728
+        - id: 11995207655358464
+        - id: 16343619012001792
+        - id: 16342997802024960
+        - id: 45783192266997760
+        - id: 45783356494970880
+        - id: 82322713169330176
+        - id: 63895650476654592
+        - id: 63895538279022592
+        - id: 61291307492409344
+        - id: 63062191643262976
+        - id: 61301368767873024
+        - id: 61294322546868224
+        - id: 59458416068231168
+        - id: 63060735703875584
+        - id: 82672121509543936
+        - id: 82683395626729472
+        - id: 82726378769383424
+        - id: 86661869822427136
+        - id: 79552766319706112
+        - id: 82281621555953664

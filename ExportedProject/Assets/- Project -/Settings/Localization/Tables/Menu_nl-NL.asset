@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_nl-NL
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: nl-NL
+  m_SharedData: {fileID: 11400000, guid: af153894455717a4bb134cf155960211, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 119642890240
+    m_Localized: Nieuw Spel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Localized: Doorgaan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Localized: Instellingen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Localized: Afsluiten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Localized: Resolutie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Localized: Volledig Scherm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Localized: Grafische Kwaliteit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Localized: Muisgevoeligheid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Localized: Terug
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Localized: Opslaan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Localized: Terug naar menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Localized: Afsluiten naar bureaublad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Localized: Opslaan...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Localized: Oké
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Localized: Begin volgende dag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Localized: Nieuw Spel Starten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Localized: Gezichtsveld
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Localized: Y-as omkeren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Localized: X-as omkeren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Localized: Gamepad Draaigevoeligheid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Localized: Gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Localized: Grafisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Localized: Verticale synchronisatie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Localized: Hoofdvolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Localized: Muziekvolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Localized: SFX-volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Localized: Geavanceerde grafische instellingen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Localized: Textuurkwaliteit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Localized: Anti-aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Localized: Schaduwkwaliteit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Localized: Opschalingsfilter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Localized: Uitvoeren op de achtergrond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Localized: Naverwerking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Localized: FPS-limiet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Localized: Taal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Localized: Geen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Localized: Laden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Localized: Pauzeren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Localized: Geluid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Localized: FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Localized: RECHARGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Localized: "Weet je zeker dat je een nieuw spel wilt maken?\nDit zal de oude opslag verwijderen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Localized: JA
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

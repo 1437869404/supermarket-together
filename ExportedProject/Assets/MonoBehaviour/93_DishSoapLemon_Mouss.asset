@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 039b129246bedc0b74878bdf95bec1bb, type: 3}
+  m_Name: 93_DishSoapLemon_Mouss
+  m_EditorClassIdentifier:
+  ID: 93
+  ProductName: Dish Soap Lemon
+  LocalizedName:
+    m_TableReference:
+      m_TableCollectionName: GUID:ab8a49d0b7b347fcb8a5a063ac72c9a1
+    m_TableEntryReference:
+      m_KeyId: 710586723938304
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  ProductBrand: Mouss
+  ProductIcon: {fileID: 21300000, guid: a0a667a4b8c0c84428d22f12f199b76b, type: 2}
+  AtlasIndex: 4
+  AtlasPosition: {x: 7, y: 3}
+  ProductDisplayType: 3
+  Category: 2
+  ProductPrefab: {fileID: 114703437598541787, guid: a007f64fc0483cf4791dffb567d40f7b, type: 2}
+  ProductAmountOnPurchase: 12
+  BasePrice: 3.5
+  MinDynamicPrice: 2.88
+  MaxDynamicPrice: 4.21
+  OptimumProfitRate: 160
+  MaxProfitRate: 300
+  GridLayoutInBox:
+    boxSize: 1
+    productCount: 12
+    firstObjectPosition: {x: -0.24, y: 0.01, z: 0.072}
+    productAngles: {x: 0, y: 90, z: 0}
+    spacing: {x: -0.095, y: 0, z: -0.15}
+    productPlacement: {x: 6, y: 2}
+    scaleMultiplier: 1.3
+  GridLayoutInStorage:
+    boxSize: 0
+    productCount: 12
+    firstObjectPosition: {x: 0.33, y: 0, z: -0.06}
+    productAngles: {x: 0, y: 0, z: 0}
+    spacing: {x: 0.13, y: 0, z: 0.12}
+    productPlacement: {x: 6, y: 2}
+    scaleMultiplier: 1.3
+  ItemGridSize: {x: 1, y: 1}
+  ProductNameColor: {r: 0.5058824, g: 1, b: 0.7372549, a: 1}
+  ProductNameSizeRatio: 0.9
+  references:
+    version: 2
+    RefIds: []

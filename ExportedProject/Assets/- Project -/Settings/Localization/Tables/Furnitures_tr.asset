@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Furnitures_tr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: b7b75e02e2fd4ca488c14ae368084880, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10628734976
+    m_Localized: Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49933557760
+    m_Localized: Buzdolabı A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107559100416
+    m_Localized: Buzdolabı B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166128361472
+    m_Localized: Dondurucu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 247770488832
+    m_Localized: Spot Isıgı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4612005042692096
+    m_Localized: Kasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9729005817536512
+    m_Localized: Uzun Depo Rafı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11636373694504960
+    m_Localized: Ters Kasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983341205864448
+    m_Localized: Tekli Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983456620527616
+    m_Localized: Yarım Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983566733590528
+    m_Localized: Iç Köse Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983678184636416
+    m_Localized: Dıs Köse Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983741099196416
+    m_Localized: Dört Köseli Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983789287555072
+    m_Localized: Dört Köseli Yarım Raf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44984811976310784
+    m_Localized: Tekli Dondurucu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46044517603917824
+    m_Localized: Üclü Dondurucu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47518949425168384
+    m_Localized: Tekli Buzdolabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519037006430208
+    m_Localized: Çiftli Buzdolabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519125644656640
+    m_Localized: Mini Buzdolabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519171215769600
+    m_Localized: Tekli Açık Buzdoalbı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519400677752832
+    m_Localized: Çiftli Açık Buzdolabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47852057950076928
+    m_Localized: Kücük Depo Rafı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56795559433224192
+    m_Localized: Hoparlör
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981227305943040
+    m_Localized: Otomatik Ters Kasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981222939672576
+    m_Localized: Otomatik  Kasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66578146599813120
+    m_Localized: Kategori Tabelası
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

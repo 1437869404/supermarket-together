@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: af153894455717a4bb134cf155960211, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 119642890240
+    m_Localized: '새로운 게임 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Localized: 계속
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Localized: 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Localized: 종료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Localized: 해상도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Localized: 전체 화면
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Localized: '그래픽 품질 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Localized: 마우스 감도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Localized: '저장 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Localized: 메뉴로 나가기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Localized: 데스크톱으로 나가기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Localized: 저장 중...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Localized: '다음 날 시작 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Localized: 새로운 게임 시작
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Localized: 시야각
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Localized: Y축 반전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Localized: X축 반전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Localized: 게임패드 회전 감도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Localized: 게임플레이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Localized: 제도법
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Localized: 오디오
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Localized: 수직동기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Localized: 마스터 볼륨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Localized: 음악 볼륨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Localized: SFX 볼륨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Localized: 고급 그래픽 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Localized: 텍스처 품질
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Localized: 앤티앨리어싱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Localized: 그림자 품질
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Localized: 업스케일링 필터
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Localized: 백그라운드에서 실행
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Localized: 후처리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Localized: FPS 제한
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Localized: 언어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Localized: 없음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Localized: 로드 중
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Localized: 일시 중지
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Localized: 소리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Localized: FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Localized: RECHARGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Localized: "새 게임을 만드시겠습니까?\n이렇게 하면 이전 저장이 삭제됩니다."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Localized: 그래
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

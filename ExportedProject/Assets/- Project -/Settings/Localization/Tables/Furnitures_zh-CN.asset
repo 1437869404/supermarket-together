@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Furnitures_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: b7b75e02e2fd4ca488c14ae368084880, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10628734976
+    m_Localized: 架子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49933557760
+    m_Localized: 冰箱A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107559100416
+    m_Localized: 冰箱B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166128361472
+    m_Localized: 冰柜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 247770488832
+    m_Localized: 聚光灯
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4612005042692096
+    m_Localized: 收银台
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9729005817536512
+    m_Localized: 货架高度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11636373694504960
+    m_Localized: ' 收银台（镜像放置)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47852057950076928
+    m_Localized: 小货架
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983341205864448
+    m_Localized: "单面货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983456620527616
+    m_Localized: "半层货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983566733590528
+    m_Localized: "内角货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983678184636416
+    m_Localized: "外角货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983741099196416
+    m_Localized: "四边形货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983789287555072
+    m_Localized: "半四边形货架\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44984811976310784
+    m_Localized: "单门冰柜\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46044517603917824
+    m_Localized: "三门冰柜\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47518949425168384
+    m_Localized: "单门冰箱\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519037006430208
+    m_Localized: "双门冰箱\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519125644656640
+    m_Localized: "小型冰箱\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519171215769600
+    m_Localized: "安装单门冰箱\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519400677752832
+    m_Localized: "安装双门冰箱\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981222939672576
+    m_Localized: 自助结账柜台
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981227305943040
+    m_Localized: 自助结账柜台（镜像）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56795559433224192
+    m_Localized: 扬声器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66578146599813120
+    m_Localized: 类别标志
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

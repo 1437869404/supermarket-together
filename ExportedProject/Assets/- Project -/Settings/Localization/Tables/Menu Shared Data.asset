@@ -1,0 +1,208 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Menu
+  m_TableCollectionNameGuidString: 3cf51c6171672e542bfe90479448c01d
+  m_Entries:
+  - m_Id: 119642890240
+    m_Key: _newGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Key: _continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Key: _settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Key: _quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Key: _resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Key: _fullScreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Key: _graphicsQuality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Key: _mouseSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Key: _back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Key: _save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Key: _quitToMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Key: _quitToDesktop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Key: _saving
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Key: _okay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Key: _startNextDay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Key: _startNewGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Key: _invertYAxis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Key: _invertXAxis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Key: _fieldOfView
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Key: _gamepadRotateSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Key: _gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Key: _graphics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Key: _audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Key: _vsync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Key: _mastervolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Key: _musicvolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Key: _sfxvolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Key: _advancedsettings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Key: _texturequality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Key: _antialiasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Key: _shadowquality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Key: _upscalingfilter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Key: _runinbackground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Key: _postprocessing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Key: _hdr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Key: _maxfps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Key: "_language\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Key: _none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Key: _loading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Key: _pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Key: _sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Key: _FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Key: _recharge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Key: _approveNewGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Key: _yes
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035875
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035875
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706960291699

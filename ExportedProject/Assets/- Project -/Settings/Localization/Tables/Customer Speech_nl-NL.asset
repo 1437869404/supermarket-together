@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Customer Speech_nl-NL
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: nl-NL
+  m_SharedData: {fileID: 11400000, guid: 609f21ec7d104b842a56950b8529f02d, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035917
+    - rid: 1284829025104035917
+    - rid: 1284829025104035917
+  m_TableData:
+  - m_Id: 21584257024
+    m_Localized: "Dit is diefstal!\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31993241116672
+    m_Localized: "{0} is te duur\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32183616380928
+    m_Localized: '{0} is te duur voor mij'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32296992612352
+    m_Localized: Ik kan niks vinden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32434280570880
+    m_Localized: Ik kon {0} niet vinden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32650471776256
+    m_Localized: Je kunt de prijs niet verhogen terwijl je aan het winkelen bent!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32911365873664
+    m_Localized: De kassa's zijn vol!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13186363826741248
+    m_Localized: De rekken in opslag zijn vol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79900829571792896
+    m_Localized: Ik heb hulp nodig!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035917
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 31993241116672
+        - id: 32183616380928
+        - id: 32434280570880

@@ -1,0 +1,447 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Products_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 435107a2f8d192f4bbb9b1239a6a0ff4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 49715453952
+    m_Localized: Eier 8er - Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106258866176
+    m_Localized: Müsli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 484081770496
+    m_Localized: Geschnittenes Brot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 551068999680
+    m_Localized: Mehl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 839389650944
+    m_Localized: Öl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984504180736
+    m_Localized: Nudeln
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044987809792
+    m_Localized: Buch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67163042193408
+    m_Localized: Milch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67235800784896
+    m_Localized: Wasserflaschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67350603079680
+    m_Localized: Erdnussbutter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67502998921216
+    m_Localized: Kuchen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67535672549376
+    m_Localized: Süßigkeiten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67639527710720
+    m_Localized: Schwarzer Kaffee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687461990871040
+    m_Localized: Bier Blondes Ale - 6 Stück
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687816900292608
+    m_Localized: Bier Blondes Ale - Faß
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688055929483264
+    m_Localized: Bier Blondes Ale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688082852720640
+    m_Localized: Bier Lager - 6 Stück
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688235630243840
+    m_Localized: Bier Lager - Faß
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688321462480896
+    m_Localized: Bier Lager
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688381445222400
+    m_Localized: Bleichmittel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688383651426304
+    m_Localized: Butter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688384297349120
+    m_Localized: Mozzarella
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689360454496256
+    m_Localized: Parmesan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689361234636800
+    m_Localized: Hähnchen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362232881152
+    m_Localized: Chips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362568425472
+    m_Localized: Schokoladenriegel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689363470200832
+    m_Localized: Schokoladenpulver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690005270016000
+    m_Localized: Nuss-Nougatcreme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690006234705920
+    m_Localized: Reiniger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007144869888
+    m_Localized: Streichrahm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007270699008
+    m_Localized: Kaffee mit einer hellen Röstung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690008189251584
+    m_Localized: Kaffe mit einer mittleren Röstung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690009103609856
+    m_Localized: Krabbensticks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690010022162432
+    m_Localized: Geschirrspültabs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690824618913792
+    m_Localized: Handseife
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690825667489792
+    m_Localized: Honig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690829413003264
+    m_Localized: Hummus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691104173469696
+    m_Localized: Orangensaft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691105154936832
+    m_Localized: Shampoo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691106924933120
+    m_Localized: Soda Dosen - 6er pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691108678152192
+    m_Localized: Soda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691110443954176
+    m_Localized: Toilettenpapier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691112226533376
+    m_Localized: Thunfisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691113996529664
+    m_Localized: Wodka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691116605386752
+    m_Localized: Whiskey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692047757651968
+    m_Localized: Wein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692050811105280
+    m_Localized: Apfelsaft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692053906501632
+    m_Localized: Katzenfutter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710585855717376
+    m_Localized: Geschirrspülmittel Durian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710586723938304
+    m_Localized: Geschirrspülmittel Zitrone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711091919466496
+    m_Localized: Hundefutter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711166682935296
+    m_Localized: Eier 4er - Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711244080427008
+    m_Localized: Eier 12er - Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711248249565184
+    m_Localized: Weichspüler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711251584036864
+    m_Localized: Pommes Frites
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711254994006016
+    m_Localized: Galette Schinken & Käse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711258408169472
+    m_Localized: Grüne Bohnen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711263814627328
+    m_Localized: Rinderhackfleisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268034097152
+    m_Localized: Schinkengebäck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268810043392
+    m_Localized: Schinken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711269451771904
+    m_Localized: Scharfe Soße
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270089306112
+    m_Localized: Schokoladen Eis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270768783360
+    m_Localized: Vanille Eis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712088083443712
+    m_Localized: Eis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712089735999488
+    m_Localized: Ketchup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712091380166656
+    m_Localized: Lasagne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712092709761024
+    m_Localized: Kartoffelpüree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712093682839552
+    m_Localized: Mayonnaise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712094584614912
+    m_Localized: Milch 6er - Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712095360561152
+    m_Localized: Moussaka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096031649792
+    m_Localized: Olivenöl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096648212480
+    m_Localized: Penne Nudeln
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097277358080
+    m_Localized: Spaghetti Nudeln
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097872949248
+    m_Localized: Makkaroni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712098883776512
+    m_Localized: Pfeffer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099030577152
+    m_Localized: Pizzakäse (Cheddar)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099651334144
+    m_Localized: Gemischte Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100255313920
+    m_Localized: Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100859293696
+    m_Localized: Kartoffelsack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712101492633600
+    m_Localized: Kartoffelpops
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102486683648
+    m_Localized: Prosciutto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102746730496
+    m_Localized: Basmati Reis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712103522676736
+    m_Localized: Reis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712104126656512
+    m_Localized: Lachs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105124900864
+    m_Localized: Salz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105380753408
+    m_Localized: Sandwichbrot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712106018287616
+    m_Localized: Jakobsmuschel-Gratin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712107054280704
+    m_Localized: Steak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727242179293184
+    m_Localized: Brauner Zucker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727248688852992
+    m_Localized: Zuckerrohr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727250806976512
+    m_Localized: Dunkelbrauner Zucker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727252950265856
+    m_Localized: Hellbrauner Zucker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727255097749504
+    m_Localized: Puderzucker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727257262010368
+    m_Localized: Zucker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728360766615552
+    m_Localized: Sushi-Groß
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728374322606080
+    m_Localized: Sushi-Klein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728381310316544
+    m_Localized: Schwarzertee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728385420734464
+    m_Localized: Grünertee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747859117027328
+    m_Localized: Papierhandtuch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747864422821888
+    m_Localized: Zahnpasta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747873436381184
+    m_Localized: Kalbskotelett
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747879484567552
+    m_Localized: Gemüsemischung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752155808182272
+    m_Localized: Joghurt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752166814035968
+    m_Localized: Hühnerbein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 815362895720448
+    m_Localized: Käse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 817706551160832
+    m_Localized: Whiskey
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

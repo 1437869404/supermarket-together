@@ -1,0 +1,63 @@
+name: Get Unity License File
+
+# 没有本地 Unity 时，用这个 workflow 生成激活请求文件（.alf），
+# 换成正式许可证（.ulf）后存进 Secrets。
+#
+# 用法：
+#   1. 运行本 workflow
+#   2. 下载 artifact 里的 Unity_v*.alf
+#   3. 打开 https://license.unity3d.com/manual 上传 .alf，登录 Unity 账号
+#   4. 选择 Unity Personal（免费），下载得到的 .ulf
+#   5. 把 .ulf 全文存到仓库 Secret：UNITY_LICENSE
+#   6. 运行 Build iOS IPA workflow
+
+on:
+  workflow_dispatch:
+    inputs:
+      unity_version:
+        description: "Unity 版本"
+        default: "6000.0.59f2"
+        required: false
+
+env:
+  UNITY_VERSION: ${{ github.event.inputs.unity_version || '6000.0.59f2' }}
+  UNITY_REVISION: ef281c76c3c1
+
+jobs:
+  request-license:
+    runs-on: macos-14
+    steps:
+      - name: Cache Unity Editor
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: /Applications/Unity/Hub/Editor
+          key: unity-${{ env.UNITY_VERSION }}-editor-macos
+
+      - name: Install Unity Editor
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          BASE="https://download.unity3d.com/download_unity/${UNITY_REVISION}"
+          curl -fL --retry 5 -o /tmp/unity.pkg "${BASE}/MacEditorInstaller/Unity-${UNITY_VERSION}.pkg"
+          sudo installer -pkg /tmp/unity.pkg -target /
+
+      - name: Create manual activation file
+        run: |
+          set -euo pipefail
+          UNITY_BIN="/Applications/Unity/Hub/Editor/${UNITY_VERSION}/Unity.app/Contents/MacOS/Unity"
+          "$UNITY_BIN" -quit -batchmode -nographics \
+            -createManualActivationFile \
+            -logFile - || true
+          echo "=== 生成的 .alf ==="
+          find "$GITHUB_WORKSPACE" "$HOME" -maxdepth 3 -name '*.alf' 2>/dev/null || true
+          mkdir -p out
+          find "$GITHUB_WORKSPACE" "$HOME" -maxdepth 3 -name '*.alf' -exec cp {} out/ \; 2>/dev/null || true
+          ls -la out/
+
+      - name: Upload ALF
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-activation-file
+          path: out/*.alf
+          if-no-files-found: error

@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035979
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: お金を取り戻す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: 凡例のボタンをクリックしてお金を回収することができます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: コンピュータを使って商品を注文する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: チュートリアル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: ちょうど到着した箱を拾う
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: 製品を棚に置く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: 製品の価格を設定する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: 店を開く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: 最初のお客様を待つ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: カウンターと対話する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: を押して商品をスキャンします。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: お客様からお金を受け取る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: レジのお札をピッキングしてお釣りを受け取ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: 'チェックアウトを承認するには Enter キーを押します '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: 壁のスイッチを使ってライトを点灯させる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: 人目の客を待つ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: 完全なスキャニング製品
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: 顧客からクレジットカードを預かる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: カードリーダーと連動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: 正確な合計金額を入力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: 承認ボタンを押してお会計を承認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: 空き箱を外のゴミ箱に捨てる
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035979
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

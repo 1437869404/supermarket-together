@@ -1,0 +1,447 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Products_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 435107a2f8d192f4bbb9b1239a6a0ff4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 49715453952
+    m_Localized: 鸡蛋 - 8 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106258866176
+    m_Localized: 麦片
+    m_Metadata:
+      m_Items: []
+  - m_Id: 484081770496
+    m_Localized: 切片面包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 551068999680
+    m_Localized: 面粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 839389650944
+    m_Localized: 食用油
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984504180736
+    m_Localized: 意大利面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044987809792
+    m_Localized: 书本
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67163042193408
+    m_Localized: 牛奶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67235800784896
+    m_Localized: 矿泉水
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67350603079680
+    m_Localized: 花生酱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67502998921216
+    m_Localized: 蛋糕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67535672549376
+    m_Localized: 糖果
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67639527710720
+    m_Localized: 黑烤咖啡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687461990871040
+    m_Localized: 金色艾尔啤酒 - 6 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 687816900292608
+    m_Localized: 金色艾尔啤酒 - 桶装
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688055929483264
+    m_Localized: 金色艾尔啤酒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688082852720640
+    m_Localized: 拉格啤酒 - 6盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688235630243840
+    m_Localized: 拉格啤酒 - 桶装
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688321462480896
+    m_Localized: 拉格啤酒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688381445222400
+    m_Localized: 漂白剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688383651426304
+    m_Localized: 牛油
+    m_Metadata:
+      m_Items: []
+  - m_Id: 688384297349120
+    m_Localized: 马苏里拉奶酪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689360454496256
+    m_Localized: 帕尔马干酪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689361234636800
+    m_Localized: 鸡肉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362232881152
+    m_Localized: 零食
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689362568425472
+    m_Localized: 巧克力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 689363470200832
+    m_Localized: 可可粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690005270016000
+    m_Localized: 巧克力酱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690006234705920
+    m_Localized: 洗洁剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007144869888
+    m_Localized: 浓缩奶油
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690007270699008
+    m_Localized: 浅烘培咖啡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690008189251584
+    m_Localized: 中培咖啡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690009103609856
+    m_Localized: 蟹柳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690010022162432
+    m_Localized: 洗碗机洗洁剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690824618913792
+    m_Localized: 洗手液
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690825667489792
+    m_Localized: 蜂蜜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690829413003264
+    m_Localized: 豆泥
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691104173469696
+    m_Localized: 柳橙汁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691105154936832
+    m_Localized: 洗发剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691106924933120
+    m_Localized: 苏打水 - 6 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691108678152192
+    m_Localized: 苏打水 - 6 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691110443954176
+    m_Localized: 卫生纸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691112226533376
+    m_Localized: 金枪鱼罐头
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691113996529664
+    m_Localized: 伏加特
+    m_Metadata:
+      m_Items: []
+  - m_Id: 691116605386752
+    m_Localized: 威士忌
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692047757651968
+    m_Localized: 葡萄酒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692050811105280
+    m_Localized: 苹果汁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692053906501632
+    m_Localized: 猫粮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710585855717376
+    m_Localized: 榴莲味洗碗剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 710586723938304
+    m_Localized: 柠檬味洗碗剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711091919466496
+    m_Localized: 狗粮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711166682935296
+    m_Localized: 鸡蛋-4 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711244080427008
+    m_Localized: 鸡蛋-12 盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711248249565184
+    m_Localized: 柔软剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711251584036864
+    m_Localized: 薯条
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711254994006016
+    m_Localized: 格雷派火腿奶酪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711258408169472
+    m_Localized: 绿豆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711263814627328
+    m_Localized: 碎牛肉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268034097152
+    m_Localized: 火腿肠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711268810043392
+    m_Localized: 火腿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711269451771904
+    m_Localized: 辣椒酱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270089306112
+    m_Localized: 巧克力冰淇凌
+    m_Metadata:
+      m_Items: []
+  - m_Id: 711270768783360
+    m_Localized: 香草冰淇凌
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712088083443712
+    m_Localized: 冰淇凌
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712089735999488
+    m_Localized: 番茄酱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712091380166656
+    m_Localized: 千层面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712092709761024
+    m_Localized: 土豆泥
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712093682839552
+    m_Localized: 美乃滋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712094584614912
+    m_Localized: 牛奶-6盒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712095360561152
+    m_Localized: 茄子肉酱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096031649792
+    m_Localized: 橄榄油
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712096648212480
+    m_Localized: 长管通心粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097277358080
+    m_Localized: 意式细面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712097872949248
+    m_Localized: 弯管通心粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712098883776512
+    m_Localized: 胡椒粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099030577152
+    m_Localized: 起司披萨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712099651334144
+    m_Localized: 混合披萨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100255313920
+    m_Localized: 披萨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712100859293696
+    m_Localized: 马铃薯袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712101492633600
+    m_Localized: 原味薯片
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102486683648
+    m_Localized: 帕尔马火腿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712102746730496
+    m_Localized: 印度香米
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712103522676736
+    m_Localized: 香米
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712104126656512
+    m_Localized: 三文鱼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105124900864
+    m_Localized: 盐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712105380753408
+    m_Localized: 三明治面包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712106018287616
+    m_Localized: 焗烤干贝
+    m_Metadata:
+      m_Items: []
+  - m_Id: 712107054280704
+    m_Localized: 牛扒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727242179293184
+    m_Localized: 红糖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727248688852992
+    m_Localized: 蔗糖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727250806976512
+    m_Localized: 黑糖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727252950265856
+    m_Localized: 淡色红糖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727255097749504
+    m_Localized: 糖粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 727257262010368
+    m_Localized: 糖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728360766615552
+    m_Localized: 寿司（大）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728374322606080
+    m_Localized: 寿司（小）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728381310316544
+    m_Localized: 红茶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 728385420734464
+    m_Localized: 绿茶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747859117027328
+    m_Localized: 纸巾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747864422821888
+    m_Localized: 牙膏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747873436381184
+    m_Localized: 连骨小牛排
+    m_Metadata:
+      m_Items: []
+  - m_Id: 747879484567552
+    m_Localized: 混合蔬菜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752155808182272
+    m_Localized: 酸奶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 752166814035968
+    m_Localized: 鸡腿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 815362895720448
+    m_Localized: 起司
+    m_Metadata:
+      m_Items: []
+  - m_Id: 817706551160832
+    m_Localized: 威士忌酒
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

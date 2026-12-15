@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Objective_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: aca0aad0ad1532f45b76da01fcfea6d3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035978
+  m_TableData:
+  - m_Id: 40043388928
+    m_Localized: '目標 '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355123699712
+    m_Localized: レジを実行する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 637547159552
+    m_Localized: 冷蔵庫や棚を購入する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 874617610240
+    m_Localized: 'コンピュータを使用して製品ライセンスを購入する '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061452881920
+    m_Localized: あなたのコンピュータを使用して店舗を拡張するために新しいセクションを購入する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85472786731663360
+    m_Localized: あなたの店に名前を付けてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473230375780352
+    m_Localized: 市場から塗料を購入し、壁をペイントします
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473443073130496
+    m_Localized: マーケットからタブレットを購入する
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900344400969728
+    m_Localized: ししてツール ホイールを開き、タブレットを選択します
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85900553738682368
+    m_Localized: '<sprite=0> 所有している製品の量を表示します'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85473909525872640
+    m_Localized: タブレットから注文を購入する
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035978
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 85900344400969728

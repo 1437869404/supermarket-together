@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: af153894455717a4bb134cf155960211, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 119642890240
+    m_Localized: Neues Spiel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1191937679360
+    m_Localized: Fortfahren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521823883264
+    m_Localized: Einstellungen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1710848581632
+    m_Localized: Beenden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2823681318912
+    m_Localized: Auflösung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059241820160
+    m_Localized: Vollbild
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184710230016
+    m_Localized: Grafikqualität
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3311613091840
+    m_Localized: Maussensibilität
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3427484934144
+    m_Localized: Zurück
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4229372944384
+    m_Localized: Speichern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317658849280
+    m_Localized: Zurück zum Menü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4452983873536
+    m_Localized: Zurück zum Desktop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4630579093504
+    m_Localized: Speichern...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9017384869888
+    m_Localized: Alles klar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14513487585280
+    m_Localized: Nächsten Tag starten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14646753206272
+    m_Localized: Neues Spiel Starten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20680657147895808
+    m_Localized: Sichtfeld
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20647310862426112
+    m_Localized: Y-Achse invertieren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20648890265346048
+    m_Localized: X-Achse invertieren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64448933423382528
+    m_Localized: Empfindlichkeit der Gamepad-Drehung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375372450955264
+    m_Localized: Gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375747849551872
+    m_Localized: Grafik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79375925532852224
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79382670447640576
+    m_Localized: Vertikale Synchronisierung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79383847885242368
+    m_Localized: Master-Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384038650576896
+    m_Localized: Musiklautstärke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79384181948973056
+    m_Localized: SFX-Lautstärke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79386902575874048
+    m_Localized: Erweiterte Grafikeinstellungen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388694017638400
+    m_Localized: Texturqualität
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79388866009268224
+    m_Localized: Anti-Aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389344340279296
+    m_Localized: Schattenqualität
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79389490067177472
+    m_Localized: Upscaling-Filter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033232351330304
+    m_Localized: Im Hintergrund ausführen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83033876042776576
+    m_Localized: Nachbearbeitung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83034892628819968
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84445549777551360
+    m_Localized: FPS-Begrenzung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84806679154819072
+    m_Localized: Sprache
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87357175539335168
+    m_Localized: Keiner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88467469686423552
+    m_Localized: Laden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112699893603422208
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112701906974199808
+    m_Localized: Ton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 112702686754033664
+    m_Localized: FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113387029864435712
+    m_Localized: RECHARGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113722908147503104
+    m_Localized: "Bist du sicher, dass du ein neues Spiel erstellen möchtest?\nDadurch wird der alte Speicherort gelöscht"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113723572458147840
+    m_Localized: JA
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

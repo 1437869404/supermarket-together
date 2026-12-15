@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Computer_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: 0c83f9ae0a8a9f74ab16ec9e7f0c4db3, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+    - rid: 1284829025104035960
+  m_TableData:
+  - m_Id: 61639860224
+    m_Localized: МАРКЕТ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197216542720
+    m_Localized: МЕНЕДЖМЕНТ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 470118932480
+    m_Localized: Продукты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 577983848448
+    m_Localized: Мебель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781776691200
+    m_Localized: Поиск...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1026195562496
+    m_Localized: Товар не найден
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3024026443776
+    m_Localized: Дисплей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199109275648
+    m_Localized: Цена за штуку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3406232395776
+    m_Localized: Сумма
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3507449339904
+    m_Localized: Итого
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3613896581120
+    m_Localized: В корзину
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5234273656832
+    m_Localized: КОРЗИНА
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5360497041408
+    m_Localized: 'Заказ '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455066013696
+    m_Localized: Доставка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5744082919424
+    m_Localized: Баланс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5821308444672
+    m_Localized: Остаток
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5917668384768
+    m_Localized: Купить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6003437707264
+    m_Localized: Закрыто в 9 вечера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6173869056000
+    m_Localized: Название товара
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6309261189120
+    m_Localized: Единица
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6792403066880
+    m_Localized: Лицензии
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6891124400128
+    m_Localized: Счета
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7016081104896
+    m_Localized: Развитие
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7109135933440
+    m_Localized: Найм
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7217348976640
+    m_Localized: Склад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7470303256576
+    m_Localized: Персонализация
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7670732267520
+    m_Localized: Купите лицензию, чтобы продавать указанные далее товары
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8182085033984
+    m_Localized: СЧЕТА
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8316604751872
+    m_Localized: АРЕНДА
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8516555612160
+    m_Localized: Счёт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8599388921856
+    m_Localized: Дата платежа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8701742522368
+    m_Localized: Срок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9127011393536
+    m_Localized: Оплата
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9432323170304
+    m_Localized: Купите этот участок, чтобы расширить супермаркет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9629308657664
+    m_Localized: '- Расширить на <color=#81FFBC>4x4м</color> '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 447444047732736
+    m_Localized: Касса
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448184405303296
+    m_Localized: Кассовый аппарат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448310360252416
+    m_Localized: Поступило
+    m_Metadata:
+      m_Items: []
+  - m_Id: 448580662173696
+    m_Localized: Поменять
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449539563954176
+    m_Localized: Отдать...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449985024204800
+    m_Localized: Денег не хватит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451108313341952
+    m_Localized: ВСЕ СЧЕТА ОПЛАЧЕНЫ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451224453619712
+    m_Localized: ВСЕ АРЕНДНЫЕ ПЛАТЕЖИ ВЫПЛАЧЕНЫ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451683314671616
+    m_Localized: КУПЛЕНЫ ВСЕ ЛИЦЕНЗИИ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452323482902528
+    m_Localized: 'Купить: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452700798296064
+    m_Localized: СКОРО
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459383335395328
+    m_Localized: 'Счет: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 459502831116288
+    m_Localized: 'Аренда: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4697101196173312
+    m_Localized: 'Персонал: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808337851490304
+    m_Localized: 'Займ: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808600498806784
+    m_Localized: ВСЕ ПЛАТЕЖИ ОПЛАЧЕНЫ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1813017847504896
+    m_Localized: Возврат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028605617086464
+    m_Localized: СКОРО ПОЯВЯТСЯ НОВЫЕ СОТРУДНИКИ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5028907401453568
+    m_Localized: Кассир {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029127048765440
+    m_Localized: Автоматизирует кассу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029385090736128
+    m_Localized: Нанять
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5029472638443520
+    m_Localized: Пожар
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030805105909760
+    m_Localized: 'Дневная зарплата: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030965483511808
+    m_Localized: 'Стоимость найма: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5031201052401664
+    m_Localized: 'Оформить заказ: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040377703014400
+    m_Localized: СКЛАД ЗАКРЫТ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040604530974720
+    m_Localized: СКЛАД КУПЛЕНН
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040758667452416
+    m_Localized: Склад рядом с вашим магазином.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5040951295057920
+    m_Localized: РАСШИРЕНИЯ СКЛАДА И БОЛЬШЕ КОНТЕНТА СКОРО БУДУТ ДОСТУПНЫ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041278396243968
+    m_Localized: БАНК
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041422139236352
+    m_Localized: Кредиты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041541882421248
+    m_Localized: Платежи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5041997174120448
+    m_Localized: ЗАКРЫТО
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042342713466880
+    m_Localized: Ежедневные Проценты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042467322044416
+    m_Localized: Возврат Оплаты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042571818934272
+    m_Localized: Ежедневная Оплата
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5042716098797568
+    m_Localized: Срок Кредита
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043185596604416
+    m_Localized: Взять Кредит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043319294238720
+    m_Localized: Уже Взят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043468737290240
+    m_Localized: Оставшийся Платеж
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043591932387328
+    m_Localized: Оставшиеся Платежи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043708387237888
+    m_Localized: Сумма Раннего Погашения
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5043858761424896
+    m_Localized: Погасите Досрочно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5044323091849216
+    m_Localized: Штраф За Задержку Оплаты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045498658791424
+    m_Localized: СВЕДЕНИЯ О КРЕДИТЕ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045639847452672
+    m_Localized: Взятые Кредиты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5045829278998528
+    m_Localized: Остаток Платежей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5046186134577152
+    m_Localized: Общий Долг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055601453670400
+    m_Localized: Аренда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10475959933575168
+    m_Localized: ПРИОБРЕЛИ ВСЕ СЕКЦИИ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12217935603277824
+    m_Localized: Кладовщик {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218486961315840
+    m_Localized: 'Стеллаж для покупок: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12218350193451008
+    m_Localized: Пополняет полки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47798091014246400
+    m_Localized: Изменить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47832706785640448
+    m_Localized: 'Стоимость: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47835360907657216
+    m_Localized: Цвет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49922962837880832
+    m_Localized: Обновите свой магазин, чтобы получить возможность настройки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54691899015397376
+    m_Localized: Работа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54692267510169600
+    m_Localized: Используйте стеллажи без маркировки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56870159600992256
+    m_Localized: МУЗЫКАЛЬНЫЙ ПРОИГРЫВАТЕЛЬ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487581820878848
+    m_Localized: Следующий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56487605162180608
+    m_Localized: Предыдущий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56488001284833280
+    m_Localized: Выберите стиль входа в супермаркет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60406828031688704
+    m_Localized: У вас нет колонки.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689706044899328
+    m_Localized: Рыночная цена
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77866926916124672
+    m_Localized: ЦЕНООБРАЗОВАНИЕ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688932950786048
+    m_Localized: Предыдущая стоимость
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689543515619328
+    m_Localized: Текущая стоимость
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80688306191745024
+    m_Localized: Продукт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80689277194092544
+    m_Localized: Последнее изменение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816655953805312
+    m_Localized: Сегодня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81816683250335744
+    m_Localized: '{0}  день назад'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83328790274146304
+    m_Localized: Некоторое время назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83348993952153600
+    m_Localized: Таблетка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85827526934036480
+    m_Localized: Планшет для заказа товаров путем сканирования этикеток на полках.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85836009368616960
+    m_Localized: Купите 3 лицензии, чтобы разблокировать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85837825032486912
+    m_Localized: Куплено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549492375535616
+    m_Localized: Кассиры
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549572776148992
+    m_Localized: Рестокеры
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90549671774306304
+    m_Localized: Помощники клиентов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87659823103131648
+    m_Localized: Помощник по работе с клиентами {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87660993544634368
+    m_Localized: Помогает клиентам застрять на кассе самообслуживания
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17329633833046016
+    m_Localized: "Multifunctional\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17975949848268800
+    m_Localized: "PURCHASE\n$1.99"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18073569388187648
+    m_Localized: Разблокировать, чтобы получить много фоновой музыки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18078964353650688
+    m_Localized: Разблокировать для получения функции "краски" и "пола"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035960
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 459502831116288
+        - id: 459383335395328
+        - id: 452323482902528
+        - id: 4697101196173312
+        - id: 5028907401453568
+        - id: 1808337851490304
+        - id: 5030805105909760
+        - id: 5030965483511808
+        - id: 5031201052401664
+        - id: 12217935603277824
+        - id: 12218486961315840
+        - id: 47832706785640448
+        - id: 81816683250335744
+        - id: 87659823103131648

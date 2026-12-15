@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings_it
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 3f25806f7cebba6458f28e22501101d1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 35312214016
+    m_Localized: Un cliente sta aspettando per pagare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Localized: Stai vendendo un prodotto senza fissarne il suo prezzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Localized: Nuovi prodotti disponibili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Localized: Prezzi del mercato cambiati per i seguenti prodotti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Localized: Guarda il computer per ulteriori dettagli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Localized: Pagato automaticamente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Localized: Benvenuta/o su Supermarket Simulator!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Localized: "Inizierai con un piccolo negozio che diventerà un fantastico supermercato. Inizia <color=#6ED7FF>acquistando la merce </color> da vendere e <color=#6ED7FF>posizionandola </color> sugli scaffali. Non dimenticare di <color=#6ED7FF>fissare i prezzi </color> con un profitto per  <color=#6ED7FF>evitare la bancarotta</color>.\n\n\nBuon divertimento!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Localized: Spese Giornaliere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Localized: Riceverai <color=#6ED7FF>bollette giornaliere</color> a partire da <color=#6ED7FF>oggi</color>. Assicurati di  <color=#6ED7FF>pagare le fatture</color> usando il tuo computer prima della loro <color=#6ED7FF>data di scadenza</color>, o verranno pagate  <color=#6ED7FF>automaticamente</color>.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Localized: '<sprite=0>Più dispositivi elettronici ci sono, più alte saranno le fatture.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Localized: Salvataggio non riuscito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Localized: Il file di salvataggio é aperto altrove o non c'è abbastanza spazio per salvare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Localized: Non puoi salvare perché non hai i permessi necessari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Localized: Un cliente sta aspettando aiuto(pressione prolungata)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Localized: '<sprite=0>Il carrello è pieno'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Localized: Utilizzo del tablet
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

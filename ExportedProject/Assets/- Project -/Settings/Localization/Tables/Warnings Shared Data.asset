@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Warnings Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Warnings
+  m_TableCollectionNameGuidString: 8f084ab311fa456e84da0386071f575f
+  m_Entries:
+  - m_Id: 35312214016
+    m_Key: _checkoutNotification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 301356916736
+    m_Key: _noProfitWarning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8077298737152
+    m_Key: _newProductsNotification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8354919718912
+    m_Key: _marketPricesNotification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8604661161984
+    m_Key: _seeComputerSubnote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8903106863104
+    m_Key: _autoPaymentNotification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9968103563264
+    m_Key: _welcomeTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10140464291840
+    m_Key: _welcomeMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11632260784128
+    m_Key: _dailyExpensesTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11763617996800
+    m_Key: _dailyExpensesMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12470559547392
+    m_Key: _electricityMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112422632333312
+    m_Key: _couldntSave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112575313387520
+    m_Key: _systemIOExceptionForSaveFile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18112960556015616
+    m_Key: _systemSecurityExceptionForSaveFile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80768110677901312
+    m_Key: _selfcheckoutRepairNotification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85898491970682880
+    m_Key: _cartIsFull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89904410973847552
+    m_Key: _tabletUsage
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035881
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035881
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706962565200

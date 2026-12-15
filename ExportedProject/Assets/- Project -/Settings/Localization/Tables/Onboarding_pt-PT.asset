@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Onboarding_pt-PT
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-PT
+  m_SharedData: {fileID: 11400000, guid: 2a9a1b5b6c9e4ff45a1ec72b86c75422, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104036001
+  m_TableData:
+  - m_Id: 40731254784
+    m_Localized: Pegar o dinheiro de volta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142640259072
+    m_Localized: Você pode clicar no botão na legenda para receber seu dinheiro de volta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 812516745216
+    m_Localized: Encomenda produtos usando o computador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1013444878336
+    m_Localized: TUTORIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066617835520
+    m_Localized: Pega as caixas que acabaram de chegar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2324450091008
+    m_Localized: Coloca os produtos nas prateleiras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2424941420544
+    m_Localized: Defina o preço do produto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523335598080
+    m_Localized: Abre a loja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2645662474240
+    m_Localized: Espera pelo primeiro cliente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2741166776320
+    m_Localized: Interaja com o balcão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2844417957888
+    m_Localized: Faz a leitura dos produtos carregando em
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5204926111744
+    m_Localized: Receba o pagamento do cliente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5383876091904
+    m_Localized: Recolhe a quantia certa de troco escolhendo o dinheiro na caixa registadora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5502021246976
+    m_Localized: Pressionar Enter para aprovar o pagamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5713053458432
+    m_Localized: Liga as luzes usando o interruptor na parede
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738671450202112
+    m_Localized: "Esperar pelo segundo cliente\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5738931102785536
+    m_Localized: "Completar a digitalização dos produtos\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739251992207360
+    m_Localized: "Pegar o cartão de crédito do cliente\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739632285556736
+    m_Localized: "Interagir com o leitor de cartões\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740100990640128
+    m_Localized: "Inserir o valor total exato\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5740571457331200
+    m_Localized: Prima o botão de aprovação para aprovar a saída
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768034996559872
+    m_Localized: "Colocar a caixa vazia no lixo fora\r"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104036001
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 142640259072

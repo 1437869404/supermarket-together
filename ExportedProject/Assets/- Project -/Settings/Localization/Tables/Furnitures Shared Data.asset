@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Furnitures Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Furnitures
+  m_TableCollectionNameGuidString: a3f3f6b6c25a4236a31c8aae9c0d8f82
+  m_Entries:
+  - m_Id: 10628734976
+    m_Key: _shelf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49933557760
+    m_Key: _fridgeA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107559100416
+    m_Key: _fridgeB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166128361472
+    m_Key: _freezer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 247770488832
+    m_Key: _spotLight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4612005042692096
+    m_Key: _checkoutCounter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9729005817536512
+    m_Key: _tallRack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11636373694504960
+    m_Key: _checkoutCounterMirrored
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983341205864448
+    m_Key: _shelfSingle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983456620527616
+    m_Key: _shelfHalf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983566733590528
+    m_Key: _shelfInnerCorner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983678184636416
+    m_Key: _shelfOuterCorner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983741099196416
+    m_Key: _shelfQuad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44983789287555072
+    m_Key: _shelfQuadHalf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44984811976310784
+    m_Key: _freezerSingle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46044517603917824
+    m_Key: _freezerTriple
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47518949425168384
+    m_Key: _fridgeSingle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519037006430208
+    m_Key: _fridgeDouble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519125644656640
+    m_Key: _fridgeMini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519171215769600
+    m_Key: _fridgeDisplaySingle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47519400677752832
+    m_Key: _fridgeDisplayDouble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47852057950076928
+    m_Key: _smallRack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56795559433224192
+    m_Key: _speaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981222939672576
+    m_Key: _selfCheckoutCounter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54981227305943040
+    m_Key: _selfCheckoutCounterMirrored
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66578146599813120
+    m_Key: _categorySign
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1284829025104035870
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035870
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1707075755720

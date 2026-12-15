@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Customer Speech_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 609f21ec7d104b842a56950b8529f02d, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035883
+    - rid: 1284829025104035883
+    - rid: 1284829025104035883
+  m_TableData:
+  - m_Id: 21584257024
+    m_Localized: 那个人是小偷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31993241116672
+    m_Localized: '{0} 太贵了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32183616380928
+    m_Localized: '{0} 对我来说太贵了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32296992612352
+    m_Localized: 找不到我想要的商品
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32434280570880
+    m_Localized: '找不到 {0} '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32650471776256
+    m_Localized: 您不能在营业期间调整售价
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32911365873664
+    m_Localized: 收银台排队中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13186363826741248
+    m_Localized: 货架上的储存空间已满
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79900829571792896
+    m_Localized: 我需要帮助！
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035883
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 31993241116672
+        - id: 32183616380928
+        - id: 32434280570880

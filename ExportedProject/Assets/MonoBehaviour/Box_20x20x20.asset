@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a80f23bcad05aabb096bb27a21d88470, type: 3}
+  m_Name: Box_20x20x20
+  m_EditorClassIdentifier:
+  ID: 5
+  BoxPrefab: {fileID: 114470112387431263, guid: 90bf848446a469945be2810a8cf05d72, type: 2}
+  BoxSize: 3
+  PositionOffset: {x: 0, y: -0.394, z: 0.074}
+  GridLayout:
+    boxSize: 3
+    boxCount: 1
+    firstBoxPosition: {x: 0, y: 0, z: 0}
+    boxAngle: {x: 0, y: 180, z: 0}
+    spacing: {x: 0, y: 0, z: 0}
+    itemPlacement: {x: 1, y: 1}
+    scaleMultiplier: 1

@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Daily Statistics_tr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: b8c93968c3bb1a0448cd2a1cd1989618, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1284829025104035985
+  m_TableData:
+  - m_Id: 297196167168
+    m_Localized: GÜNLÜK ISTATISTIKLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 437894094848
+    m_Localized: Müsteriler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 512309436416
+    m_Localized: 'Memnun Müsteri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 605825638400
+    m_Localized: 'Bulunamayan Ürün:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 709563359232
+    m_Localized: 'Pahalı Bulunan Ürün:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 805235433472
+    m_Localized: 'Az Para Üstü:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 893064159232
+    m_Localized: 'Toplam Müsteri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984638398464
+    m_Localized: Magaza Seviyesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1079190593536
+    m_Localized: 'Magaza Puanı:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1157452111872
+    m_Localized: Gelir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1303220953088
+    m_Localized: 'Gelir:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1382317137920
+    m_Localized: 'Tedarik Giderleri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509245165568
+    m_Localized: 'Gelistirme Giderleri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654108037120
+    m_Localized: 'Kira:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1732134674432
+    m_Localized: 'Fatura:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819845959680
+    m_Localized: 'Toplam Kar:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1927358554112
+    m_Localized: 'Bakiye:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2044786483200
+    m_Localized: IFLAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77510657952858112
+    m_Localized: 'Özellestirme Giderleri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523276847792128
+    m_Localized: 'Kredi Geliri:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523281855791104
+    m_Localized: 'Kredi Ödemesi:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77523285739716608
+    m_Localized: 'Çalısan Ödemesi:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95640955282407424
+    m_Localized: "Istersen {0}$'lık bir kredi alıp oyuna devam edebilirsin.\nKrediyi {1}$ seklinde {2} gün içerisinde ödemen gerekir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95681615544860672
+    m_Localized: Bu krediyi tamamen ödemeden tekrar negatif bakiyeye düsersen oyun biter.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1284829025104035985
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 95640955282407424
