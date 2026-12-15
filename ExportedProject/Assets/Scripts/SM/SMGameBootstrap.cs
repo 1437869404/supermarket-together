@@ -39,7 +39,23 @@ public class SMGameBootstrap : MonoBehaviour
     // ---- 运行时状态 ----
     public float Money { get; private set; }
     public int ServedCount { get; private set; }
+    public int Day { get; set; } = 1;
     public int CustomerCount => _customers.Count;
+
+    /// <summary>扣钱，成功返回 true</summary>
+    public bool Spend(float amount)
+    {
+        if (amount <= 0f) return true;
+        if (Money < amount) return false;
+        Money -= amount;
+        return true;
+    }
+
+    /// <summary>直接设置余额（读档用）</summary>
+    public void SetMoney(float v) { Money = Mathf.Max(0f, v); }
+
+    /// <summary>恢复成交数（读档用）</summary>
+    public void RestoreServed(int v) { ServedCount = Mathf.Max(0, v); }
 
     private readonly List<SMCustomer> _customers = new List<SMCustomer>();
     private readonly List<Vector3> _checkoutSpots = new List<Vector3>();
@@ -74,6 +90,7 @@ public class SMGameBootstrap : MonoBehaviour
         Money = startMoney;
         LoadCharacters();
         ScanScene();
+        EnsureCheckouts();
     }
 
     private void LoadCharacters()
@@ -238,16 +255,93 @@ public class SMGameBootstrap : MonoBehaviour
     // ================= 对外接口 =================
 
     /// <summary>顾客结账完成时调用</summary>
-    public void OnCustomerPaid(SMCustomer cust, int itemCount)
+    public void OnCustomerPaid(SMCustomer cust, int itemCount, float total)
     {
-        float amount = itemCount * baseItemPrice * Random.Range(0.9f, 1.35f);
-        Money += amount;
+        if (total <= 0f)
+            total = itemCount * baseItemPrice * Random.Range(0.9f, 1.35f);
+        Money += total;
         ServedCount++;
     }
 
     public void OnCustomerGone(SMCustomer cust)
     {
         _customers.Remove(cust);
+    }
+
+    /// <summary>顾客离店方向（门的位置）</summary>
+    public Vector3 GetExitPoint()
+    {
+        if (_spawnPoints.Count > 0)
+        {
+            Vector3 p = _spawnPoints[0];
+            return p + (p - new Vector3(0f, p.y, 0f)).normalized * 4f;
+        }
+        return new Vector3(0f, 0f, 18f);
+    }
+
+    /// <summary>确保场景里有收银台对象</summary>
+    private void EnsureCheckouts()
+    {
+        if (SMCheckout.All.Count > 0) return;
+
+        var root = new GameObject("SM_Checkouts");
+        for (int i = 0; i < _checkoutSpots.Count; i++)
+        {
+            var go = new GameObject($"SM_Checkout_{i}");
+            go.transform.SetParent(root.transform, false);
+            go.transform.position = _checkoutSpots[i];
+            // 收银台朝向店内
+            go.transform.rotation = Quaternion.LookRotation(
+                new Vector3(0f, 0f, -1f), Vector3.up);
+
+            BuildCheckoutBody(go.transform);
+            go.AddComponent<SMCheckout>();
+        }
+        Debug.Log($"[SM] 生成收银台 {_checkoutSpots.Count} 个");
+    }
+
+    private static void BuildCheckoutBody(Transform parent)
+    {
+        var dark = new Color(0.22f, 0.24f, 0.28f);
+        var light = new Color(0.80f, 0.81f, 0.83f);
+
+        // 柜台
+        var counter = GameObject.CreatePrimitive(PrimitiveType.Cube);
+        counter.name = "counter";
+        counter.transform.SetParent(parent, false);
+        counter.transform.localPosition = new Vector3(0f, 0.5f, 0f);
+        counter.transform.localScale = new Vector3(1.2f, 1.0f, 1.8f);
+        SetColor(counter, dark);
+
+        // 台面
+        var top = GameObject.CreatePrimitive(PrimitiveType.Cube);
+        top.name = "top";
+        top.transform.SetParent(parent, false);
+        top.transform.localPosition = new Vector3(0f, 1.02f, 0f);
+        top.transform.localScale = new Vector3(1.28f, 0.06f, 1.88f);
+        SetColor(top, light);
+
+        // 传送带
+        var belt = GameObject.CreatePrimitive(PrimitiveType.Cube);
+        belt.name = "belt";
+        belt.transform.SetParent(parent, false);
+        belt.transform.localPosition = new Vector3(0f, 1.07f, 0.3f);
+        belt.transform.localScale = new Vector3(0.7f, 0.02f, 1.1f);
+        SetColor(belt, new Color(0.16f, 0.17f, 0.20f));
+    }
+
+    private static void SetColor(GameObject go, Color c)
+    {
+        var col = go.GetComponent<Collider>();
+        if (col != null) Object.Destroy(col);
+        var rend = go.GetComponent<Renderer>();
+        if (rend != null)
+        {
+            var sh = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            var m = new Material(sh);
+            m.color = c;
+            rend.material = m;
+        }
     }
 
     /// <summary>给顾客挑一个巡逻点（NavMesh 随机采样）</summary>

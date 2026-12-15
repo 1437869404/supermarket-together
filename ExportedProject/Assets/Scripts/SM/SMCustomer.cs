@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -6,10 +7,10 @@ using UnityEngine.AI;
 ///
 /// 流程：
 ///   Entering  → 走进店
-///   Browsing  → 在货架上随机逛、停留挑货（累计购买件数）
-///   ToCheckout→ 走向收银台排队位
-///   Queueing  → 排队等待前面结算完
-///   Paying    → 结算（付钱、动画）
+///   Browsing  → 逛货架，从 SMShelf 实际取货（受定价影响购买意愿）
+///   ToCheckout→ 走到收银台，把商品放上传送带
+///   Queueing  → 等收银员/玩家扫完码
+///   Paying    → 付款，钱进账户
 ///   Leaving   → 走出店门后销毁
 /// </summary>
 public class SMCustomer : MonoBehaviour
@@ -18,33 +19,30 @@ public class SMCustomer : MonoBehaviour
 
     private SMGameBootstrap _game;
     private NavMeshAgent _agent;
-    private System.Collections.Generic.List<Vector3> _checkoutSpots;
+    private List<Vector3> _checkoutSpots;
+    private SMCheckout _checkout;
 
     private State _state = State.Entering;
     private int _browseLeft;
-    private int _items;
+    private readonly List<SMProducts.Product> _cart = new List<SMProducts.Product>();
     private float _timer;
     private Animator _animator;
-    private Vector3 _queueAnchor;
-    private int _queueIndex;
-    private bool _reachedCheckout;
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int MoveSpeedHash = Animator.StringToHash("MoveSpeed");
-    private static readonly int WalkHash = Animator.StringToHash("Walk");
 
-    public void Setup(SMGameBootstrap game, NavMeshAgent agent,
-        System.Collections.Generic.List<Vector3> checkoutSpots)
+    public int CartCount => _cart.Count;
+
+    public void Setup(SMGameBootstrap game, NavMeshAgent agent, List<Vector3> checkoutSpots)
     {
         _game = game;
         _agent = agent;
         _checkoutSpots = checkoutSpots;
         _animator = GetComponentInChildren<Animator>();
 
-        _browseLeft = Random.Range(2, 4);
-        _items = 0;
+        _browseLeft = Random.Range(2, 5);
+        _cart.Clear();
 
-        // 先把动画切到走路
         SetAnimSpeed(1f);
         PickBrowseTarget();
     }
@@ -60,6 +58,8 @@ public class SMCustomer : MonoBehaviour
                 TickBrowsing();
                 break;
             case State.ToCheckout:
+                TickToCheckout();
+                break;
             case State.Queueing:
                 TickQueue();
                 break;
@@ -72,7 +72,7 @@ public class SMCustomer : MonoBehaviour
         }
     }
 
-    // ---------------- 逛店 ----------------
+    // ---------------- 逛店取货 ----------------
 
     private void TickBrowsing()
     {
@@ -85,109 +85,209 @@ public class SMCustomer : MonoBehaviour
         _browseLeft--;
         if (_browseLeft > 0)
         {
-            // 在当前位置附近再挑一个货架点
             PickBrowseTarget();
         }
         else
         {
-            // 逛够了去收银
             GoToCheckout();
         }
     }
 
     private void PickBrowseTarget()
     {
-        // 一次"停留挑货"耗时
-        _timer = Random.Range(1.2f, 2.8f);
-        _items += Random.Range(1, 4);
+        _timer = Random.Range(1.0f, 2.4f);
 
-        if (_game != null && _game.TryGetRoamPoint(transform.position, 9f, out var p))
+        // 尝试从货架取货（1~3 件）
+        if (SMStoreManager.Instance != null)
+        {
+            int want = Random.Range(1, 4);
+            for (int i = 0; i < want; i++)
+            {
+                var p = SMStoreManager.Instance.TakeAnyProduct(out _);
+                if (p == null) break;
+
+                // 定价太贵，顾客可能放弃
+                if (SMPriceManager.Instance != null &&
+                    SMPriceManager.Instance.IsTooExpensive(p.Id) &&
+                    Random.value < 0.55f)
+                {
+                    continue;
+                }
+                _cart.Add(p);
+            }
+        }
+
+        // 走向某个货架附近
+        var shelfPos = PickShelfPosition();
+        if (NavMesh.SamplePosition(shelfPos, out var hit, 4f, NavMesh.AllAreas))
+        {
+            _agent.SetDestination(hit.position);
+            SetAnimSpeed(1f);
+        }
+        else if (_game != null && _game.TryGetRoamPoint(transform.position, 9f, out var p))
         {
             _agent.SetDestination(p);
             SetAnimSpeed(1f);
         }
-        else
-        {
-            // 采样失败就原地再等一轮，避免卡死
-            _browseLeft++;
-        }
     }
 
-    // ---------------- 排队结账 ----------------
+    private Vector3 PickShelfPosition()
+    {
+        if (SMStoreManager.Instance != null && SMStoreManager.Instance.Shelves.Count > 0)
+        {
+            var s = SMStoreManager.Instance.Shelves[
+                Random.Range(0, SMStoreManager.Instance.Shelves.Count)];
+            Vector3 basePos = s.transform.position;
+            // 站在货架前方
+            return basePos + s.transform.forward * 1.3f +
+                   new Vector3(Random.Range(-1f, 1f), 0f, Random.Range(-0.4f, 0.4f));
+        }
+        return transform.position + new Vector3(
+            Random.Range(-6f, 6f), 0f, Random.Range(-6f, 6f));
+    }
+
+    // ---------------- 去收银 ----------------
 
     private void GoToCheckout()
     {
         _state = State.ToCheckout;
         SetAnimSpeed(1f);
 
-        if (_checkoutSpots == null || _checkoutSpots.Count == 0)
+        // 挑一个空闲的收银台
+        _checkout = null;
+        SMCheckout best = null;
+        float bestDist = float.MaxValue;
+
+        foreach (var c in SMCheckout.All)
+        {
+            if (c.IsBusy) continue;
+            float d = (c.transform.position - transform.position).sqrMagnitude;
+            if (d < bestDist) { bestDist = d; best = c; }
+        }
+
+        // 全忙就选最近的排队
+        if (best == null && SMCheckout.All.Count > 0)
+        {
+            foreach (var c in SMCheckout.All)
+            {
+                float d = (c.transform.position - transform.position).sqrMagnitude;
+                if (d < bestDist) { bestDist = d; best = c; }
+            }
+        }
+
+        _checkout = best;
+
+        Vector3 target;
+        if (_checkout != null)
+            target = _checkout.transform.position + _checkout.transform.forward * 1.6f;
+        else if (_checkoutSpots != null && _checkoutSpots.Count > 0)
+            target = _checkoutSpots[Random.Range(0, _checkoutSpots.Count)];
+        else
         {
             _state = State.Leaving;
             return;
         }
 
-        _queueAnchor = _checkoutSpots[Random.Range(0, _checkoutSpots.Count)];
-        _queueIndex = 0;
-        _reachedCheckout = false;
-        _agent.SetDestination(_queueAnchor);
+        if (NavMesh.SamplePosition(target, out var hit, 5f, NavMesh.AllAreas))
+            target = hit.position;
+        _agent.SetDestination(target);
     }
 
-    private void TickQueue()
+    private void TickToCheckout()
     {
         if (!Arrived()) return;
 
-        if (!_reachedCheckout)
+        // 到收银台 → 上带
+        if (_checkout != null)
         {
-            _reachedCheckout = true;
-            SetAnimSpeed(0.1f);
-            _timer = Random.Range(1.0f, 1.8f);
+            if (_checkout.BeginCheckout(this, _cart))
+            {
+                _state = State.Queueing;
+                _timer = 60f;   // 最长等待，防卡死
+                SetAnimSpeed(0.1f);
+                return;
+            }
+            // 被别人占了，重新找
+            GoToCheckout();
+            return;
         }
 
-        _timer -= Time.deltaTime;
-        if (_timer > 0f) return;
+        // 没有收银台：直接结算
+        CompletePayment();
+    }
 
-        // 结算
-        _state = State.Paying;
-        _timer = 0.6f;
+    // ---------------- 排队扫码 ----------------
+
+    private void TickQueue()
+    {
+        SetAnimSpeed(0.08f);
+        _timer -= Time.deltaTime;
+
+        if (_checkout == null) { CompletePayment(); return; }
+
+        // 玩家可按 E 手动扫码
+        if (_checkout.ActiveCustomer == this)
+        {
+            if (Input.GetKeyDown(KeyCode.E))
+            {
+                if (!_checkout.AllScanned) _checkout.ScanOne();
+                else { _state = State.Paying; _timer = 0.35f; return; }
+            }
+
+            // 全部扫完自动进入付款
+            if (_checkout.AllScanned)
+            {
+                _state = State.Paying;
+                _timer = 0.35f;
+            }
+        }
+
+        if (_timer <= 0f)
+        {
+            // 超时兜底
+            CompletePayment();
+        }
     }
 
     private void TickPaying()
     {
         _timer -= Time.deltaTime;
         if (_timer > 0f) return;
+        CompletePayment();
+    }
 
-        if (_game != null) _game.OnCustomerPaid(this, Mathf.Max(1, _items));
+    private void CompletePayment()
+    {
+        float total = 0f;
+        if (_checkout != null && _checkout.ActiveCustomer == this)
+            total = _checkout.FinishCheckout(this);
 
-        // 离开
+        if (_game != null)
+            _game.OnCustomerPaid(this, _cart.Count, total);
+
+        // 去门口
         _state = State.Leaving;
         SetAnimSpeed(1f);
-
-        // 朝门外走：用生成点反方向
-        Vector3 exit = transform.position + (transform.position - _queueAnchor).normalized * 12f;
-        if (NavMesh.SamplePosition(exit, out var hit, 14f, NavMesh.AllAreas))
-            _agent.SetDestination(hit.position);
-        else
-            _agent.SetDestination(exit);
-
-        _timer = 12f;
+        Vector3 exit = transform.position + Vector3.forward * 14f;
+        if (SMGameBootstrap.Instance != null)
+            exit = SMGameBootstrap.Instance.GetExitPoint();
+        if (NavMesh.SamplePosition(exit, out var hit, 16f, NavMesh.AllAreas))
+            exit = hit.position;
+        _agent.SetDestination(exit);
+        _timer = 14f;
     }
 
     private void TickLeaving()
     {
         _timer -= Time.deltaTime;
-        if (_timer <= 0f)
-        {
-            Despawn();
-            return;
-        }
-        if (Arrived() && _timer < 10f)
-        {
-            Despawn();
-        }
+        if (_timer <= 0f) { Despawn(); return; }
+        if (Arrived() && _timer < 12f) Despawn();
     }
 
     private void Despawn()
     {
+        if (_checkout != null && _checkout.ActiveCustomer == this)
+            _checkout.FinishCheckout(this);
         if (_game != null) _game.OnCustomerGone(this);
         Destroy(gameObject);
     }
@@ -198,30 +298,17 @@ public class SMCustomer : MonoBehaviour
     {
         if (_agent == null) return true;
         if (_agent.pathPending) return false;
-        if (_agent.remainingDistance > _agent.stoppingDistance + 0.15f) return false;
-        return true;
+        return _agent.remainingDistance <= _agent.stoppingDistance + 0.2f;
     }
 
-    /// <summary>驱动动画：优先 Speed，其次 MoveSpeed，都没有则用 root motion 自身播放</summary>
     private void SetAnimSpeed(float speed)
     {
-        if (_animator == null) return;
-        if (_animator.runtimeAnimatorController == null) return;
-
+        if (_animator == null || _animator.runtimeAnimatorController == null) return;
         foreach (var p in _animator.parameters)
         {
             if (p.nameHash == SpeedHash || p.nameHash == MoveSpeedHash)
             {
                 _animator.SetFloat(p.nameHash, speed);
-                return;
-            }
-        }
-        // 有 Walk 触发器就切
-        foreach (var p in _animator.parameters)
-        {
-            if (p.nameHash == WalkHash && p.type == AnimatorControllerParameterType.Bool)
-            {
-                _animator.SetBool(WalkHash, speed > 0.3f);
                 return;
             }
         }
