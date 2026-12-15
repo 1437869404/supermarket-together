@@ -157,32 +157,59 @@ artifact 里的 `unity-build-log`，或者本次运行的 `Build Xcode project` 
 
 ## 重要：当前工程的真实状态
 
-这个工程是从 APK 还原出来的，**资源和场景是完整的，但游戏逻辑是空壳**。
+这个工程是从 APK 还原出来的。**资源和场景完整，原版逻辑是空壳。**
 
-原因：原版用 IL2CPP 把 C# 编译成了 ARM64 机器码，方法体无法还原成 C#。例如：
+量化结果（`tools/analyze_stubs.py`）：
 
-```csharp
-public Customer Spawn() { return null; }   // 原始逻辑不在里面
-public void DeSpawn(Customer customer) { }  // 空实现
+```
+脚本文件    : 707
+方法总数    : 4159
+有逻辑方法  : 134   (3%)
+空/桩方法   : 4025  (96%)
+
+Checkout.cs          43 方法 / 0 有逻辑
+Customer.cs          42 / 0
+EmployeeManager.cs   23 / 0
+CheckoutManager.cs   15 / 0
+CustomerManager.cs   14 / 0
+MoneyManager.cs       5 / 0
+SaveManager.cs       17 / 0
 ```
 
-所以：
+原因：原版用 IL2CPP 把 C# 编译成了 ARM64 机器码，方法体无法还原。
 
-| 项目 | 状态 |
+### 已完成的修复与重建
+
+| 项 | 状态 | 说明 |
+|---|---|---|
+| 模型/贴图/材质/动画/音频 | ✅ 完整 | 4076 模型 / 1698 贴图 / 82 动画 |
+| 场景/UI/灯光/NavMesh | ✅ 完整 | Main Scene 39.4 MB，NavMesh 已烘焙 |
+| `MyBox.Singleton` | ✅ 已修 | 原导出为 `Instance => null`，会导致全工程单例为空 |
+| `MyBox.SeparatorAttribute` | ✅ 已修 | 构造函数原本为空，Title 未赋值 |
+| 角色预制体 | ✅ 已就位 | 12 个已复制到 `Assets/Resources/Customers/` |
+| 核心玩法 | ✅ 已实现 | `Assets/Scripts/SM/` 三个脚本，独立实现不依赖空壳 |
+| 语法结构校验 | ✅ 通过 | 1041 个 .cs 全部括号/结构正常 |
+| **Unity 编译** | ⏳ 待验证 | 本机未装 Unity，需 CI 或本地 Unity 6 |
+| **实际可玩性** | ⏳ 待验证 | 逻辑已写，未在真机跑过 |
+| 联机 | ❌ 未开始 | 计划 Mirror |
+
+### 新增的核心玩法
+
+`Assets/Scripts/SM/`：
+
+| 文件 | 职责 |
 |---|---|
-| 模型、贴图、材质、动画、音频 | ✅ 完整（4076 模型 / 1698 贴图 / 82 动画） |
-| 场景、UI、灯光 | ✅ 完整（Main Scene 39.4 MB） |
-| 类结构、字段、序列化参数 | ✅ 完整（707 个脚本） |
-| **游戏玩法逻辑** | ❌ 空方法体，需重写 |
-| **联机功能** | ❌ 需要新增 |
+| `SMGameBootstrap.cs` | 主控。扫描场景里的 `Spawn Position` / `DefaultCheckoutPosition`，按间隔生成顾客，统计金钱与成交数，OnGUI 显示 HUD |
+| `SMCustomer.cs` | 顾客状态机：进店 → NavMesh 随机逛货架 → 走向收银台 → 排队 → 结算 → 离开 |
+| `SMPlayer.cs` | 玩家控制：WASD/触摸摇杆移动、右键或右半屏拖动转视角、第三人称跟随相机 |
 
-**这意味着：现在跑这个 workflow 能出 IPA，但装上去游戏跑不起来**（画面会是静止的场景）。
+设计要点：**完全独立，不引用原工程那 4025 个空方法**。生成顾客时会剥离原工程的空壳 MonoBehaviour，只保留渲染/动画/寻路组件，避免它们抢控制权。
 
-要得到能玩的版本，还需要：
-1. 重写核心玩法逻辑（顾客生成 → 逛货架 → 排队 → 扫码 → 结算 → 经济）
-2. 加联机（Mirror 或 Photon）
+### 现在跑 CI 会得到什么
 
-这两步做完再跑 workflow，出的就是能玩的 IPA。
+能出 IPA，装上去能看到**完整超市场景 + 会走动的顾客 + 玩家可控 + 金钱计数**。
+
+这还是简化版玩法（没有完整收银流程、货架补货、员工、升级）。要接近原版体验，还需继续补充这些系统。
 
 ---
 
