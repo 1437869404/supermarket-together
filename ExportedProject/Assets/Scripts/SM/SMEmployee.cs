@@ -134,12 +134,23 @@ public class SMEmployee : MonoBehaviour
         float d = (target.transform.position - transform.position).sqrMagnitude;
         if (d < 2.5f * 2.5f)
         {
-            // 补货
+            // 补货：优先从待上架区取货，没有存货就空手而归（需要玩家去订货）
             int slot = target.FindMostEmptySlot();
             if (slot >= 0)
             {
-                target.TryRestock(slot, 8);
-                if (SMAudio.Instance != null) SMAudio.Instance.Stock();
+                bool pulled = SMOrderSystem.Instance != null &&
+                              SMOrderSystem.Instance.TryPullForShelf(target, slot);
+                if (pulled)
+                {
+                    if (SMAudio.Instance != null) SMAudio.Instance.Stock();
+                    SetAnimSpeed(0.2f);
+                    _thinkTimer = 0.8f;
+                    return;
+                }
+
+                // 没货可上，继续找下一个货架
+                SetAnimSpeed(1f);
+                return;
             }
             SetAnimSpeed(0.2f);
             _thinkTimer = 0.8f;
