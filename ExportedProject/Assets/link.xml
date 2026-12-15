@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  代码剥离保护。
+
+  SM 系列组件大量通过 AddComponent<T>() 和 FindObjectOfType<T>() 在运行时动态挂载，
+  IL2CPP 的 managed stripping 看不到这些引用路径，会把它们裁掉，
+  导致运行时 "AddComponent failed: type not found" 或组件为 null。
+
+  这里把整个 Assembly-CSharp 全保留，代价是包体略大，但能保证逻辑不丢。
+-->
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all"/>
+
+  <!-- 联机用到的网络与线程类型 -->
+  <assembly fullname="System.Net.Sockets" preserve="all"/>
+  <assembly fullname="System.Threading" preserve="all"/>
+  <assembly fullname="System.Core" preserve="all"/>
+
+  <!-- 存档用的 JSON 反射 -->
+  <assembly fullname="UnityEngine.JSONSerializeModule" preserve="all"/>
+</linker>

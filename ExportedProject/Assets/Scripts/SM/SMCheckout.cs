@@ -156,8 +156,7 @@ public class SMCheckout : MonoBehaviour
             var rend = cube.GetComponent<Renderer>();
             if (rend != null)
             {
-                var sh = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
-                var mat = new Material(sh);
+                var mat = SMShaderUtil.MakeMaterial(Color.white);
                 // 已扫过的商品变暗
                 mat.color = i < ScannedCount ? prod.Tint * 0.45f : prod.Tint;
                 rend.material = mat;

@@ -203,9 +203,7 @@ public class SMShelf : MonoBehaviour
             var rend = cube.GetComponent<Renderer>();
             if (rend != null)
             {
-                var mat = new Material(Shader.Find("Universal Render Pipeline/Lit")
-                                       ?? Shader.Find("Standard"));
-                mat.color = prod.Tint;
+                var mat = SMShaderUtil.MakeMaterial(prod.Tint);
                 rend.material = mat;
             }
             slot.Visuals.Add(cube);

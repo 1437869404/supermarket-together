@@ -116,8 +116,7 @@ public class SMStoreManager : MonoBehaviour
         var rend = go.GetComponent<Renderer>();
         if (rend != null)
         {
-            var sh = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
-            var mat = new Material(sh);
+            var mat = SMShaderUtil.MakeMaterial(Color.white);
             mat.color = color;
             rend.material = mat;
         }

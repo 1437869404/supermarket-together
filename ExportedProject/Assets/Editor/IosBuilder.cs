@@ -2,6 +2,7 @@ using System;
 using System.IO;
 using System.Linq;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
@@ -22,6 +23,9 @@ public static class IosBuilder
     {
         try
         {
+            // 先把运行时用到的 shader 写进 Always Included，避免构建后被剥离
+            SMShaderSetup.EnsureShadersIncluded();
+
             ConfigurePlayerSettings();
 
             // 收集场景：优先 EditorBuildSettings，为空则扫描 Assets 下所有 .unity
@@ -95,8 +99,7 @@ public static class IosBuilder
             ? "SupermarketTogether"
             : PlayerSettings.productName;
 
-        PlayerSettings.SetApplicationIdentifier(
-            BuildTargetGroup.iOS, "com.supermarket.together");
+        PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS, "com.supermarket.together");
 
         PlayerSettings.iOS.buildNumber = Environment.GetEnvironmentVariable("BUILD_NUMBER") ?? "1";
         PlayerSettings.bundleVersion = Environment.GetEnvironmentVariable("BUNDLE_VERSION") ?? "1.0.0";
@@ -104,13 +107,26 @@ public static class IosBuilder
         // 目标 iOS 版本：12.0 兼容较广
         PlayerSettings.iOS.targetOSVersionString = "12.0";
 
-        // 架构：默认 ARM64
-        PlayerSettings.SetArchitecture(BuildTargetGroup.iOS, 1);
+        // Unity 6 推荐用 NamedBuildTarget，避免 BuildTargetGroup 过时警告
+        var iosTarget = NamedBuildTarget.iOS;
 
-        // 关闭 Bitcode（新版 Xcode 已弃用）
+        // iOS 只能用 IL2CPP
+        PlayerSettings.SetScriptingBackend(iosTarget, ScriptingImplementation.IL2CPP);
+
+        // .NET Standard 2.1：UdpClient / Thread 都能用
+        PlayerSettings.SetApiCompatibilityLevel(iosTarget, ApiCompatibilityLevel.NET_Standard);
+
+        // 剥离等级调低：SM 系列是运行时 AddComponent 动态挂的，剥离过狠会被裁掉
+        PlayerSettings.SetManagedStrippingLevel(iosTarget, ManagedStrippingLevel.Low);
+
+        // 架构：ARM64
+        PlayerSettings.SetArchitecture(iosTarget, 1);
+
+        // 关闭自动签名（CI 里按需手动配）
         PlayerSettings.iOS.appleEnableAutomaticSigning = false;
 
-        Debug.Log($"[IosBuilder] bundle={PlayerSettings.GetApplicationIdentifier(BuildTargetGroup.iOS)} " +
+        Debug.Log($"[IosBuilder] IL2CPP + NET_Standard + stripping=Low, " +
+                  $"bundle={PlayerSettings.GetApplicationIdentifier(iosTarget)} " +
                   $"ver={PlayerSettings.bundleVersion} build={PlayerSettings.iOS.buildNumber}");
     }
 

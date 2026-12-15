@@ -355,8 +355,7 @@ public class SMGameBootstrap : MonoBehaviour
         var rend = go.GetComponent<Renderer>();
         if (rend != null)
         {
-            var sh = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
-            var m = new Material(sh);
+            var m = SMShaderUtil.MakeMaterial(Color.white);
             m.color = c;
             rend.material = m;
         }
