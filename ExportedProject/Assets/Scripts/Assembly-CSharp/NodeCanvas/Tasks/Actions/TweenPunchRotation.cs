@@ -6,7 +6,7 @@ using UnityEngine;
 namespace NodeCanvas.Tasks.Actions
 {
 	[Category("Tween")]
-	[Icon("DOTTween", true, null)]
+	[ParadoxNotion.Design.Icon("DOTTween", true, null)]
 	public class TweenPunchRotation : ActionTask<Transform>
 	{
 		public BBParameter<Vector3> ammount;

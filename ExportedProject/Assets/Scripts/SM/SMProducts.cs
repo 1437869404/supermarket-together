@@ -40,7 +40,9 @@ public static class SMProducts
     public static Product Random()
     {
         EnsureInit();
-        return _all[Random.Range(0, _all.Count)];
+        // 注意：本类里有个同名方法 Random()，会遮蔽 UnityEngine.Random，
+        // 必须写全名，否则被解析成“拿方法当对象用”而报 CS0119。
+        return _all[UnityEngine.Random.Range(0, _all.Count)];
     }
 
     private static void EnsureInit()

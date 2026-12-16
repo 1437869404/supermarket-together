@@ -31,8 +31,17 @@ public class SMShaderSetup : IPreprocessBuildWithReport
 
     public void OnPreprocessBuild(BuildReport report)
     {
-        int added = EnsureShadersIncluded();
-        Debug.Log($"[SM] 构建前 shader 检查完成，新增 {added} 个到 Always Included");
+        // 这个回调只是保护 shader 不被剥离，绝不能因为它让整个构建失败。
+        // 任何异常都只记警告。
+        try
+        {
+            int added = EnsureShadersIncluded();
+            Debug.Log($"[SM] 构建前 shader 检查完成，新增 {added} 个到 Always Included");
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning($"[SM] shader 预检查出错（已忽略，不影响构建）: {e.Message}");
+        }
     }
 
     [MenuItem("Tools/超市/修复 Shader 引用")]
@@ -45,17 +54,18 @@ public class SMShaderSetup : IPreprocessBuildWithReport
     /// <summary>确保列表里的 shader 都在 Always Included 中</summary>
     public static int EnsureShadersIncluded()
     {
-        var graphicsSettings = AssetDatabase.LoadAssetAtPath<Object>(
-            "ProjectSettings/GraphicsSettings.asset");
-        if (graphicsSettings == null)
+        // GraphicsSettings 是 ProjectSettings 下的资产，用 AssetDatabase 取不到，
+        // 必须走 ProjectSettings 目录下的 SerializedObject 路径。
+        var graphicsSettings = AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/GraphicsSettings.asset");
+        if (graphicsSettings == null || graphicsSettings.Length == 0)
         {
             Debug.LogWarning("[SM] 找不到 GraphicsSettings.asset");
             return 0;
         }
 
-        var so = new SerializedObject(graphicsSettings);
+        var so = new SerializedObject(graphicsSettings[0]);
         var arrayProp = so.FindProperty("m_AlwaysIncludedShaders");
-        if (arrayProp == null)
+        if (arrayProp == null || !arrayProp.isArray)
         {
             Debug.LogWarning("[SM] GraphicsSettings 里没有 m_AlwaysIncludedShaders");
             return 0;

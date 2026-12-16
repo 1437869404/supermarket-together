@@ -27,6 +27,11 @@ public static class AndroidBuilder
             // 复用 iOS 那套 shader 保护
             SMShaderSetup.EnsureShadersIncluded();
 
+            // 关键：CI/命令行模式下 Unity 启动后资源还在异步导入，
+            // 此时直接 BuildPlayer 会立刻失败（0.x 秒返回 Failed）。
+            // 必须先等导入与编译都结束。
+            WaitForAssetImport();
+
             ConfigurePlayerSettings();
 
             string[] scenes = GetScenes();
@@ -80,6 +85,32 @@ public static class AndroidBuilder
         }
     }
 
+    private static void WaitForAssetImport()
+    {
+        // 先强制同步刷新一次
+        AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+
+        int waited = 0;
+        const int maxSeconds = 1800;   // 最多等 30 分钟
+
+        while (waited < maxSeconds)
+        {
+            bool busy = EditorApplication.isCompiling || EditorApplication.isUpdating;
+            if (!busy) break;
+
+            if (waited % 10 == 0)
+                Debug.Log($"[AndroidBuilder] 等待资源导入/编译... {waited}s " +
+                          $"(compiling={EditorApplication.isCompiling}, updating={EditorApplication.isUpdating})");
+
+            System.Threading.Thread.Sleep(500);
+            waited++;
+        }
+
+        // 再冲刷一次，确保资产数据库一致
+        AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+        Debug.Log($"[AndroidBuilder] 导入等待结束，共 {waited * 0.5f:0}s");
+    }
+
     private static string[] GetScenes()
     {
         string[] fromSettings = EditorBuildSettings.scenes
@@ -101,6 +132,9 @@ public static class AndroidBuilder
     {
         var android = NamedBuildTarget.Android;
 
+        // ---- Android 工具链路径（Unity 不会自动填，必须显式设置）----
+        ConfigureAndroidToolchain();
+
         PlayerSettings.SetApplicationIdentifier(android, "com.supermarket.together");
         PlayerSettings.productName = string.IsNullOrEmpty(PlayerSettings.productName)
             ? "SupermarketTogether"
@@ -116,8 +150,24 @@ public static class AndroidBuilder
         PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7
                                                     | AndroidArchitecture.ARM64;
 
-        // IL2CPP（Mono 在 Unity 6 的 Android 上已不推荐）
-        PlayerSettings.SetScriptingBackend(android, ScriptingImplementation.IL2CPP);
+        // 脚本后端：默认 Mono。
+        // 原因：这台机器 8 GB 内存，IL2CPP 编译 700+ 脚本会吃爆内存直接崩（KERNELBASE RaiseException）。
+        // 需要 IL2CPP 时设置环境变量 SM_USE_IL2CPP=1。
+        bool forceIl2Cpp = Environment.GetEnvironmentVariable("SM_USE_IL2CPP") == "1";
+        bool hasNdk = !string.IsNullOrEmpty(_ndkPath) && Directory.Exists(_ndkPath);
+
+        if (forceIl2Cpp && hasNdk)
+        {
+            PlayerSettings.SetScriptingBackend(android, ScriptingImplementation.IL2CPP);
+            PlayerSettings.SetIl2CppCompilerConfiguration(android, Il2CppCompilerConfiguration.Release);
+            Debug.Log("[AndroidBuilder] 使用 IL2CPP");
+        }
+        else
+        {
+            PlayerSettings.SetScriptingBackend(android, ScriptingImplementation.Mono2x);
+            Debug.Log("[AndroidBuilder] 使用 Mono 后端（省内存，构建更快）");
+        }
+
         PlayerSettings.SetApiCompatibilityLevel(android, ApiCompatibilityLevel.NET_Standard);
         PlayerSettings.SetManagedStrippingLevel(android, ManagedStrippingLevel.Low);
 
@@ -142,6 +192,93 @@ public static class AndroidBuilder
         Debug.Log($"[AndroidBuilder] bundle={PlayerSettings.GetApplicationIdentifier(android)} " +
                   $"ver={PlayerSettings.bundleVersion}({PlayerSettings.Android.bundleVersionCode}) " +
                   $"minSdk={PlayerSettings.Android.minSdkVersion}");
+    }
+
+    private static string _ndkPath;
+
+    /// <summary>
+    /// 设置 Android SDK / JDK / NDK 路径。
+    /// 优先用环境变量（CI 里配置），其次用本机已有的安装目录。
+    /// </summary>
+    private static void ConfigureAndroidToolchain()
+    {
+        string sdk = Environment.GetEnvironmentVariable("ANDROID_SDK_ROOT");
+        if (string.IsNullOrEmpty(sdk)) sdk = Environment.GetEnvironmentVariable("ANDROID_HOME");
+
+        // 本机已有的 SDK（之前做原生 Android 时装的）
+        if (string.IsNullOrEmpty(sdk) && Directory.Exists(@"D:\android\sdk"))
+            sdk = @"D:\android\sdk";
+
+        string jdk = Environment.GetEnvironmentVariable("JAVA_HOME");
+        if (string.IsNullOrEmpty(jdk) && Directory.Exists(@"D:\android\jdk\jdk-17.0.2"))
+            jdk = @"D:\android\jdk\jdk-17.0.2";
+
+        string ndk = Environment.GetEnvironmentVariable("ANDROID_NDK_ROOT");
+        if (string.IsNullOrEmpty(ndk))
+        {
+            string[] ndkCandidates =
+            {
+                @"C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\PlaybackEngines\AndroidPlayer\NDK",
+                @"D:\android\sdk\ndk\27.2.12479018",
+                @"D:\android\sdk\ndk\27.1.12297006",
+            };
+            foreach (var c in ndkCandidates)
+            {
+                if (Directory.Exists(c)) { ndk = c; break; }
+            }
+        }
+
+        _ndkPath = ndk;
+
+        // Unity 6 把 Android 工具链路径存在 AndroidExternalToolsSettings 里。
+        // 三项分开设置：SDK 校验失败不能连累 JDK。
+        bool sdkOk = false, jdkOk = false, ndkOk = false;
+
+        if (!string.IsNullOrEmpty(sdk))
+        {
+            try
+            {
+                UnityEditor.Android.AndroidExternalToolsSettings.sdkRootPath = sdk;
+                sdkOk = true;
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogWarning($"[AndroidBuilder] SDK 路径无效: {e.Message}");
+            }
+            EditorPrefs.SetString("AndroidSdkRoot", sdk);
+        }
+
+        if (!string.IsNullOrEmpty(jdk))
+        {
+            try
+            {
+                UnityEditor.Android.AndroidExternalToolsSettings.jdkRootPath = jdk;
+                jdkOk = true;
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogWarning($"[AndroidBuilder] JDK 路径无效: {e.Message}");
+            }
+            EditorPrefs.SetString("JdkPath", jdk);
+        }
+
+        if (!string.IsNullOrEmpty(ndk))
+        {
+            try
+            {
+                UnityEditor.Android.AndroidExternalToolsSettings.ndkRootPath = ndk;
+                ndkOk = true;
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogWarning($"[AndroidBuilder] NDK 路径无效: {e.Message}");
+            }
+            EditorPrefs.SetString("AndroidNdkRoot", ndk);
+        }
+
+        Debug.Log($"[AndroidBuilder] SDK={sdk ?? "(未找到)"} ok={sdkOk}");
+        Debug.Log($"[AndroidBuilder] JDK={jdk ?? "(未找到)"} ok={jdkOk}");
+        Debug.Log($"[AndroidBuilder] NDK={ndk ?? "(未找到)"} ok={ndkOk}");
     }
 
     private static void Fail(string msg)

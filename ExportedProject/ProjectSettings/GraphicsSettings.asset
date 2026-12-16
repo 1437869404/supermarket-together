@@ -2,8 +2,8 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!30 &1
 GraphicsSettings:
-  serializedVersion: 16
   m_ObjectHideFlags: 0
+  serializedVersion: 16
   m_Deferred:
     m_Mode: 1
     m_Shader: {fileID: 69, guid: 0000000000000000f000000000000000, type: 0}
@@ -91,6 +91,11 @@ GraphicsSettings:
   - {fileID: 16001, guid: 0000000000000000f000000000000000, type: 0}
   - {fileID: 16003, guid: 0000000000000000f000000000000000, type: 0}
   - {fileID: 17000, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 4800000, guid: 693eb3ebefe1440595c3d029e0ec5df9, type: 3}
+  - {fileID: 4800000, guid: 08046aa1aae703d42893f17a640956c2, type: 3}
+  - {fileID: 4800000, guid: a05d412c7c52b8446a015bc4d312e282, type: 3}
+  - {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 69, guid: 0000000000000000e000000000000000, type: 0}
   m_PreloadedShaders:
   - {fileID: 20000000, guid: 36daf09cbbf37d942a45015d93d1767a, type: 2}
   m_PreloadShadersBatchTimeLimit: 0
