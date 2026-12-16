@@ -1,15 +1,16 @@
 name: Get Unity License File
 
-# 没有本地 Unity 时，用这个 workflow 生成激活请求文件（.alf），
-# 换成正式许可证（.ulf）后存进 Secrets。
+# 生成 Unity 手动激活请求文件（.alf）。
 #
-# 用法：
-#   1. 运行本 workflow
-#   2. 下载 artifact 里的 Unity_v*.alf
-#   3. 打开 https://license.unity3d.com/manual 上传 .alf，登录 Unity 账号
-#   4. 选择 Unity Personal（免费），下载得到的 .ulf
-#   5. 把 .ulf 全文存到仓库 Secret：UNITY_LICENSE
-#   6. 运行 Build iOS IPA workflow
+# 关键点：不需要 macOS！
+#   -createManualActivationFile 只是 Unity 的命令行功能，Linux 版同样支持
+#   用 unityci 的预装镜像，不用下 5 GB 安装包，也不用排队等 macOS 机器
+#
+# 流程：
+#   1. 跑本 workflow -> 下载 artifact 里的 .alf
+#   2. 打开 https://license.unity3d.com/manual 上传，登录 Unity 账号
+#   3. 选 Unity Personal（免费），下载得到 .ulf
+#   4. 把 .ulf 全文存成仓库 Secret：UNITY_LICENSE
 
 on:
   workflow_dispatch:
@@ -22,38 +23,57 @@ on:
 
 env:
   UNITY_VERSION: ${{ github.event.inputs.unity_version || '6000.0.59f2' }}
-  UNITY_REVISION: ef281c76c3c1
 
 jobs:
   request-license:
-    runs-on: macos-13
-    steps:
-      - name: Cache Unity Editor
-        id: cache
-        uses: actions/cache@v4
-        with:
-          path: /Applications/Unity/Hub/Editor
-          key: unity-${{ env.UNITY_VERSION }}-editor-macos
+    name: Generate .alf on Ubuntu
+    runs-on: ubuntu-latest
 
-      - name: Install Unity Editor
-        if: steps.cache.outputs.cache-hit != 'true'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android/sdk/ndk /opt/ghc 2>/dev/null || true
+          docker system prune -af 2>/dev/null || true
+          df -h / | tail -1
+
+      - name: Pull Unity image
         run: |
           set -euo pipefail
-          BASE="https://download.unity3d.com/download_unity/${UNITY_REVISION}"
-          curl -fL --retry 5 -o /tmp/unity.pkg "${BASE}/MacEditorInstaller/Unity-${UNITY_VERSION}.pkg"
-          sudo installer -pkg /tmp/unity.pkg -target /
+          IMAGE="unityci/editor:ubuntu-${UNITY_VERSION}-android-4.0.0"
+          echo "拉取 $IMAGE"
+          docker pull "$IMAGE"
 
       - name: Create manual activation file
         run: |
           set -euo pipefail
-          UNITY_BIN="/Applications/Unity/Hub/Editor/${UNITY_VERSION}/Unity.app/Contents/MacOS/Unity"
-          "$UNITY_BIN" -quit -batchmode -nographics \
-            -createManualActivationFile \
-            -logFile - || true
-          echo "=== 生成的 .alf ==="
-          find "$GITHUB_WORKSPACE" "$HOME" -maxdepth 3 -name '*.alf' 2>/dev/null || true
+          IMAGE="unityci/editor:ubuntu-${UNITY_VERSION}-android-4.0.0"
           mkdir -p out
-          find "$GITHUB_WORKSPACE" "$HOME" -maxdepth 3 -name '*.alf' -exec cp {} out/ \; 2>/dev/null || true
+
+          # 这个命令会返回非零（未激活状态），用 || true 兜住
+          docker run --rm \
+            --user "$(id -u):$(id -g)" \
+            -v "$GITHUB_WORKSPACE:/project" \
+            -w /project \
+            "$IMAGE" \
+            unity-editor \
+              -quit -batchmode -nographics \
+              -createManualActivationFile \
+              -logFile /project/unity-alf.log \
+            || true
+
+          echo "=== 找 .alf ==="
+          find "$GITHUB_WORKSPACE" -name '*.alf' -type f 2>/dev/null || true
+          find "$GITHUB_WORKSPACE" -maxdepth 2 -name '*.alf' -exec cp {} out/ \; 2>/dev/null || true
+
+          echo "=== Unity 日志尾部 ==="
+          tail -n 60 unity-alf.log 2>/dev/null || echo "(无日志)"
+
+          echo "=== out 目录 ==="
           ls -la out/
 
       - name: Upload ALF
@@ -62,3 +82,11 @@ jobs:
           name: unity-activation-file
           path: out/*.alf
           if-no-files-found: error
+
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-alf-log
+          path: unity-alf.log
+          if-no-files-found: ignore
