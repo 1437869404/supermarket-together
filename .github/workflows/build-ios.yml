@@ -32,7 +32,7 @@ env:
 jobs:
   build-ios:
     name: Build iOS on macOS
-    runs-on: macos-14
+    runs-on: macos-13
 
     # GitHub 不允许在 if: 条件里直接引用 secrets，
     # 必须先用 env 承接，再由 if 判断 env。
