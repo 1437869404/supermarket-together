@@ -15,9 +15,10 @@ on:
   workflow_dispatch:
     inputs:
       unity_version:
-        description: "Unity 版本"
-        default: "6000.0.59f2"
+        description: "Unity Editor version"
         required: false
+        default: "6000.0.59f2"
+        type: string
 
 env:
   UNITY_VERSION: ${{ github.event.inputs.unity_version || '6000.0.59f2' }}
